@@ -1,0 +1,944 @@
+{
+  "generated_at": "2026-11-29T07:41:11+00:00",
+  "timezone": "Asia/Singapore",
+  "papers": [
+    {
+      "id": "biorxiv:10.64898/2026.11.03.763968",
+      "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
+      "abstract": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network inference. We benchmarked five FMs (scGPT, Geneformer V1 and V2, Nicheformer, scFoundation), four newer FMs, CellOracle, supervised perturbation models and task-matched simple baselines on public data, from Perturb-seq screens of cell lines and primary T cells to a brain organoid screen, the developing mouse cortex and lung cancer biopsies, under an analysis plan fixed before the new results. FMs helped most when labels were transferred across species: Nicheformer reached 0.98 accuracy from human to mouse lung, above every baseline (at most 0.94), and fine-tuned Geneformer V2 reached macro-F1 0.88 from mouse to human, against at most 0.74. In K562, zero-shot perturbations captured the direction of real responses (up to 76% of perturbations), Geneformer V2 tracked CRISPRa effect sizes with its overexpression protocol (rho = 0.30), and its networks recovered tumour differential expression better than co-expression. Within a species, FM embeddings did not exceed principal components. In silico deletions followed target expression and, across seven screens with replicate-level ground truth, met the predefined criterion in none of 81 tests, although in K562 and RPE1 the measured effects replicated between libraries. In contrast, the gene vectors of seven of eight FMs, including three newer models, added to expression features, predicted which knockdowns have large effects in an independent genome-wide K562 screen (rho between 0.34 and 0.44, against 0.26 with expression alone). We release the benchmark and its checks as the fmaudit package.",
+      "authors": [
+        "Cupaioli, F. A.",
+        "Merelli, I."
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.03.763968",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.03.763968.full.pdf",
+      "doi": "10.64898/2026.11.03.763968",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 19.84,
+      "matched_topics": [
+        "单细胞扰动",
+        "Cell Foundation Model",
+        "预训练"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "cell foundation model",
+        "foundation model",
+        "perturb-seq",
+        "single-cell foundation model"
+      ],
+      "score_breakdown": {
+        "单细胞扰动": 3.0,
+        "Cell Foundation Model": 7.0,
+        "预训练": 7.0,
+        "领域上下文": 0.5,
+        "新鲜度": 1.34
+      },
+      "category_scores": {
+        "bio-computing": 12.84,
+        "pretraining": 9.84
+      },
+      "summary": {
+        "takeaway": "在公开数据上系统评测单细胞基础模型，发现其最明确的优势在于跨物种标签迁移，而同物种内并未超过主成分分析等简单基线。",
+        "methods": "预先固定分析计划，在公共数据（细胞系与T细胞的Perturb-seq、脑类器官筛选、小鼠皮层发育、肺癌活检）上比较五种基础模型（scGPT、Geneformer V1/V2、Nicheformer、scFoundation）、四种较新基础模型、CellOracle、监督扰动模型及任务匹配的简单基线。",
+        "relevance": "直接针对单细胞扰动与细胞基础模型预训练主题，量化其在不同下游任务中的实际增益与失效边界。",
+        "caveat": "结论限于所评测的公共数据与既定分析计划；体内缺失扰动在81项测试中均未达预设标准，跨物种优势的泛化性仍需更多数据验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.24.768376",
+      "title": "Do single-cell foundation models need 512 dimensions for one number?",
+      "abstract": "Single-cell foundation models represent counts through high-dimensional value embeddings or ranked feature tokens. We asked how many dimensions counts need and what network computes. In a controlled Transformer, a four-dimensional value track separated from a wide gene-identity backbone retains nearly all masked-prediction net gain; a straight line replaces pretrained value curves with little transfer loss. Across evaluated cohorts, clamping detected-gene values retains most gain in annotation, surface-protein prediction and perturbation-shift consistency, consistent with the prevalence of single-molecule counts. A two-feature encoder combining tie-free rank and within-cell standardized magnitude improves controlled retraining and preserves annotation when grafted onto pretrained scGPT. Gene offsets and three linear cell-level scalars approximate masked prediction and predict responses to count thinning; depth leads in the controlled model, while cell type leads in scGPT. Matched controls show that attribution, attention, dictionary and probe readouts can reflect depth, gene frequency, hub degree or directions that transfer little output.",
+      "authors": [
+        "Zhang, L.",
+        "Yang, Y.",
+        "Li, S. Z."
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768376",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768376.full.pdf",
+      "doi": "10.64898/2026.11.24.768376",
+      "venue": "cell biology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 16.84,
+      "matched_topics": [
+        "Cell Foundation Model",
+        "预训练"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "cell foundation model",
+        "foundation model",
+        "single-cell foundation model"
+      ],
+      "score_breakdown": {
+        "Cell Foundation Model": 7.0,
+        "预训练": 7.0,
+        "领域上下文": 0.5,
+        "新鲜度": 1.34
+      },
+      "category_scores": {
+        "bio-computing": 9.84,
+        "pretraining": 9.84
+      },
+      "summary": {
+        "takeaway": "通过受控实验表明，计数值的表征所需维度远低于基础模型常用的高维值嵌入，四维值轨道加线性曲线即可保留大部分掩码预测增益。",
+        "methods": "在受控Transformer中分离值轨道与基因身份主干，比较四维值轨道与预训练曲线，测试两特征编码器（无并列秩与细胞内标准化幅度），并在预训练scGPT上移植验证注释保持性。",
+        "relevance": "面向细胞基础模型预训练，质疑高维数值嵌入的必要性并给出更简约的表征设计。",
+        "caveat": "摘要报告的是受控实验与部分评估队列的结果，未说明对更大模型规模和其他下游任务的外推程度。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.24.769043",
+      "title": "scOnion: Cross-Modal Concordance-Aware Joint Analysis of Cells and Features in Single-Cell Multiomic Data",
+      "abstract": "Single-cell multiomic assays jointly profile gene expression and chromatin accessibility in the same cells, enabling direct analysis of cross-layer coordination. However, agreement between modalities varies across cells, and existing integration methods often emphasize shared structure, potentially averaging away cell-specific cross-modal discordance that carries biological signal. Here we present scOnion, a concordance-aware computational framework that quantifies cross-modality agreement and propagates this information into downstream analyses. Starting from paired low-rank representations obtained by spectral integration, scOnion computes per-cell concordance scores, a concordance-aware joint cell embedding, and an induced cross-modal feature embedding. The cell embedding preserves structure strongly represented in either modality, improving cell-type and state resolution, while the feature embedding scores candidate regulatory element(rE)-to-gene (rE2G) pairs. Across immune, neural, and developmental functional genomic datasets, scOnion's concordance patterns are reproducible and cell-resolved, with low-concordance cells enriched for modality-specific structure. scOnion also prioritizes candidate rE2G pairs, including distal links, with stronger support from external Hi-C contacts and fine-mapped eQTL data than the baseline linkage methods. In a B-cell fate bifurcation study, scOnion reveals remodeling of concordance and rE2G coupling during lineage commitment. scOnion embeds ~70,000 cells and computes rE2G links on CPU in 30 minutes, extends naturally to other multiomic assays such as CITE-seq, and is available as open-source software.",
+      "authors": [
+        "Fu, Z.",
+        "Zhu, J.",
+        "Pease, N. A.",
+        "Singh, H.",
+        "Das, J.",
+        "Lin, X.",
+        "Ma, R."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769043",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769043.full.pdf",
+      "doi": "10.64898/2026.11.24.769043",
+      "venue": "genomics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 12.54,
+      "matched_topics": [
+        "检索增强与对齐",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "cross-modal"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "跨模态理解与生成": 7.0,
+        "领域上下文": 1.0,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "large-language-models": 5.54,
+        "multimodal-learning": 9.99
+      },
+      "summary": {
+        "takeaway": "提出一致性感知的多组学联合分析框架scOnion，同时刻画细胞级跨模态一致性与不一致性，并用于候选调控元件-基因对排序。",
+        "methods": "基于谱整合得到成对低秩表示，计算每细胞一致性得分、一致性感知联合细胞嵌入与诱导特征嵌入；在免疫、神经与发育功能基因组数据上评估，并用外部Hi-C与精细定位eQTL校验rE2G连接。",
+        "relevance": "涉及跨模态理解与对齐，强调模态间不一致本身携带生物学信号而非应被平均掉。",
+        "caveat": "摘要未提供与全部基线方法的定量比较细节；一致性信号与rE2G优先级的因果解释仍需实验验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.10.12.758706",
+      "title": "Auditing Confidence-Calibrated Benchmarking of Single-Cell Perturbation Models",
+      "abstract": "Single-cell perturbation models are increasingly assessed for both predictive performance and calibrated uncertainty under distribution shift. We constructed such an evaluation harness (two datasets, Norman 2019 and Replogle 2022; four split types over six dataset-split combinations; three models, scVI, CPA and a linear Ridge baseline; three uncertainty quantification methods, MC dropout, quantile regression and split conformal prediction) and then audited it against null baselines it had never included. Most of its headline results measure something other than what their metric names claim. The harness supplied each test cell to the model as input and then scored the model on reproducing that same cell's expression, so an identity predictor returning the input unchanged attains a perturbation-effect correlation of 1.0 on all six splits: any model given the target cell is measured against this echo ceiling rather than against a null. Against a constant train-mean predictor, scVI wins on 99.7% of Norman cells but only 0.2% of Replogle cells. One split held out sequencing batches rather than perturbations; another scores no genuinely novel perturbation after label collapse; unseen perturbations are silently replaced with a negative-control sentinel at inference; and the most convention-sensitive decision-value entry moves 29.2 percentage points under a library-size convention that changes that row's all-gene MSE by 0.01%. Because a validation budget is spent on a ranked shortlist rather than on a marginal interval, we also score each uncertainty signal by the DE-gene error it avoids in the top k: the worst-calibrated method is the best ranker, and a benchmark reporting only coverage orders the two backwards. We document six failure modes, each with its mechanism, the diagnostic that exposes it, and a detection procedure transferable to other harnesses. One result survives, with a boundary condition: split-conformal coverage calibrated on K562 residuals under-covers on RPE1 (0.900 to 0.847), and marginal coverage at the nominal 0.900 is compatible with covering 0.271 to 0.342 of the DE-gene intervals a prioritization decision would rest on. We continue to recommend conformal prediction, recalibrated per cellular context and reported per gene set rather than marginally.",
+      "authors": [
+        "Gallone, M.",
+        "Ravidath, S.",
+        "Madireddy, S."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.12.758706",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.12.758706.full.pdf",
+      "doi": "10.64898/2026.10.12.758706",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 12.04,
+      "matched_topics": [
+        "单细胞扰动",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "single-cell perturbation"
+      ],
+      "score_breakdown": {
+        "单细胞扰动": 7.0,
+        "检索增强与对齐": 2.55,
+        "领域上下文": 0.5,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "bio-computing": 9.49,
+        "large-language-models": 5.04
+      },
+      "summary": {
+        "takeaway": "审计发现单细胞扰动模型评测框架的多项主要指标并未测量其名称所声称的内容，并记录六种失败模式及其可迁移的检测流程。",
+        "methods": "构建包含Norman 2019与Replogle 2022、四种划分、三种模型（scVI、CPA、Ridge）与三种不确定性量化方法的评测框架，再加入其从未包含的零基线进行审计。",
+        "relevance": "直接关系单细胞扰动建模与评测对齐，说明身份预测器可达到效应相关性1.0等回响上限问题。",
+        "caveat": "仅基于两个数据集和三种模型；唯一存活的结论（split conformal在K562校准、RPE1覆盖不足）带有明确边界条件。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.24.768995",
+      "title": "Separating robust from fragile cell-type changes in spatial transcriptomics using screening label uncertainty to identify composition effects",
+      "abstract": "Imaging-based spatial transcriptomics platforms such as 10x Xenium measure thousands of genes in intact tissue at single-cell resolution, making them attractive for screening which cell populations change between experimental conditions. In small studies, however, apparent changes in cell-type composition can arise from misannotated cells rather than biology, and the reliability of individual cell-type calls is rarely reported. We present SLUICE (Screening Label Uncertainty to Identify Composition Effects), an R/Seurat workflow that classifies each cell by atlas-informed marker scoring and records a per-cell confidence margin and runner-up identity. Each group difference is then tested against three diagnostics: region-specific confidence thresholds, sensitivity analyses that reassign borderline calls, and single-gene driver checks that combine gene co-detection, runner-up identity, and spatial location. Applied to Xenium Prime 5K data from six mice (three traumatic brain injury, three sham) in two contrasting regions, the hippocampus and the optic tract, confidence thresholds differed almost sevenfold between regions (0.17 vs 0.026), showing that a fixed cutoff does not transfer between tissues. Driver checks identified mislabelled populations that margin-based filtering left in place, including Klotho (Kl)-expressing neurons called choroid plexus in the hippocampus and Csf3r-expressing myeloid cells called neutrophils in the optic tract. Excluding the neutrophil panel reduced the number of optic tract categories whose group difference changed direction from five to two (one of which was the Unclassified category), while the major glial populations were stable across all analyses. SLUICE separates robust from fragile composition changes, identifying which shifts merit experimental follow-up before time and tissue are committed to them. Code is available at https://github.com/rebeccasakko/hippocampus-xenium-analysis.",
+      "authors": [
+        "Sakko, R.",
+        "Ravi, S.",
+        "Harris, H. E.",
+        "Abisambra, J. F."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768995",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768995.full.pdf",
+      "doi": "10.64898/2026.11.24.768995",
+      "venue": "neuroscience",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 10.29,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 6.8,
+        "领域上下文": 1.5,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "large-language-models": 10.29
+      },
+      "summary": {
+        "takeaway": "提出SLUICE工作流，利用逐细胞标签置信度与备选身份诊断，区分空间转录组中稳健与脆弱的细胞类型组成变化。",
+        "methods": "基于图谱标记打分的分类并记录置信边际与次优身份，采用区域特异置信阈值、边界重分配的敏感性分析及单基因驱动检查；应用于六个小鼠的Xenium Prime 5K海马与视束数据。",
+        "relevance": "属于对齐与可靠性审计思路在空间组学注释中的应用，强调注释不确定性对组间比较的影响。",
+        "caveat": "样本量小（每组三只小鼠、两个区域），结论来自特定平台与组织，需在更多条件中验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43084765",
+      "title": "Hierarchical Gene Regulatory Networks Improve Gene Prioritization in TWAS by Constraining Trans-Regulatory Search.",
+      "abstract": "Transcriptome-wide association studies (TWAS) link genetically regulated expression (GReX) to complex traits and provide a widely used framework for prioritizing candidate genes from genome-wide association study (GWAS)signals. However, most TWAS models focus primarily on local cis-regulation, whereas distal trans-regulation remains difficult to incorporate because of the large genomic search space. Here we present GRNTWAS (Gene regulatory network-guided transcriptome-wide association study), a framework that incorporates hierarchical gene regulatory networks (GRNs) to define a biologically constrained space for integrating trans-regulation in TWAS. GRNTWAS prioritizes upstream regulators using graph-guided propagation on regulatory networks and jointly models local cis-variants together with GRN-guided trans-variants to predict gene expression. Across simulations and two transcriptomic cohorts (GEUVADIS and Mayo RNA-seq), GRNTWAS improves both prediction accuracy and the number of predictable genes relative to methods included in the primary benchmarks. Applied to 12 neuropsychiatric traits, GRNTWAS prioritizes genes with biological support, including overlap with genome-wide significant genes in GWAS and enrichment for loss-of-function-intolerant genes. In Alzheimer's disease, GRNTWAS highlights prioritized genes supported by independent transcriptomic, clinicopathological, and perturbational evidence. Together, these results support hierarchical trans-regulatory modeling as an effective strategy for extending TWAS beyond local regulation and improving transcriptome-based gene prioritization for complex traits.",
+      "authors": [
+        "Shixian Wang",
+        "Cuixiang Lin",
+        "Chao Deng",
+        "Xiaojing Kang",
+        "Hongdong Li",
+        "Jianxin Wang"
+      ],
+      "published": "2026-11-26",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084765/",
+      "pdf_url": "",
+      "doi": "10.1002/advs.79015",
+      "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 9.44,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 6.4,
+        "领域上下文": 0.5,
+        "新鲜度": 1.34
+      },
+      "category_scores": {
+        "bio-computing": 9.44
+      },
+      "summary": {
+        "takeaway": "提出GRNTWAS，用分层基因调控网络约束反式调控搜索空间，将GRN引导的反式变异与局部顺式变异联合建模以改进TWAS基因优先级。",
+        "methods": "在调控网络上用图引导传播优先排序上游调控子，联合建模顺式与GRN引导反式变异预测表达；在模拟、GEUVADIS与Mayo RNA-seq中评估，并应用于12种神经精神性状。",
+        "relevance": "直接对应GRN/Regulon主题，展示调控网络结构如何用于约束统计遗传学搜索。",
+        "caveat": "反式调控整合依赖所用GRN的质量与覆盖度；在复杂性状上的优先级提升主要以富集与外部证据支持，而非因果验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.07.07.736931",
+      "title": "Scalable and Synthesizable DNA Library Design via Reinforcement Learning",
+      "abstract": "Designing DNA libraries is a key challenge from drug design to protein engineering and synthetic biology. Modern generative models offer opportunities to navigate the design space and propose specific sequences predicted to be effective in-silico. Designing deterministic libraries of specific sequences is however limited by the cost of DNA synthesis -- the synthesis barrier. In contrast, high-throughput multiplexed screening can measure the function of billions of biological sequences in parallel. Harnessing this technology requires the design of randomized libraries with specific design constraints to achieve low synthesis costs. In practice, such stochastic libraries are often chosen heuristically, sacrificing control for scale. Is there a way to bridge AI-based in-silico sequence design with high-throughput experimentation? In this work, we introduce Policy Gradients for Library Design (PGLD). PGLD uses a synthesis-aware parameterization of stochastic DNA libraries and optimizes them against a specified objective function. This allows for designing massive, controlled libraries without being limited by synthesis costs. We show how PGLD enables lab-in-the-loop design of multi-round high-throughput experiments, and large-scale in-vitro DNA sampling from generative models. Finally, we use PGLD to design a library of ~10^6 unique sequences at a cost of ~700 USD to explore the mutation space of a broadly neutralizing influenza antibody.",
+      "authors": [
+        "Sussex, S.",
+        "Borevkovic, E.",
+        "Lohmann, F.",
+        "Chen, N.",
+        "Lüthi, E.",
+        "Reddy, S. T.",
+        "Krause, A."
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.07.07.736931",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.07.07.736931.full.pdf",
+      "doi": "10.64898/2026.07.07.736931",
+      "venue": "bioengineering",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.34,
+      "matched_topics": [
+        "强化学习"
+      ],
+      "matched_categories": [
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "强化学习": 7.0,
+        "新鲜度": 1.34
+      },
+      "category_scores": {
+        "reinforcement-learning": 9.34
+      },
+      "summary": {
+        "takeaway": "提出PGLD，用策略梯度优化合成感知的随机DNA文库参数，从而绕开合成成本限制设计大规模受控文库。",
+        "methods": "采用合成感知的随机文库参数化，以指定目标函数进行策略梯度优化，支持实验室在环多轮高通量实验，并用于设计约10^6条序列、成本约700美元的流感广谱中和抗体突变空间文库。",
+        "relevance": "对应强化学习方法主题，展示策略梯度在生物序列文库设计中的应用。",
+        "caveat": "摘要仅报告设计流程与示例文库成本，未给出该文库实验筛选后的功能性结果。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.24.768987",
+      "title": "Towards a Physiologically Rigorous Heartbeat Dynamics Foundation Model",
+      "abstract": "Capturing long-range heartbeat dynamics accurately from wearable electrocardiogram (ECG) recordings is a key challenge in personalized healthcare and autonomic neuroscience. Although classical methods are physiologically grounded and statistically rigorous, they cannot learn across population data and therefore cannot scale. Time series foundation models, on the other hand, can scale, but fail to capture physiologically meaningful beat-to-beat dynamics. We present, to our knowledge, the first probabilistic foundation model of heartbeat dynamics: a density-based neural temporal point process (NTPP) pretrained on RR-interval sequences from 11,226 subjects across five public datasets spanning normal sinus rhythm, arrhythmia, atrial fibrillation, and ischemia. We establish a physiological scaling law in this domain, showing that held-out metrics improve predictably with cohort size. We additionally show that scaling behavior in stochastic output domains like physiology should be evaluated by distributional calibration metrics (KS distance, goodness-of-fit) rather than point-error (MAE, RMSE), because point errors approach their irreducible floor while distributional properties continue to improve. Our pretrained model transfers zero-shot to a held-out ambulatory dataset, reaching 94.7% goodness-of-fit with no subject-specific data. In 5-minute autoregressive simulation, the model remains calibrated (87-88% goodness-of-fit) and generates trajectories with real physiological variability. Finally, we show that the learned representations are physiologically interpretable. The recurrent history embeddings separate normal and arrhythmia windows in held-out test subjects with a balanced accuracy of 95.7%. The lognormal mixture distributions show that arrhythmia subjects differ mainly in predictive spread (3.5x larger standard deviation than normal cohort), with only a small shift toward shorter mean RR than the normal group (0.79 vs. 0.86s). These results establish population-scale pretraining as a foundation for physiologically grounded modeling and simulation of heartbeat dynamics.",
+      "authors": [
+        "Sunil, G.",
+        "Ravi Kumar, B.",
+        "Ramsundar, B.",
+        "Subramanian, S."
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768987",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768987.full.pdf",
+      "doi": "10.64898/2026.11.24.768987",
+      "venue": "bioengineering",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.34,
+      "matched_topics": [
+        "预训练"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "pretrained model",
+        "pretraining"
+      ],
+      "score_breakdown": {
+        "预训练": 7.0,
+        "新鲜度": 1.34
+      },
+      "category_scores": {
+        "pretraining": 9.34
+      },
+      "summary": {
+        "takeaway": "提出首个心跳动力学的概率基础模型，在五个公共数据集上展示随队列规模改善的生理缩放规律，并可零样本迁移到留出的动态心电数据集。",
+        "methods": "基于密度的神经时间点过程，在11,226名受试者的RR间期序列上预训练；以分布校准指标（KS距离、拟合优度）而非点误差评估缩放，并进行5分钟自回归模拟与表示可解释性分析。",
+        "relevance": "对应预训练主题，展示基础模型在生理时间序列中的建模范式与评估方式差异。",
+        "caveat": "仅基于RR间期序列，未涉及完整ECG波形；生理缩放规律与零样本迁移结论限于所评估的队列与数据集。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.24.768988",
+      "title": "BRIDGE: inter-tissue imputation with contrastive learning improves recovery of donor-specific gene expression",
+      "abstract": "Multi-tissue transcriptome resources are central to understanding tissue-specific regulation and inter-individual variation. Realistically, most tissues are measured in only a subset of donors, especially for less accessible tissues such as brain and heart. Accurately imputing gene expression values for such tissues, while accounting for individual heterogeneity, remains a daunting challenge. Here, we present BRIDGE (Body-wide Representation via Inter-tissue Decoding of Gene Expression), a lightweight framework that imputes donor-specific and tissue-specific expression measures using contrastive learning. When tested on real-world expression data from the Genotype-Tissue Expression (GTEx) consortium, BRIDGE recovered donor-specific variation more accurately than existing state-of-the-art methods while improving overall accuracy, with the largest advantage found in the most inaccessible tissues. We provide the BRIDGE-imputed completed GTEx v11 donor x tissue xgene expression tensor as a resource to the broader research community.",
+      "authors": [
+        "Yang, J.",
+        "Li, R. Y.",
+        "Qin, Z. S."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768988",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768988.full.pdf",
+      "doi": "10.64898/2026.11.24.768988",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.29,
+      "matched_topics": [
+        "自监督与表示学习"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "contrastive learning"
+      ],
+      "score_breakdown": {
+        "自监督与表示学习": 6.8,
+        "领域上下文": 0.5,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "pretraining": 9.29
+      },
+      "summary": {
+        "takeaway": "提出 BRIDGE，一个基于对比学习的轻量框架，用于跨组织补全供体特异和组织特异的基因表达，并发布补全后的 GTEx v11 供体×组织×基因表达张量资源。",
+        "methods": "使用对比学习构建体-wide 表示，在 Genotype-Tissue Expression (GTEx) 真实表达数据上评估；与现有 state-of-the-art 方法比较，重点报告在难以获取组织中的优势。",
+        "relevance": "该工作属于自监督与表示学习在计算生物学中的应用，利用表示学习处理多组织转录组异质性和缺失数据。",
+        "caveat": "摘要仅给出相对比较结论，未提供具体误差数值、评估协议细节或补全对下游分析的潜在影响，需查阅全文确认。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.1101/2022.12.24.521880",
+      "title": "Niche partitioning and coexistence of sympatric macaques in a fragmented habitat of the Upper Brahmaputra Valley, northeastern India",
+      "abstract": "How closely related species coexist, especially under conditions of resource limitation, remains an intriguing problem in ecology. Needing to share space and resources, such species are expected to have evolved a variety of mechanisms to reduce competition for these resources. We examined niche partitioning among three sympatric congeners- the northern pig-tailed macaque Macaca leonina rhesus Macaca mulatta, and stump-tailed macaque Macaca arctoides in Hollongapar Gibbon Sanctuary, a ~21-km2 lowland tropical fragment in the upper Brahmaputra valley of northeastern India. Over 14 months, March 2008 to January 2010, we followed two groups per species, collecting 6,471, 11,062, and 16,723 instantaneous scans on the northern pig-tailed, rhesus, and stump-tailed macaques respectively. We estimated home ranges and their overlap, using minimum convex polygons and 95% kernel density estimates, and compared vertical stratum use, employing the Kruskal-Wallis test. The species niche breadth and overlap, using Levins and Pianka indices respectively, and behavioural activity allocation across six observation time blocks were modelled, using beta-binomial mixed models. Rhesus macaques primarily used forest edges and matrix habitats, their ranges largely separate from those of stump-tailed macaques whereas pig-tailed macaque ranges nested completely, though asymmetrically, within the larger stump-tailed macaque ranges. Vertically, pig-tailed macaques used the highest strata and rhesus macaques the intermediate while the stump-tailed macaques were usually near the ground stratum. Dietary niche breadth was broadest for rhesus macaques and significantly narrower for pig-tailed and stump-tailed macaques, with dietary overlap being highest between rhesus and pig-tailed macaques and lowest between pig-tailed and stump-tailed macaques. Finally, temporal behavioural activity allocation differed significantly between the three species for all five observed behaviours across the day. Considering the three axes of spatial use, including horizontal home range and vertical strata, diet composition, and temporal behavioural activity patterns, therefore, our overall finding that pairs of macaque species that overlap on one of these axes diverge on the others provides evidence for fine-scale partitioning of space and diets between the species, possibly facilitating the coexistence of three congeneric macaque species in this small, highly threatened lowland rainforest fragment.",
+      "authors": [
+        "Sharma, N.",
+        "Sinha, A."
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "url": "https://www.biorxiv.org/content/10.1101/2022.12.24.521880",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2022.12.24.521880.full.pdf",
+      "doi": "10.1101/2022.12.24.521880",
+      "venue": "ecology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.14,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 6.8,
+        "新鲜度": 1.34
+      },
+      "category_scores": {
+        "large-language-models": 9.14
+      },
+      "summary": {
+        "takeaway": "在印度东北部一个破碎化低地森林片段中，三种同域猕猴通过空间、垂直分层、食性和时间活动等多个生态位轴的分化实现共存。",
+        "methods": "2008–2010 年 14 个月跟踪每种两个群，收集 6,471、11,062 和 16,723 次瞬时扫描；用最小凸多边形和 95% 核密度估计家域，Kruskal-Wallis 检验垂直层利用，Levins 和 Pianka 指数计算生态位宽度与重叠，beta-binomial 混合模型分析活动分配。",
+        "relevance": "该文与给定计算机科学主题（自监督与表示学习、检索增强与对齐）无直接方法学关联，matched_topics 标签与内容不符。",
+        "caveat": "观察性研究、单一森林片段和有限群体，结论外推受限；摘要未报告效应量或统计显著性细节。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.24.769032",
+      "title": "Detail: species-agnostic, generalizable animal behavior analysis using foundation model embeddings",
+      "abstract": "Automated tools for quantifying and classifying animal behavior from video data are crucial for neuroscience, medicine, and biology. Automated analysis of animal behavior from video usually starts with pose estimation, which needs manually annotated training frames for each new species or setup and reduces an animal to a small number of biased keypoints. Here we present Detail, a behavior analysis package built on foundation vision models, for species- and context-agnostic analysis of animal behavior. Animals are segmented from video frames using SAM 3, egocentrically aligned using keypoints placed by DINOv3 patch matching, and encoded by a frozen DINOv3 model as high-dimensional pose embeddings. Beyond a few annotated example frames, no labeled training data are required. Segmentation and keypoint models can be distilled into YOLO models that run quickly on a single consumer graphics card. Analysis modules operate directly on the pose embeddings for unsupervised behavior discovery, example-based behavior retrieval, precision auditing, and statistical comparison across experimental conditions. At the core of Detail is a pose embedding space, generated from an experiment's videos, that represents animal behavior. The complete workflow, from installation to analysis, is available through graphical and command-line interfaces for scripted and high-throughput use. Detail is available at https://github.com/detail-embedding/detail.",
+      "authors": [
+        "Lurbur, M.",
+        "Iyer, V.",
+        "Just, R.",
+        "Coffey, K. R.",
+        "Golden, S."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769032",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769032.full.pdf",
+      "doi": "10.64898/2026.11.24.769032",
+      "venue": "animal behavior and cognition",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 8.99,
+      "matched_topics": [
+        "预训练"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model"
+      ],
+      "score_breakdown": {
+        "预训练": 7.0,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "pretraining": 8.99
+      },
+      "summary": {
+        "takeaway": "提出 Detail，一个基于 foundation vision models 的物种与场景无关动物行为分析工具，无需为每个新物种或设置手动标注大量训练帧。",
+        "methods": "使用 SAM 3 分割动物，DINOv3 patch matching 放置关键点做自我中心对齐，冻结 DINOv3 编码高维姿态嵌入；分割与关键点模型可蒸馏为 YOLO 以在单张消费级显卡快速运行；分析模块直接在姿态嵌入上做无监督行为发现、示例检索、精度审计和统计比较。",
+        "relevance": "直接对应预训练基础模型在行为分析中的应用，体现冻结 foundation model 嵌入作为通用表示的价值。",
+        "caveat": "摘要未给出定量基准结果或跨物种验证的详细性能，实际泛化能力需全文和独立评测确认。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.16.767062",
+      "title": "An interpretable framework for decoding transcriptomic foundation models",
+      "abstract": "Background: What transcriptomic foundation models encode, and how well they describe cells and tissue on targeted spatial panels, is under-explored. It is unclear whether a concept-labeled sparse autoencoder (SAE) feature represents its concept or only the genes it detects. Results: Here, we propose interpreTFM, which decomposes frozen transcriptomic foundation model activations with SAEs. We applied it to a CosMx lung-cancer section, four further CosMx donors, and a Xenium renal-cell-carcinoma section. On held-out tokens of known genes, sparse features marked 262--593 concepts per analysis layer, and SAEs of re-initialized scGPT and Geneformer did as well. On held-out genes, concept F1 was 0.01--0.12 for every representation and lowest for sparse features. A linear probe of hidden states predicted the concepts of unseen genes, but only in trained models. Per cell, sparse features reached 66--98\\% of single-gene population specificity (57--110\\% in the donors). In the analyzed CosMx section, sparse-feature niches matched author cell types at ARI 0.34--0.42, while expression-only niches reached 0.30; in the donors, their defining concepts recurred but their composition did not. In Xenium, the niches shared by all models were recovered from expression alone. Calibrated model interface calls were at chance in CosMx and tracked transcript spillover in Xenium. Conclusions: On these panels, SAE features act as concept-labeled gene detectors, while learned concept information is distributed across hidden dimensions. Concept labels should be checked against held-out genes and re-initialized models. For cells and niches, the features give named descriptions, comparable across models and patients and bounded by the measured panel.",
+      "authors": [
+        "Hu, Y.",
+        "Wen, Z.",
+        "Liu, Y. H.",
+        "Yuan, W.",
+        "Qin, H.",
+        "Lin, Z.",
+        "Klindt, D.",
+        "Yang, H.",
+        "Carja, O.",
+        "Zhou, X. M."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767062",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767062.full.pdf",
+      "doi": "10.64898/2026.11.16.767062",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 8.99,
+      "matched_topics": [
+        "预训练"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model"
+      ],
+      "score_breakdown": {
+        "预训练": 7.0,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "pretraining": 8.99
+      },
+      "summary": {
+        "takeaway": "提出 interpreTFM，用 SAE 分解冻结的转录组基础模型激活；发现 SAE 特征更像概念标记的基因检测器，而学习到的概念信息分散在隐藏维度中。",
+        "methods": "在 CosMx 肺癌切片、另外四个 CosMx 供体和 Xenium 肾细胞癌切片上，用 sparse autoencoders 分解 scGPT 和 Geneformer 等模型激活；在已知基因的 held-out tokens 和 held-out genes 上评估概念 F1，并用线性探针和 ARI 比较 niche。",
+        "relevance": "直接涉及预训练转录组基础模型的可解释性，属于表示学习与基础模型分析范畴。",
+        "caveat": "结论限于所分析的空间面板和模型；摘要报告概念 F1 很低且校准模型接口调用在 CosMx 中接近随机，外推到其他平台需谨慎。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.24.768507",
+      "title": "Genetically Encoded Photodecaging of Asparagine Enables Protein Function Control and Time-Resolved N-Glycosylation",
+      "abstract": "Asparagine contributes to protein function through its polar carboxamide side chain and serves as the acceptor residue for N-linked glycosylation, yet temporally controlling these roles directly through the side-chain carboxamide remains challenging. Here, we report the genetic encoding of N4-(2-nitrobenzyl)-L-asparagine (ONBN), a photocaged asparagine that regenerates the native side-chain carboxamide upon 365 nm irradiation. Engineered aminoacyl-tRNA synthetase/tRNA pairs enabled site-specific ONBN incorporation into proteins in Escherichia coli and mammalian cells. Photodecaging restored Renilla luciferase activity and activated TRAF6 polyubiquitination mediated by UBE2N in living cells. Beyond active-site residues, we further developed CAGE-proxN, using computationally guided proximal caging to optically activate firefly luciferase. Finally, ONBN incorporation at the acceptor position of an N-glycosylation sequon enabled light-triggered initiation and time-resolved monitoring of post-translational glycan installation on an endoplasmic reticulum-targeted reporter. Variation of the -2 flanking residue revealed sequence-dependent differences in apparent glycosylation kinetics. This work extends genetically encoded photocontrol to the asparagine carboxamide and provides a platform for investigating asparagine-dependent protein functions and the temporal regulation of N-glycosylation in living cells.",
+      "authors": [
+        "Zhang, X.",
+        "Xu, Z.",
+        "Zhang, Z.",
+        "Chen, P. R."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768507",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768507.full.pdf",
+      "doi": "10.64898/2026.11.24.768507",
+      "venue": "cell biology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 8.79,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 6.8,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "large-language-models": 8.79
+      },
+      "summary": {
+        "takeaway": "实现遗传编码的光笼化天冬酰胺 ONBN，可在 365 nm 光照下恢复天然侧链酰胺，从而光学控制蛋白质功能并时间分辨地启动 N-糖基化。",
+        "methods": "工程化氨酰-tRNA 合成酶/tRNA 对，在大肠杆菌和哺乳动物细胞中位点特异掺入 ONBN；通过光解笼恢复 Renilla 荧光素酶活性、激活 UBE2N 介导的 TRAF6 多泛素化，并开发 CAGE-proxN 光学激活萤火虫荧光素酶；在内质网靶向报告蛋白的 N-糖基化 sequon 受体位点掺入 ONBN 以光触发糖基化。",
+        "relevance": "该文为化学生物学实验研究，与给定计算机科学主题无方法学关联，matched_topics 标签不匹配。",
+        "caveat": "摘要未提供光解效率、细胞毒性或动力学的定量比较；结论主要基于特定报告蛋白和细胞体系。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.24.768770",
+      "title": "Joint Representation of Valence and Arousal in the Human Brain",
+      "abstract": "Scenes varying in emotional content are commonly characterized along two affective dimensions: hedonic valence, reflecting pleasantness, and emotional arousal, reflecting intensity. Although prior studies have examined neural representations of valence and arousal separately, it remains unclear how these dimensions are represented jointly and how their representation relates to low-level visual and scene-level properties. Here, we used representational similarity analysis (RSA) to identify brain regions whose activity patterns represented the joint valence-arousal structure of affective images and to compare this representation with those of low-level visual and scene-level properties. Twenty participants viewed 60 International Affective Picture System (IAPS) images during simultaneous EEG-fMRI recording. We constructed three image-level representational dissimilarity matrices (RDMs): an Emotion RDM derived from valence and arousal ratings; a GIST RDM derived from low-level visual features captured by GIST descriptors; and a Scene RDM derived from CLIP-ViT image embeddings. Searchlight fMRI RSA identified joint valence-arousal representations in lateral occipitotemporal cortex, low-level visual representations in visual cortex, with smaller extensions into right STS and right insula, and scene-level representations across distributed occipital, temporal, parietal, and frontal regions. The valence-arousal representation showed little spatial overlap with the low-level visual representation but was spatially nested within regions representing scene-level properties. EEG-fMRI fusion further indicated that low-level visual representations emerged at approximately 124 ms after stimulus onset, followed by scene-level and valence-arousal representations at approximately 428 ms and 532 ms, respectively. Together, these findings suggest that joint valence-arousal representations are linked to higher-order scene representations, are distinct from low-level visual representations in both space and time, and may support the affective-semantic characterization of visual scenes. Exploratory analyses further showed that valence and arousal ratings generated by multimodal large language models (ChatGPT, Claude, and Gemini) corresponded closely with human ratings and yielded neural representation maps that substantially overlapped with the human valence-arousal map.",
+      "authors": [
+        "Chen, Y.",
+        "Keil, A.",
+        "Ding, M."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768770",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768770.full.pdf",
+      "doi": "10.64898/2026.11.24.768770",
+      "venue": "neuroscience",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 7.84,
+      "matched_topics": [
+        "大语言模型",
+        "多模态学习"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "large language model",
+        "multimodal large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "多模态学习": 3.0,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "large-language-models": 4.84,
+        "multimodal-learning": 4.99
+      },
+      "summary": {
+        "takeaway": "用 RSA 发现人类大脑中存在价与唤醒度的联合表征，该表征在空间和时间上区别于低层视觉表征，并嵌套于场景级表征区域。",
+        "methods": "20 名参与者观看 60 张 IAPS 图片，同步记录 EEG-fMRI；构建 Emotion RDM、GIST RDM 和 CLIP-ViT Scene RDM，进行 searchlight fMRI RSA 和 EEG-fMRI 融合；探索性分析比较多模态大语言模型（ChatGPT、Claude、Gemini）评分与人类评分及神经表征图。",
+        "relevance": "涉及多模态学习和大语言模型用于情感维度建模，与多模态表征研究相关。",
+        "caveat": "样本量较小（20 人）、刺激集有限；多模态大语言模型分析为探索性，摘要未报告统计推断细节。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.13.766607",
+      "title": "BMP-2 Release from Biomaterial Carriers: Reporting Heterogeneity and the Limits of Cross-Study Prediction",
+      "abstract": "Published release profiles offer a potential basis for predicting bone morphogenetic protein-2 (BMP-2) delivery from biomaterial carriers, but heterogeneous reporting and study-specific effects complicate their reuse in machine learning (ML) models. As a preliminary exploration, we compiled 79 release experiments and 487 time points from 21 publications with a workflow that combined a large language model assistant and human verification, and we examined data comparability and cross-study prediction with ML models. Only 38 experiments (48%) reported BMP-2 alone as a percentage of the loaded dose. Within individual studies, binding components and coating layers were associated with slower release, consistent with established carrier mechanisms. Using carrier family as the sole predictor, a family-median model and gradient-boosted decision trees achieved lower mean absolute errors than a global-median baseline under random hold-out validation (0.42 and 0.44 versus 0.52 log10 units). Publication-grouped cross-validation did not establish a corresponding improvement (0.57 and 0.48 versus 0.50). Only 10 of the 28 modeling experiments belonged to carrier families represented in the training data under this scheme, and carrier family was strongly associated with publication. These findings highlight the need to distinguish within-study interpolation from cross-study generalization. Broader coverage of each carrier family, quantitative formulation and assay descriptors, and accessible numerical source data are needed to support predictive modeling of BMP-2 release.",
+      "authors": [
+        "Zhou, W.",
+        "Zhou, L.",
+        "Hou, W.",
+        "Yang, Y. P."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766607",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766607.full.pdf",
+      "doi": "10.64898/2026.11.13.766607",
+      "venue": "bioengineering",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 7.39,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "检索增强与对齐": 2.55,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "large-language-models": 7.39
+      },
+      "summary": {
+        "takeaway": "汇编 BMP-2 释放实验数据并评估机器学习跨研究预测能力，指出报告异质性使跨研究泛化难以成立，强调需区分研究内插值和研究间泛化。",
+        "methods": "用大语言模型助手加人工验证的工作流，从 21 篇出版物汇编 79 个释放实验和 487 个时间点；比较 family-median 模型、梯度提升决策树与全局中位数基线，采用随机留出验证和按出版物分组交叉验证。",
+        "relevance": "涉及大语言模型辅助数据提取和机器学习建模，与检索增强及对齐主题有间接关联。",
+        "caveat": "作者定位为初步探索；仅 38 个实验（48%）报告 BMP-2 单独占加载剂量的百分比；按出版物分组交叉验证未显示对应改进，且载体家族与出版物强关联。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.23.768474",
+      "title": "Single-cell transcriptomics atlas of Echinococcus granulosusreveals germinative cell heterogeneity and candidate developmental key genes",
+      "abstract": "Cystic echinococcosis is a zoonotic parasitic disease caused by infection with Echinococcus granulosus. Progressive cyst growth can compress host tissues and elicit immune responses. Characterizing the cellular composition and lineage differentiation of E. granulosus protoscoleces may provide insight into the regulation of parasite proliferation and development and facilitate the identification of potential intervention targets. We generated a single-cell transcriptomic atlas of E. granulosus and identified six major cell populations: Germinative cell, Muscle, Neuron, Storage, Tegument,and Cilium. Germinative cells were heterogeneous: some retained an undifferentiated transcriptional profile, whereas others expressed genes associated with differentiated cell types, consistent with the initiation of lineage-associated programs. RNA velocity analysis suggested four potential trajectories, one involving transitions within the undifferentiated population that may contribute to self-renewal and homeostasis, and three showing trends toward distinct lineage-associated subpopulations. A p53 homolog and threonine dehydrogenase tdh were identified as candidate developmental key genes that may contribute to larval growth and development. This study provides a single-cell atlas of E. granulosus protoscoleces and identifies key candidate genes involved in larval development, providing a foundation for future functional studies and the exploration of potential anthelmintic targets.",
+      "authors": [
+        "Wang, Q.",
+        "Quan, J.",
+        "Wang, H."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768474",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768474.full.pdf",
+      "doi": "10.64898/2026.11.23.768474",
+      "venue": "cell biology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 6.04,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "领域上下文": 1.5,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "large-language-models": 6.04
+      },
+      "summary": {
+        "takeaway": "构建细粒棘球绦虫原头蚴单细胞转录组图谱，识别六类主要细胞群，揭示生发细胞异质性并提出候选发育关键基因。",
+        "methods": "单细胞转录组测序构建图谱，鉴定 Germinative cell、Muscle、Neuron、Storage、Tegument 和 Cilium 六群；用 RNA velocity 推断四条潜在轨迹，并提名 p53 同源基因和 threonine dehydrogenase tdh 为候选关键基因。",
+        "relevance": "该文为寄生虫单细胞转录组研究，与给定计算机科学主题无直接方法学关联，matched_topics 标签不匹配。",
+        "caveat": "摘要未说明测序细胞数、生物学重复或功能验证；候选基因仅为关联性提名，需后续功能实验确认。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.25.769205",
+      "title": "Cyst-like intraluminal hyaluronic acid accumulation inhibits breast epithelial cell invasion via pressure-driven ECM compaction",
+      "abstract": "While elevated hyaluronic acid (HA) biosynthesis by breast epithelial cells is implicated in tumorigenesis, HA can also contribute to benign tissue remodeling, including mammary morphogenesis and lumen formation in embryogenesis. What determines whether HA drives malignant invasion or benign remodeling remains unclear. To investigate, we embedded spheroids of HA synthase (HAS)-overexpressing breast epithelial cells in collagen hydrogels modeling dense breast stroma. Confocal and optical coherence microscopy showed that HAS overexpression produced different outcomes in single cells and spheroids: individual cells invaded into the collagen, whereas spheroids accumulated HA internally, causing osmotic swelling and hydrostatic pressure-driven lumen formation. An in silico cell-vertex model identified paracellular fluid flow as a mechanism of lumen formation, coinciding with confinement-induced reorganization of cell-cell adhesion strengths. In situ pressure sensors, confocal reflectance imaging, and finite element analysis showed that spheroid expansion compressed the surrounding collagen, inducing densification and a material phase transition that inhibited invasion. Co-culture and direct contact with matrix-remodeling stromal cells attenuated this effect and restored invasive potential. Although HA overproduction in single cells has been linked to malignancy, our findings identify a biophysical mechanism by which multicellular HA accumulation suppresses tumor invasion and show how stromal remodeling can override this protection. These results offer a potential explanation for the context-dependent relationship between fibrocystic breast changes and breast cancer risk.",
+      "authors": [
+        "Schutrum, B. E.",
+        "Kim, K.",
+        "Rivera, D. A.",
+        "Kim, J. H.",
+        "Balakrishnan, S.",
+        "Joshi, S.",
+        "Shimpi, A. A.",
+        "Girardo, S.",
+        "Mango, V.",
+        "Bouklas, N.",
+        "Adie, S.",
+        "Schaffer, C. B.",
+        "Schwarz, J.",
+        "Fischbach, C."
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769205",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769205.full.pdf",
+      "doi": "10.64898/2026.11.25.769205",
+      "venue": "bioengineering",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.84,
+      "matched_topics": [
+        "虚拟细胞"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "in silico cell"
+      ],
+      "score_breakdown": {
+        "虚拟细胞": 3.0,
+        "领域上下文": 0.5,
+        "新鲜度": 1.34
+      },
+      "category_scores": {
+        "bio-computing": 5.84
+      },
+      "summary": {
+        "takeaway": "该研究提出一种生物物理机制：乳腺上皮球体中HA的胞内积累引起渗透膨胀和管腔形成，并通过压迫使周围胶原致密化，从而抑制细胞侵袭。",
+        "methods": "使用过表达HA合酶的乳腺上皮细胞球体嵌入胶原水凝胶，结合共聚焦与光学相干显微成像、细胞顶点模型模拟、原位压力传感、共聚焦反射成像和有限元分析，并进行基质重塑细胞共培养与直接接触实验。",
+        "relevance": "该工作从多细胞空间结构和力学微环境角度解释细胞行为，与虚拟细胞主题中整合细胞群体、微环境和力学信号的建模相关。",
+        "caveat": "结论基于体外胶原水凝胶模型和模拟预测，摘要未说明是否在体内或临床样本中验证，向肿瘤发生情境的外推需谨慎。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.05.764594",
+      "title": "Rapid, accurate, and memory-frugal sub-gene-level quantification of probe-based, multiplexed single-cell data",
+      "abstract": "Probe-based, multiplexed single-cell assays profile multiple samples in parallel by sequencing known DNA probes tagged with both sample and cell barcodes. Most existing single-cell quantification tools were built for poly(A)-based assays and are not tailored to compact probe references or nested sample-cell barcodes. We extend simpleaf to demultiplex and quantify probe-based single-cell libraries rapidly with a low memory footprint. In piscem, we index small probe panels in a cache-friendly hash dictionary for direct k-mer lookup, while a thread broker divides a shared thread budget between parallel FASTQ decompression and mapping. Downstream, we extend the RAD mapping-record format and alevin-fry with reusable, sample-scoped barcode correction tables (plans) and sort-free external-memory collation for hierarchically barcoded reads, and we preserve probe identities through UMI resolution. Across five 10x Genomics Flex datasets spanning 44 samples, simpleaf had the shortest runtime and lowest peak memory use on every library, and produced gene-expression estimates, cell clusters, and marker genes concordant with cyto and Cell Ranger. Compared with cyto, simpleaf ran on average 2 times as fast and used roughly one-thirteenth as much memory. simpleaf also exports probe-level counts for sub-gene analysis. Using these counts, we uncover differential expression masked by gene-level aggregation, pinpoint the transcript groups behind gene-level changes, and resolve splicing differences across cell types.",
+      "authors": [
+        "He, D.",
+        "Gao, Y.",
+        "Patro, R."
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764594",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764594.full.pdf",
+      "doi": "10.64898/2026.11.05.764594",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.54,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "领域上下文": 1.0,
+        "新鲜度": 0.99
+      },
+      "category_scores": {
+        "large-language-models": 5.54
+      },
+      "summary": {
+        "takeaway": "该工作将simpleaf扩展至基于探针的多重单细胞数据，实现快速、低内存的样本解复用与定量，并支持亚基因水平分析。",
+        "methods": "在piscem中以缓存友好的哈希字典索引小探针面板并直接进行k-mer查找，由线程代理分配解压与比对线程预算；扩展RAD格式和alevin-fry，采用样本级条码校正表与免排序外存归并，保留探针身份。在5个10x Genomics Flex数据集、44个样本上评估，并与cyto和Cell Ranger比较。",
+        "relevance": "该工具提升单细胞数据定量效率并输出探针级计数，为下游细胞聚类、标志基因识别和亚基因分析提供基础，与检索及数据处理流程相关。",
+        "caveat": "摘要仅报告在10x Genomics Flex探针数据上的评估，对其他平台或poly(A)数据的适用性未说明；运行时间与内存优势为特定数据集比较结果。"
+      },
+      "summary_mode": "openai"
+    }
+  ],
+  "fetch_report": {
+    "window_start": "2026-11-25",
+    "window_end": "2026-11-29",
+    "sources": {
+      "arxiv": {
+        "status": "ok",
+        "count": 0
+      },
+      "biorxiv": {
+        "status": "ok",
+        "count": 300
+      },
+      "pubmed": {
+        "status": "ok",
+        "count": 1
+      },
+      "semantic_scholar": {
+        "status": "error",
+        "count": 0,
+        "error": "HTTPError: 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=single+cell+perturbation+prediction&limit=40&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2CpublicationDate%2Curl%2CopenAccessPdf%2CexternalIds%2Cvenue%2"
+      }
+    },
+    "total": 301
+  },
+  "summary_report": {
+    "requested": 18,
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "openai": 18,
+    "fallback": 0,
+    "errors": []
+  }
+}
