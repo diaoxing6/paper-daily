@@ -1,0 +1,1715 @@
+{
+  "generated_at": "2026-12-05T08:02:12+00:00",
+  "timezone": "Asia/Singapore",
+  "papers": [
+    {
+      "id": "pubmed:43137590",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "BACKGROUND: Accurate prediction of cellular responses to drug perturbations could transform therapeutic discovery for Alzheimer's disease (AD) and AD-related dementia. However, existing artificial intelligence (AI) models rely on commercial non-brain cell lines that fail to reflect the heterogeneous cellular responses, especially in human brain-specific cellular contexts and disease-relevant pathological features. METHODS: Here, we address this fundamental limitation by creating the first large-scale, patient-derived drug perturbation atlas in human induced pluripotent stem cell (iPSC) derived neurons using a Drug-seq platform: a virtual cell model to predict brain-wide cellular responses to drug perturbations. We established a high-throughput drug-seq platform using human iPSC-derived neurons from healthy individuals and patients with AD/ADRD. RESULTS: We screened ∼2,000 United States Food and Drug Administration (FDA)-approved drugs and generated over 6,000 highly reproducible perturbation transcriptome profiles (cross-plate and biological replicate correlations > 0.95). Leveraging this dataset, we developed a multimodal virtual drugome model that incorporates three key components: i) cell type embeddings from 20 million human brain single-nucleus transcriptomes across 11 neurological disorders to capture cell type signatures using a single-cell foundation model; ii) small molecule foundation models pretrained 10 million compounds to capture drug signatures; and iii) protein sequence embeddings of highly variable genes to capture transcriptome features. Our virtual drug platform enables drug repurposing through the genome-wide transcriptome prediction of FDA-approved drug effects in human iPSC-derived neurons. Using auto-regressive transfer learning, the model demonstrates strong generalization to predict drug responses in unseen contexts, including untested cell types such as microglia and chemically similar drugs not presented in the original training data. We experimentally validated the top 100 model-predicted drugs in microglia and cerebral organoids using two independent AD patient iPSC lines. Top therapeutic candidates were further validated in patient iPSC-derived brain organoids and two complementary transgenic mouse models (5xFAD and PS19). CONCLUSION: In summary, we establish a scalable virtual drug platform for accelerating drug repurposing and combination therapy development in Alzheimer's disease and other dementia if broadly applied.",
+      "authors": [
+        "Feixiong Cheng",
+        "Zhigang Liu",
+        "Yuan Hou",
+        "Yuxin Yang",
+        "Andrew Pieper",
+        "Jeffrey Cummings"
+      ],
+      "published": "2026-12-04",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137590/",
+      "pdf_url": "",
+      "doi": "10.1002/alz71965_003996",
+      "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 22.48,
+      "matched_topics": [
+        "虚拟细胞",
+        "Cell Foundation Model",
+        "多组学扰动",
+        "药物扰动机制",
+        "检索增强与对齐",
+        "预训练"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "RAG",
+        "cell foundation model",
+        "drug perturbation",
+        "foundation model",
+        "perturbation atlas",
+        "single-cell foundation model",
+        "virtual cell"
+      ],
+      "score_breakdown": {
+        "虚拟细胞": 3.0,
+        "Cell Foundation Model": 5.4,
+        "多组学扰动": 2.55,
+        "药物扰动机制": 2.55,
+        "检索增强与对齐": 2.55,
+        "预训练": 2.7,
+        "领域上下文": 0.5,
+        "新鲜度": 2.03
+      },
+      "category_scores": {
+        "bio-computing": 17.23,
+        "large-language-models": 6.28,
+        "pretraining": 6.43
+      },
+      "summary": {
+        "takeaway": "构建了基于人iPSC来源神经元的大规模药物扰动图谱，并据此开发多模态虚拟药物组模型，用于预测AD/ADRD相关细胞对FDA药物的转录组响应与药物重定位。",
+        "methods": "使用Drug-seq平台在健康人和AD/ADRD患者iPSC来源神经元中筛选约2000种FDA批准药物，生成超过6000个扰动转录组谱；模型整合2000万人脑单核转录组的细胞类型嵌入、小分子基础模型以及高变基因的蛋白序列嵌入，并用自回归迁移学习泛化到未见细胞类型和化学相似药物；在微胶质细胞、脑类器官及5xFAD和PS19小鼠模型中验证候选药物。",
+        "relevance": "该工作直接对应虚拟细胞、Cell Foundation Model、多组学扰动和药物扰动机制等主题，展示了基础模型嵌入与扰动数据结合预测脑细胞药物响应的路径。",
+        "caveat": "摘要仅报告平台构建与验证流程，未给出具体预测性能数值或候选药物疗效统计；体外和小鼠验证不能直接等同于人体疗效，且模型向其他脑细胞类型和疾病背景的泛化仍需独立评估。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42546632",
+      "title": "GBFN: A gated bimodal fusion network leveraging foundation model embeddings for cancer drug sensitivity prediction.",
+      "abstract": "Despite recent progress in deep learning for cancer drug sensitivity prediction, many existing models still rely on task-specific representation learning or relatively simple multimodal fusion, which may limit their ability to capture complex drug-cell interactions. To address this issue, we developed GBFN, a gated bimodal fusion network for continuous IC50 prediction that integrates pretrained drug and cell-line representations. Specifically, drug embeddings were obtained from SMI-TED, whereas cell-line embeddings were derived from transcriptomic profiles using BulkFormer. These two modalities were then combined through a dimension-wise gated fusion module and used to predict IC50 values in matched drug-cell line pairs. On the CCLE-based benchmark, GBFN outperformed representative neural baselines, including GraphDRP, TGSA, and TransEDRP, and achieved the best overall performance, with an R² of 0.8714 and an RMSE of 0.8938. Moreover, ablation analysis showed that the model using drug features and cell-line expression data with gated fusion performed better than the corresponding model using direct concatenation, indicating that the improvement was associated with the fusion strategy rather than with the input modalities alone. In addition, cell-line expression data were more informative than mutation data in the present setting, and adding mutation data to the model using drug features and expression data did not further improve performance. Across major cancer types, GBFN maintained generally high cell-line-level predictive performance, and perturbation-based attribution identified biologically relevant transcriptomic programs in selected drug-cell line settings. Together, these findings support GBFN as a compact and effective framework for continuous drug response prediction.",
+      "authors": [
+        "Weijun Yang",
+        "Hongda Zhou",
+        "Xinxing Li",
+        "Zhihang Zheng",
+        "Buwen Liang"
+      ],
+      "published": "2026-09-13",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42546632/",
+      "pdf_url": "",
+      "doi": "10.1016/j.compbiolchem.2026.109265",
+      "venue": "Computational biology and chemistry",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 20.1,
+      "matched_topics": [
+        "药物扰动机制",
+        "检索增强与对齐",
+        "预训练",
+        "自监督与表示学习"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "RAG",
+        "drug response prediction",
+        "foundation model",
+        "representation learning"
+      ],
+      "score_breakdown": {
+        "药物扰动机制": 2.55,
+        "检索增强与对齐": 6.8,
+        "预训练": 7.0,
+        "自监督与表示学习": 2.55,
+        "新鲜度": 0.0
+      },
+      "category_scores": {
+        "bio-computing": 3.75,
+        "large-language-models": 8.0,
+        "pretraining": 10.75
+      },
+      "summary": {
+        "takeaway": "提出GBFN门控双模态融合网络，利用预训练药物和细胞系嵌入预测癌症药物敏感性，并在CCLE基准上优于多个代表性神经基线。",
+        "methods": "药物嵌入来自SMI-TED，细胞系嵌入由BulkFormer从转录组谱生成，二者经维度级门控融合模块组合后预测药物-细胞系配对的连续IC50；在CCLE基准上与GraphDRP、TGSA、TransEDRP比较，并进行消融和基于扰动的归因分析。",
+        "relevance": "该研究涉及药物扰动机制、预训练表示和自监督/表示学习，说明预训练基础模型嵌入加融合策略可用于药物响应预测。",
+        "caveat": "性能仅在CCLE基准及主要癌类型上评估，摘要未说明外部独立数据集验证；转录组比突变数据更有信息量的结论限于当前设置，归因结果不等同于因果机制。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.30.770286",
+      "title": "Graph Representation Learning for Predicting Irinotecan Nanocarrier Therapeutic Efficacy: A Physics-Informed Computational Framework",
+      "abstract": "Background: Irinotecan nanocarrier design remains empirical due to complex structure-function relationships in multi-component systems. Conventional machine learning uses fixed descriptors that fail to capture hierarchical architectural differences between nanocarriers with similar physicochemical profiles. Aim: We developed a graph-based learning framework to predict irinotecan/SN-38 nanocarrier therapeutic efficacy from structural and physicochemical data. Methods: A curated dataset of 67 formulations was encoded as heterogeneous graphs (nodes: core, coating, drug, functional moieties; edges: spatial/functional relationships). A graph neural network (GNN) predicted a composite efficacy score (0 to 1 scale) derived from loading efficiency, encapsulation efficiency, toxicity selectivity, and release quality. Random Forest, support vector regression, and Ridge Regression served as baselines. Results: The GNN achieved MSE = 0.0234, R2 = 0.842, and MAE = 0.112, outperforming all baselines (p < 0.001). Cross-validation confirmed generalizability (LOOCV R2 = 0.79; 5-fold R2 = 0.81 +/- 0.04). Loading (r = 0.783) and encapsulation (r = 0.742) efficiencies were the dominant predictors; optimal size (100 to 200 nm) and zeta potential (-10 to -30 mV) also contributed. The GNN correctly classified clinical liposomal irinotecan as high-efficacy (predicted 0.82 vs. reference 0.78). Conclusions: Graph representation learning resolves nanocarrier structure-function relationships inaccessible to descriptor-based models, providing a scalable platform for computation-guided formulation optimization.",
+      "authors": [
+        "Rahdar, A.",
+        "Fathi-Karkan, S.",
+        "Alencar, S."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770286",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770286.full.pdf",
+      "doi": "10.64898/2026.11.30.770286",
+      "venue": "pharmacology and toxicology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 15.58,
+      "matched_topics": [
+        "图谱构建与表示",
+        "自监督与表示学习"
+      ],
+      "matched_categories": [
+        "knowledge-graphs",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "graph representation learning",
+        "representation learning"
+      ],
+      "score_breakdown": {
+        "图谱构建与表示": 6.8,
+        "自监督与表示学习": 6.8,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "knowledge-graphs": 8.78,
+        "pretraining": 8.78
+      },
+      "summary": {
+        "takeaway": "提出基于异质图神经网络的物理信息框架，从纳米载体结构与理化数据预测伊立替康/SN-38纳米载体的综合治疗效能。",
+        "methods": "整理67个配方，将核心、包覆层、药物和功能基团编码为异质图节点，空间/功能关系为边；GNN预测由载药效率、包封效率、毒性选择性和释放质量构成的综合效能分数，并与随机森林、支持向量回归和岭回归比较，采用LOOCV和5折交叉验证。",
+        "relevance": "该工作属于图谱构建与表示及自监督/表示学习方向，展示图表示学习处理复杂结构-功能关系的潜力。",
+        "caveat": "数据集仅67个配方，规模较小；效能分数为多指标复合定义，摘要未说明其外部临床或实验验证范围；预测关联不等于明确的因果结构机制。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43136895",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "Progress in identifying pathogenic drivers and therapeutic targets in neurodegenerative disease has been constrained by experimental bottlenecks. Animal models frequently fail to translate to human biology, while cellular systems-although promising-are costly, heterogeneous, and difficult to scale across laboratories. As a result, hypothesis evaluation remains slow and fragmented. Advances in perturbation-based single-cell assays and artificial intelligence now enable the construction of virtual cells: computational systems that model cellular state, response, and causality. PARTHENON is a virtual-cell platform designed to function as a digital wet lab, enabling rapid, large-scale in silico experimentation for neurodegenerative disease research METHODS: PARTHENON integrates curated neurological datasets through automated ingestion pipelines linked to large shared data ecosystems, transforming them into families of virtual cells representing distinct cell types, genetic backgrounds, and disease states. Initial development focuses on microglia, using a unified perturbation-response corpus assembled from multiple CRISPRi/CROP-seq systems and iPSC-derived microglial protocols. The platform employs set-based deep learning architectures to model populations of cells, rather than individual observations, capturing distributional shifts induced by genetic perturbations. Forward generative models predict post-perturbation gene expression and cellular states, while inverse discriminative models infer perturbations most likely to drive transitions between states. A multi-agent reasoning loop enables hypothesis testing, simulation, and iterative validation, with reinforcement learning informed by wet-lab feedback RESULTS: In preliminary validation, PARTHENON demonstrates high accuracy in modeling microglial expression and state. Forward modeling achieves strong concordance between predicted and observed post-perturbation gene expression (Pearson correlation ∼0.80), while inverse modeling accurately ranks causal perturbations, reaching ∼56% top-1 and ∼90% top-10 validation accuracy. These results support reliable causal inference, state targeting, and hypothesis prioritization within complex neuroinflammatory programs CONCLUSION: PARTHENON represents a step toward democratized, scalable experimental biology-placing a functional wet lab on researchers' laptops. By enabling near-infinite in silico experiments across validated virtual cell types, the platform accelerates therapeutic hypothesis evaluation while reducing experimental cost and complexity. Ongoing work will expand PARTHENON to additional cell classes, integrate richer multi-omic data, and validate predictions across independent datasets, with the goal of transforming how neurodegenerative disease biology is interrogated and translated.",
+      "authors": [
+        "Ravi Solanki",
+        "Pouya Niki",
+        "Javkhlan-Ochir Ganbat",
+        "Jonathan Hoover",
+        "Donal Byrne"
+      ],
+      "published": "2026-12-04",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136895/",
+      "pdf_url": "",
+      "doi": "10.1002/alz71965_011001",
+      "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 15.18,
+      "matched_topics": [
+        "虚拟细胞",
+        "机制推理",
+        "检索增强与对齐",
+        "强化学习"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models",
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "causal inference",
+        "reinforcement learning",
+        "virtual cell"
+      ],
+      "score_breakdown": {
+        "虚拟细胞": 3.0,
+        "机制推理": 2.4,
+        "检索增强与对齐": 2.55,
+        "强化学习": 3.0,
+        "领域上下文": 1.0,
+        "新鲜度": 2.03
+      },
+      "category_scores": {
+        "bio-computing": 9.63,
+        "large-language-models": 6.78,
+        "reinforcement-learning": 7.23
+      },
+      "summary": {
+        "takeaway": "介绍PARTHENON虚拟细胞平台，以数字湿实验室方式集成扰动单细胞数据和深度学习模型，支持神经退行性疾病中因果扰动推断与假设优先级排序。",
+        "methods": "通过自动摄取流程整合神经科学数据集，构建代表不同细胞类型、遗传背景和疾病状态的虚拟细胞家族；初期聚焦微胶质细胞，汇合CRISPRi/CROP-seq与iPSC来源微胶质细胞扰动响应数据；采用集合式深度学习、正向生成模型预测扰动后表达状态、逆向判别模型推断驱动状态转变的扰动，并有多智能体推理与强化学习反馈循环。",
+        "relevance": "该研究直接对应虚拟细胞、机制推理、检索增强与对齐及强化学习等主题，是虚拟细胞平台用于神经疾病因果推断的代表性工作。",
+        "caveat": "摘要仅报告初步验证（正向预测Pearson相关约0.80，逆向top-1约56%、top-10约90%），尚属微胶质细胞和有限数据范围；平台向其他细胞类别和多组学数据的扩展仍在进行中，独立外部验证有限。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.03.04.709491",
+      "title": "What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability",
+      "abstract": "Foundation models trained on protein and DNA sequences are increasingly used to interpret variants, design drugs, and predict gene regulation. Existing methods can reveal what biological information these models encode, leaving open how that information shapes their predictions. Sparse autoencoders decompose model activations into features, with only a small subset active for a given input. Some of these features align with recognizable biological concepts. We review studies of sparse dictionary learning published or posted from 2024 to 2026. They cover protein and genomic language models, pathology vision transformers, single-cell foundation models, and protein structure generators. Studies using different architectures and evaluation methods have recovered features associated with protein secondary structure, functional domains, and genomic regulatory elements such as transcription factor binding sites. Matching features to annotations can introduce circularity when the annotations and training sequences come from the same resources. We assess three aspects of the evidence for SAE features. Annotation matching measures their association with known biological properties. Interventions test whether changing a feature's activation affects the model's predictions. Comparisons with independent experimental data test whether predictions based on a feature agree with measured biological effects. We identify randomized baselines, reproducibility checks, and prospective experiments as priorities for connecting feature recovery to biological understanding. This framework clarifies when a recovered feature can help explain a model's predictions and when it can guide an experiment in biology.",
+      "authors": [
+        "Makus, Y. V.",
+        "Orlov, A. V.",
+        "Ashniev, G. A.",
+        "Nikitin, P. I.",
+        "Orlova, N. N."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.03.04.709491",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.03.04.709491.full.pdf",
+      "doi": "10.64898/2026.03.04.709491",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 14.88,
+      "matched_topics": [
+        "Cell Foundation Model",
+        "预训练"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "cell foundation model",
+        "foundation model",
+        "single-cell foundation model"
+      ],
+      "score_breakdown": {
+        "Cell Foundation Model": 5.4,
+        "预训练": 7.0,
+        "领域上下文": 0.5,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "bio-computing": 7.88,
+        "pretraining": 9.48
+      },
+      "summary": {
+        "takeaway": "综述2024至2026年稀疏自编码器在生物基础模型可解释性中的研究，提出从特征恢复走向机制解释的证据评估框架。",
+        "methods": "回顾蛋白质与基因组语言模型、病理视觉Transformer、单细胞基础模型和蛋白质结构生成器中的稀疏字典学习研究；从注释匹配、干预实验和与独立实验数据比较三方面评估SAE特征证据，并指出随机基线、可复现性检查和前瞻性实验等优先事项。",
+        "relevance": "该文对应Cell Foundation Model与预训练主题，讨论基础模型内部计算内容及可解释性评估，对理解虚拟细胞和生物基础模型的可信度有直接意义。",
+        "caveat": "作为综述，不提供新的统一实验验证；作者明确指出注释匹配可能因注释与训练序列同源而产生循环性，且将特征恢复连接到生物学理解仍需前瞻性实验。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43136409",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "abstract": "BACKGROUND: Aberrant lipid metabolism and abnormal lipid droplet (LD) accumulation in the brain have emerged as key features of Alzheimer's Diseases (AD). Studies have shown cell-type-specific metabolic alterations leading to AD pathophysiology, but the systems-level metabolic rewiring and intercellular interactions among different brain cell types driving LD accumulation remain poorly understood. METHODS: We developed BrainMultiCell-GEM, the first integrative genome-scale metabolic (GEM) network of human brain cell types, by leveraging single-nucleus RNA-sequencing (snRNA-seq) data from two large AD cohorts: the Religious Orders Study and Memory and Aging Project (ROSMAP) and Seattle Alzheimer's Disease Brain Cell Atlas (SEA-AD). BrainMultiCell-GEM explicitly models neuronal, astrocytic, and microglial metabolism, enabling simulation of both intracellular metabolic states and intercellular metabolic crosstalk. We refined the metabolic networks using metabolomics data from human induced pluripotent stem cells (iPSCs)-derived neurons and cerebrospinal fluid (CSF) to ensure physiological accuracy. Using BrainMultiCell-GEM, we performed in silico metabolic analysis of ROSMAP snRNA-seq data to identify AD-associated, cell-type-specific metabolic rewiring and disrupted intercellular interactions associated with LD accumulation. Reinforcement learning approaches were also applied to align simulations with neuroimaging data. RESULTS: We report the first in silico integrative metabolic network of brain cell types, namely, BrainMultiCell-GEM, comprising of 7511 metabolites, 11067 metabolic reactions, and 6400 genes. Model simulations predicted increased LD accumulation in AD brains, concordant with brain atrophy and disrupted energy metabolism. Brain cell-type-specific analyses showed metabolic alterations in glycerophospholipid metabolism and fatty acid oxidation in microglia and astrocyte in AD. These alterations were associated with dysregulation of PNPLA3 and LPIN1 in microglia, and ADH5 and ADH7 in astrocytes, highlighting cell-type-specific metabolic capabilities. The BrainMultiCell-GEM highlights disrupted intercellular crosstalk among neurons, astrocytes, and microglia, including altered dihydroxyacetone phosphate, D-lactate, and glycine, implicating impaired metabolic cooperation/crosstalk as a driver of lipid pathology in AD. CONCLUSION: We present the first curated integrative metabolic network of human brain cell types, namely BrainMultiCell-GEM, enabling mechanistic inference of cell-type-specific metabolic dysfunction and intercellular metabolic failure in AD. Our findings identify convergent metabolic pathways and metabolic crosstalk that underlies LD accumulation in AD, providing a powerful systems biology framework for identifying therapeutic targets for AD.",
+      "authors": [
+        "Boyu Jiang",
+        "Priyanka Baloni"
+      ],
+      "published": "2026-12-04",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136409/",
+      "pdf_url": "",
+      "doi": "10.1002/alz71965_006792",
+      "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 11.68,
+      "matched_topics": [
+        "机制推理",
+        "检索增强与对齐",
+        "强化学习"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models",
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "mechanistic inference",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "机制推理": 2.4,
+        "检索增强与对齐": 2.55,
+        "强化学习": 3.0,
+        "领域上下文": 0.5,
+        "新鲜度": 2.03
+      },
+      "category_scores": {
+        "bio-computing": 6.13,
+        "large-language-models": 6.28,
+        "reinforcement-learning": 6.73
+      },
+      "summary": {
+        "takeaway": "构建首个整合人脑多种细胞类型的基因组尺度代谢网络BrainMultiCell-GEM，用于模拟AD中细胞类型特异的代谢重编程、细胞间代谢串扰与脂滴积累。",
+        "methods": "利用ROSMAP和SEA-AD两个AD队列的单核RNA测序数据构建神经元、星形胶质细胞和小胶质细胞的整合代谢网络，并用iPSC来源神经元代谢组和脑脊液代谢组数据精炼；进行AD相关代谢模拟，并应用强化学习使模拟与神经影像数据对齐。",
+        "relevance": "该研究涉及机制推理、检索增强与对齐及强化学习，展示系统级代谢网络与单细胞数据结合推断AD细胞类型特异代谢机制的路径。",
+        "caveat": "模型基于计算模拟和公共队列数据，摘要中的代谢改变与脂滴积累关联属于预测性推断，需实验验证；网络精炼依赖有限代谢组数据，强化学习对齐的具体贡献和泛化性未在摘要中量化。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43118242",
+      "title": "Cross-tissue transfer of probes and thresholds for gene regulatory network evaluation with scGPT and geneformer.",
+      "abstract": "Can a probe chosen to evaluate gene regulatory networks in one single-cell context be transferred to another, and does adding cells make that choice transferable? We evaluated seven probes in scGPT and Geneformer V2-104M using kidney, lung and a pooled immune compartment. Two probes were model-free expression statistics and five were model-derived. Nested budgets ranged from 30 to 1,000 cells, with independently resampled chains conditional on fixed atlas pools. Reference-edge recovery used expected average precision under random ordering of tied scores, divided by reference prevalence and averaged over three overlapping regulatory resources. A within-context selection comparator separated total transfer loss from excess loss associated with changing context. At 1,000 cells, held-out menu comparisons favored expression statistics under reference-mean fold-enrichment. Every chain selected an expression statistic within each context, and within-context regret was zero. Native-universe excess regret nevertheless remained 0.206 fold-enrichment units in scGPT and 0.203 in Geneformer. Paired 30-to-100-cell comparisons did not support an abrupt decline. Restricting both models to a much smaller shared candidate universe gave excess 0.00198 in scGPT (nominal 95% conditional interval -0.15-0.084) and 0.114 in Geneformer (-0.131-0.439), so clearly positive loss was not robust to that restriction. Joint probe/threshold selection retained 1,000-cell total F1 regret of 0.016 and 0.0324, respectively. Diagnostics identified substantial five-step integrated-gradient completeness errors and early joint-interpolation displacement, without establishing a single cause of probe accuracy. The results distinguish reproducible selection from transferability under a specified evaluation setting. They support target-context calibration and explicit candidate-universe and attribution checks, rather than an intrinsic tissue mechanism or a universal cell-budget transition. Regulatory annotations, overlapping cell resamples and limited chain replication bound biological generalization.",
+      "authors": [
+        "Ihor Kendiukhov"
+      ],
+      "published": "2026-12-01",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118242/",
+      "pdf_url": "",
+      "doi": "10.1371/journal.pone.0352924",
+      "venue": "PloS one",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 11.63,
+      "matched_topics": [
+        "GRN / Regulon",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 6.4,
+        "检索增强与对齐": 2.55,
+        "领域上下文": 0.5,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "bio-computing": 9.08,
+        "large-language-models": 5.23
+      },
+      "summary": {
+        "takeaway": "系统评估在scGPT和Geneformer中，用于基因调控网络评价的探针和阈值能否跨组织迁移，发现可复现的探针选择并不等于可迁移，强调目标情境校准和候选宇宙检查。",
+        "methods": "在肾脏、肺和合并免疫区室中评估7种探针（2种无模型表达统计量和5种模型衍生探针），细胞预算30至1000，采用嵌套预算和独立重采样链；以参考边恢复的期望平均精度衡量，并设置情境内选择比较器区分总迁移损失与情境改变带来的超额损失。",
+        "relevance": "该文直接对应GRN/Regulon主题，讨论单细胞基础模型用于基因调控网络评估时的可迁移性和评价方法学。",
+        "caveat": "结果受调控注释、重叠细胞重采样和有限链重复限制，生物泛化性有限；作者明确未确立探针准确性的单一原因，也未支持普适的细胞预算转变或内在组织机制。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.30.770306",
+      "title": "COMET: Inferring Cell-State Transitions and Gene Regulatory Networks from Unpaired Single-Cell Multiomics",
+      "abstract": "Cell state transitions underlie fundamental biological processes like cellular differentiation, development, and disease, yet inferring their direction and associated regulatory programs from single-cell snapshots remains a major challenge. Most trajectory inference methods require prior biological knowledge to orient inferred trajectories. Splicing-based RNA velocity provides directional information but depends on reliable quantification of spliced and unspliced transcripts and assumptions about RNA kinetics. Integrating chromatin accessibility with gene expression provides complementary regulatory information, but connecting directed trajectories with continuously varying gene regulatory networks (GRNs) remains challenging, especially when modalities are measured in different cells. Here, we present COMET, a framework that integrates unpaired single-cell RNA sequencing (scRNA-seq) and single-cell ATAC sequencing (scATAC-seq) data to infer directed cell-state transitions and cell-specific GRNs. COMET orients trajectories using graph-based estimates of cell-state progression, with an origin selected based on chromatin-accessibility patterns. Where these estimates provide weak directional information, accessibility-expression residuals provide an additional local directional signal motivated by chromatin priming. In parallel, COMET learns motif-constrained, sparse cell-specific GRNs through a masked gene expression reconstruction objective, allowing inferred regulatory programs to vary continuously across cells and resolving the regulators associated with distinct cellular fates. These inferred GRNs also provide a regulatory-informed tilt to the trajectory, refining the direction of cell-state progression. Across diverse biological processes, COMET recovers biologically meaningful trajectories while characterizing regulatory programs associated with various cellular fates, providing an interpretable framework for connecting chromatin dynamics, gene regulation, and cell-state transitions from unpaired data.",
+      "authors": [
+        "Chatterjee, S.",
+        "Canter, E.",
+        "Shi, L.",
+        "Zhang, M.",
+        "Zweig, A.",
+        "Myers, J. D.",
+        "Dumitrascu, B.",
+        "Azizi, E."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770306",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770306.full.pdf",
+      "doi": "10.64898/2026.11.30.770306",
+      "venue": "genomics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 10.38,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 6.4,
+        "领域上下文": 2.0,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "bio-computing": 10.38
+      },
+      "summary": {
+        "takeaway": "提出COMET框架，从非配对的scRNA-seq和scATAC-seq数据推断有向细胞状态转变及细胞特异基因调控网络。",
+        "methods": "利用基于图的细胞状态进展估计并以染色质可及性模式选择起点来定向轨迹；在方向信息弱时用可及性-表达残差提供局部方向信号；通过掩码基因表达重建目标学习基序约束的稀疏细胞特异GRN，并用推断的GRN对轨迹方向进行调控信息校正。",
+        "relevance": "该研究属于GRN/Regulon方向，连接染色质动态、基因调控与细胞状态转变，且支持非配对多组学数据，具有方法学相关性。",
+        "caveat": "摘要未提供定量基准或与其他轨迹/GRN方法的系统比较；方法依赖染色质 priming 等假设，非配对数据下的方向推断和GRN准确性仍需独立验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.30.768344",
+      "title": "SCapyNetworks: a web server for single-cell transcriptomics data analysis pipeline for inferring gene regulatory networks",
+      "abstract": "Analysis of single-cell transcriptomics data (scRNA-seq) provides insight into cellular het-erogeneity and cell type-specific variation in gene expression patterns. However, inference of the un-derlying gene regulatory network is often less investigated. Also, existing tools for single-cell data analysis often require significant computational expertise and cover only limited parts of the analytical pipeline. Here we present SCapyNetworks, a web-based platform and standalone tool that integrates single-cell RNA-seq (scRNA-seq) data analysis steps, from preprocessing and differential gene ex-pression analysis to gene regulatory network (GRN) inference. Designed to be intuitive and easily accessible, our tool simplifies the analysis of diverse single-cell datasets. The key features of our tool, its implementation, and a demonstration of its utility through a representative use case are presented here.",
+      "authors": [
+        "Basu, S.",
+        "Das, T.",
+        "Tiwari, S.",
+        "Mishra, R. K.",
+        "Pandey, R.",
+        "Pandey, V."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.768344",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.768344.full.pdf",
+      "doi": "10.64898/2026.11.30.768344",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 10.38,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 6.4,
+        "领域上下文": 2.0,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "bio-computing": 10.38
+      },
+      "summary": {
+        "takeaway": "提出网页平台兼独立工具 SCapyNetworks，将 scRNA-seq 分析从预处理、差异表达到基因调控网络推断整合为可访问的统一流程。",
+        "methods": "摘要称其为网页与独立工具，集成 scRNA-seq 预处理、差异基因表达分析和 GRN 推断，并通过一个代表性用例演示实用性；未给出具体算法与数据集细节。",
+        "relevance": "直接对应 GRN/Regulon 主题，降低单细胞调控网络推断的计算门槛，覆盖现有工具常仅涉及的部分分析环节。",
+        "caveat": "摘要未提供推断算法、性能评估或与现有工具的定量比较，实际准确性未知。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43129298",
+      "title": "A Three-Dimensional Gene Regulatory Network Reveals Sustained Symbiotic Signaling and Master Regulators in Soybean-Rhizobium Symbiosis.",
+      "abstract": "Leguminous nodules are symbiotic nitrogen-fixing organs formed by rhizobial-legume interactions, requiring massive transcriptional reprogramming during infection, nodule organogenesis, and nitrogen fixation. However, whether rhizobial signaling continuously regulates these processes remains largely unknown. Here, using RNA-seq of soybean (Glycine max) roots and nodules at 10 time points after inoculation with Bradyrhizobium diazoefficiens USDA110, we established a temporally hierarchical gene regulatory network comprising 705 transcriptional regulators, and identified two master regulators, GmERF15a and GmDFN1, which positively regulate nodule formation and nitrogen fixation, respectively. Notably, GmCYCLOPS and GmNSP1, primary transcription factors in symbiotic signaling, continuously regulate gene expression throughout nodule development, revealing a three-dimensional gene regulatory network sustained by constant symbiotic signaling. Our study provides a molecular blueprint for engineering symbiotic nodulation and nitrogen fixation in plants.",
+      "authors": [
+        "Yimian Chen",
+        "Jing Liu",
+        "Xiaotong Hu",
+        "Jiu Wang",
+        "Xu Chen",
+        "Chunmei He",
+        "Yaqi Peng",
+        "Mengran Yang",
+        "Xuelu Wang"
+      ],
+      "published": "2026-12-04",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129298/",
+      "pdf_url": "",
+      "doi": "10.1002/exp2.70260",
+      "venue": "Exploration (Beijing, China)",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 10.13,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 6.4,
+        "领域上下文": 0.5,
+        "新鲜度": 2.03
+      },
+      "category_scores": {
+        "bio-computing": 10.13
+      },
+      "summary": {
+        "takeaway": "基于大豆根与根瘤10个时间点的 RNA-seq 构建时间分层 GRN，识别 GmERF15a 和 GmDFN1 为分别正向调控结瘤与固氮的主调控因子，并提出共生信号持续维持的三维调控网络。",
+        "methods": "对接种 Bradyrhizobium diazoefficiens USDA110 后的大豆根和根瘤进行多时间点 RNA-seq，构建含705个转录调控因子的时序分层基因调控网络，并分析 GmCYCLOPS 与 GmNSP1 的动态调控。",
+        "relevance": "对应 GRN/Regulon 主题，展示时序表达数据驱动的植物共生调控网络推断与主调控因子识别。",
+        "caveat": "主调控因子功能仅由网络推断得出，摘要未说明是否经遗传或实验验证；结论基于单一共生体系。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.24.768982",
+      "title": "RNA profile selection and reuse in pseudo-multiome construction influence downstream gene regulatory network inference",
+      "abstract": "Computational integration of separately measured single-cell RNA sequencing (scRNA-seq) and chromatin accessibility (scATAC-seq) enables enhancer-linked gene regulatory network (GRN) inference, but the effects of RNA-ATAC partner selection and repeated RNA profile assignments on downstream networks remain incompletely characterized. In this study, we applied two previously published pairing constructions to a longitudinal pediatric acute myeloid leukemia cohort as inputs to SCENIC+ and found that they produced substantially divergent inferred networks: shared eRegulons exhibited median cell-type activity correlations of 0.72 to 0.81, whereas median target-gene Jaccard indices ranged from 0.07 to 0.10 across diagnosis and relapse samples. To separately quantify the effects of RNA partner selection and RNA reuse on the downstream network, we benchmarked pairing constructions against native-pairing SCENIC+ networks in peripheral blood and bone marrow datasets, with reuse multiplicities matched in the bone marrow comparison. In the bone marrow benchmark, inference-based pairing recovered more native RNA-ATAC partners than random pairing (982 versus 209 of 69,249 cells at reuse 2.008) but showed lower agreement across all seven network metrics. Across increasing reuse levels, the relative advantage of inference-based pairing reversed, accompanied by lower retention of within-cell-type AUCell variance than reuse-matched random pairing (94.9% versus 99.9% at reuse 2.008). A low-reuse random pairing approach was subsequently applied to the longitudinal leukemia cohort, substantially altering the inferred networks and yielding 55 candidate relapse-associated eRegulons, whose expression-score changes showed directional agreement in 59 paired adult AML patients. Our study demonstrates that cell-matching accuracy and cell-type activity correlation do not necessarily predict downstream GRN agreement, highlighting the importance of evaluating RNA reuse and input-construction sensitivity in multimodal regulatory inference.",
+      "authors": [
+        "Zheng, C.",
+        "Zhai, T.",
+        "Wang, Z.",
+        "Shen, L."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768982",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768982.full.pdf",
+      "doi": "10.64898/2026.11.24.768982",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.98,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network",
+        "regulon"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 7.0,
+        "领域上下文": 1.0,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "bio-computing": 9.98
+      },
+      "summary": {
+        "takeaway": "系统表明，在伪多组学构建中 RNA-ATAC 配对方式与 RNA 重复使用会显著改变 SCENIC+ 推断的 GRN，细胞匹配准确性和细胞类型活性相关性并不能预测下游网络一致性。",
+        "methods": "在纵向儿童 AML 队列中用两种已发表配对构建方式输入 SCENIC+；在外周血和骨髓数据中以原生配对网络为基准，比较 RNA 伙伴选择与 RNA 复用倍数的影响，并将低复用随机配对应用于白血病队列。",
+        "relevance": "直接针对 GRN/Regulon 推断的输入构建敏感性，对基于 scRNA-seq 与 scATAC-seq 整合的调控网络方法学评估有参考价值。",
+        "caveat": "结论基于 SCENIC+ 与伪多组学配对策略，向其他 GRN 方法或数据类型的可推广性未在摘要中说明。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.28.769894",
+      "title": "Genomic hallucinations are largely absent in frontier large language models",
+      "abstract": "Large language models (LLMs) are increasingly used in genomic research, but early benchmarks showed that they often give plausible but false answers to basic genomics questions. Such benchmarks are usually run once, while models change within months. Here, we re-tested the 450 GeneTuring questions from 2023 on 24 LLMs released between June 2023 and November 2026, without web search or tools. Confident wrong answers declined from 46% for the earliest model (GPT-3.5 Turbo, released in June 2023) to as low as 0.2% in the eight frontier models released since July 2026, mainly because these models answered \"I don't know\" to questions that require a database lookup. When required to answer these questions, frontier models answered only 8.5% of them correctly. New questions from NCBI gave similar results. Claude Opus 5.5 reached the highest score of all models (49%, compared with 23% for GPT-3.5 Turbo), converted 98% of Ensembl IDs to gene symbols and placed all well-studied genes on the correct strand, while Gemini 4 Carbon gave the fewest confident wrong answers (0.2%). On 240 new questions, frontier models answered up to 87% correctly (GPT-6.1 Sol, compared with 34% for GPT-3.5 Turbo) and translated coding sequences, which no model released before 2025 did. However, database lookups and recent changes in gene nomenclature still require additional tools, and several frontier models assigned a chromosome to gene symbols that do not exist. Thus, frontier LLMs largely recognize the limits of their genomic knowledge, and the near absence of hallucinations suggests that they can be used more reliably in genomic research.",
+      "authors": [
+        "Rust, R."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769894",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769894.full.pdf",
+      "doi": "10.64898/2026.11.28.769894",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.48,
+      "matched_topics": [
+        "大语言模型"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "领域上下文": 0.5,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "large-language-models": 9.48
+      },
+      "summary": {
+        "takeaway": "重新测试 GeneTuring 等问题显示，2026年7月后发布的前沿 LLM 自信错误答案大幅减少，主要因对需数据库查询的问题回答“我不知道”，但在被迫作答时正确率仅8.5%。",
+        "methods": "在无网络搜索和工具条件下，用2023年 GeneTuring 的450题测试2023年6月至2026年11月发布的24个 LLM，并补充 NCBI 新问题和240道新题，评估答案正确性、ID 转换和链方向等。",
+        "relevance": "对应大语言模型主题，为 LLM 在基因组研究中的可靠性与知识边界提供更新证据。",
+        "caveat": "基准题以问答形式为主，不能直接推广到复杂分析任务；数据库查询与基因命名更新仍需外部工具。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43133999",
+      "title": "Organ context dominates cell identity across a multi-organ single-cell atlas of grapevine.",
+      "abstract": "How transcriptional programs defining cell identity are maintained or remodeled across organ contexts remains a fundamental question in plant biology, particularly in long-lived perennials. We generated a multi-organ single-nucleus transcriptomic atlas of the dwarf grapevine cultivar Pixie, comprising over 220 000 nuclei from nine organs across vegetative and reproductive development, each sampled in two biological replicates. We annotated 46 distinct cell types and anatomical structures, reconstructed developmental trajectories within selected cell types, and inferred gene regulatory networks at cell-type resolution. Organ identity accounted for 65% of regulon activity variance across the atlas compared with only 17% for cell type, demonstrating that organ context is the dominant driver of transcriptional variation in most shared cell types. Broadly distributed cell types including epidermis and xylem parenchyma underwent extensive organ-specific reprogramming, while companion cells maintained organ-independent regulatory programs across all nine organs, representing the stable end of a continuum of transcriptional plasticity. This finding suggests that companion cell identity is buffered against organ context, consistent with their invariant role in phloem loading. This atlas establishes a reference framework for dissecting gene regulatory network organization across organs in a perennial crop and provides a resource for cell-type-resolved functional genomics in grapevine and other woody perennials.",
+      "authors": [
+        "Maria-Sole Bonarota",
+        "Rosa Figueroa-Balderas",
+        "Noé Cochetel",
+        "Dario Cantu"
+      ],
+      "published": "2026-12-04",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133999/",
+      "pdf_url": "",
+      "doi": "10.1111/tpj.71277",
+      "venue": "The Plant journal : for cell and molecular biology",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 9.03,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network",
+        "regulon"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 4.8,
+        "领域上下文": 1.0,
+        "新鲜度": 2.03
+      },
+      "category_scores": {
+        "bio-computing": 9.03
+      },
+      "summary": {
+        "takeaway": "构建葡萄九个器官、逾22万个核的单核转录组图谱，发现器官身份解释65%的 regulon 活性方差，远超细胞类型的17%，表明器官背景主导共享细胞类型的转录程序。",
+        "methods": "对矮化葡萄品种 Pixie 的九个营养与生殖器官各取两个生物学重复进行单核 RNA-seq，注释46种细胞类型与解剖结构，重建发育轨迹并在细胞类型分辨率推断 GRN。",
+        "relevance": "对应 GRN/Regulon 主题，以 regulon 活性量化器官与细胞类型对调控程序的相对贡献。",
+        "caveat": "基于单一栽培品种与单核数据，方差分解结果是否适用于其他物种或组织未在摘要中说明。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.29.770096",
+      "title": "A Large Language Model-Driven Nanozyme Database Enables Machine Learning-Guided Discovery of Hydrolase Mimics",
+      "abstract": "Nanozymes are nanomaterials with enzyme-like catalytic activities that have attracted considerable research interest and accumulated massive literature results. However, given the highly heterogeneous and scattered nature of nanozyme data, the absence of a highly efficient, comprehensive, and sustainable data-extraction strategy to construct the universal large-scale nanozyme database has become a critical bottleneck, seriously limiting the data-driven rational design of nanozymes. Herein, a multi-turn-large language model (LLM) framework (termed Triple LLM) integrating prompt engineering with self-reflection/correction mechanisms is developed to achieve high performance in accuracy (0.906), recall (0.873), and scalability for complex heterogeneous data extraction. Subsequently, large-scale data extraction is performed to construct the nanozyme database, comprising nearly 70000 pieces of data entries from 3939 publications with sustainable update capability. Furthermore, machine learning (ML) models are developed for multi-label classification of seven enzyme-like types and, in particular, for regression of hydrolase-like activity, achieving high performance with an area under the receiver operating characteristic curve (AUC) of 0.95 and a coefficient of determination (R2) of 0.64, respectively, which demonstrates the availability and value of the database. SHapley Additive exPlanations (SHAP) analysis reveals the relationships captured by the models between features and enzyme-like activity. Finally, the optimized classification and regression models are applied for global screening of the database, recovering potential false-negative materials in the original data and identifying candidates for highly active hydrolase-like nanozymes. This study offers a generalizable strategy for extracting complex heterogeneous data from the literature to construct large-scale databases across different research domains, and demonstrates the potential of ML for data-driven rational design based on such databases.",
+      "authors": [
+        "Du, J.",
+        "Tang, Y.",
+        "Zhu, C.",
+        "Jiang, B.",
+        "Chen, Y.",
+        "Zhang, B.",
+        "Wei, H."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770096",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770096.full.pdf",
+      "doi": "10.64898/2026.11.29.770096",
+      "venue": "biochemistry",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 8.98,
+      "matched_topics": [
+        "大语言模型"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "large-language-models": 8.98
+      },
+      "summary": {
+        "takeaway": "开发多轮 LLM 框架 Triple LLM 从文献抽取纳米酶数据，构建近7万条记录、覆盖3939篇文献的可更新数据库，并用机器学习实现酶样类型分类与水解酶活性回归及候选材料筛选。",
+        "methods": "结合提示工程与自我反思/纠正机制的多轮 LLM 抽取，报告准确率0.906、召回率0.873；随后训练多标签分类与回归模型，并用 SHAP 解释特征。",
+        "relevance": "对应大语言模型主题，展示 LLM 驱动的异构文献数据抽取与下游机器学习建模。",
+        "caveat": "性能指标来自作者自建评测；数据库覆盖范围与抽取偏倚、以及候选纳米酶的实验验证情况在摘要中未充分说明。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42743600",
+      "title": "Mapping the Immune cell-specific gene regulatory network in bipolar disorder: A framework from scTWMR to exploratory drug-target annotation.",
+      "abstract": "BACKGROUND: Although the involvement of the immune system in the genetic susceptibility of bipolar disorder (BD) is widely acknowledged, the causal relationship between gene expression in specific immune cell subtypes and BD requires systematic elucidation. METHODS: We implemented an analytical framework integrating single-cell transcriptome-wide Mendelian randomization (scTWMR) with colocalization analysis. This approach utilized cis-expression quantitative trait loci (cis-eQTLs) derived from 14 distinct immune cell types as instrumental variables to interrogate BD genome-wide association study (GWAS) summary statistics (comprising 41,917 cases and 371,549 controls). Subsequent investigations encompassed functional enrichment analysis, protein-protein interaction (PPI) network construction, phenome-wide association study (PheWAS), and performed an exploratory drug-target annotation. RESULTS: Our analysis identified 33 gene-immune cell associations. Colocalization analysis provided robust evidence (PPH4 > 90%) for shared causal variants implicating the MAD1L1, APOM, and NFKBIL1 loci. Significantly enriched biological pathways included cell cycle regulation, circadian rhythm entrainment, and neuroinflammation. The PPI network revealed a core regulatory module centered on histone-encoding and immune-related genes. Exploratory drug-target annotation nominated compounds for further investigation for compounds targeting APOM, TMEM258, and NFKBIL1. CONCLUSION: This study systematically delineates a genetically supported regulatory network of immune cell-specific gene expression in BD, predominantly implicating CD8⁺ effector T cells, plasma cells, and B cells. The findings corroborate established pathological pathways while uncovering novel cell type-specific therapeutic targets, thereby providing a genetic framework for prioritizing candidate targets for future investigation.",
+      "authors": [
+        "Xin Mo",
+        "Dongren Sun",
+        "Fangfang Li",
+        "Danqi Wang",
+        "Yunjiao Deng",
+        "Yiwei Liao"
+      ],
+      "published": "2026-10-08",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42743600/",
+      "pdf_url": "",
+      "doi": "10.1016/j.psychres.2026.117451",
+      "venue": "Psychiatry research",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 8.6,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 6.4,
+        "领域上下文": 1.0,
+        "新鲜度": 0.0
+      },
+      "category_scores": {
+        "bio-computing": 8.6
+      },
+      "summary": {
+        "takeaway": "整合单细胞转录组孟德尔随机化与共定位分析，勾画双相障碍免疫细胞特异基因调控网络，识别33个基因-免疫细胞关联，并提名 APOM、TMEM258、NFKBIL1 等探索性药物靶点。",
+        "methods": "以14种免疫细胞类型的 cis-eQTL 为工具变量，对41917例病例和371549例对照的 GWAS 汇总统计进行 scTWMR 与共定位分析，辅以富集分析、PPI、PheWAS 和药物靶点注释。",
+        "relevance": "对应 GRN/Regulon 主题，从遗传因果角度构建免疫细胞特异的调控关联框架。",
+        "caveat": "药物靶点注释为探索性，未提供实验验证；因果推断依赖 eQTL 工具变量与共定位假设。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43117140",
+      "title": "Postelectroacupuncture Fecal Microbiota Transplantation in Functional Dyspepsia: Methodological Considerations for Mechanistic Inference.",
+      "abstract": "",
+      "authors": [
+        "Qingrong Ding",
+        "Weiqun Shi"
+      ],
+      "published": "2026-12-01",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117140/",
+      "pdf_url": "",
+      "doi": "10.1111/jgh.70853",
+      "venue": "Journal of gastroenterology and hepatology",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 8.58,
+      "matched_topics": [
+        "机制推理"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "mechanistic inference"
+      ],
+      "score_breakdown": {
+        "机制推理": 6.4,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "bio-computing": 8.58
+      },
+      "summary": {
+        "takeaway": "摘要为空，无法从现有信息判断该文关于电针后粪菌移植与功能性消化不良的核心贡献。",
+        "methods": "摘要缺失，无法概括研究方法或数据。",
+        "relevance": "标题与方法学考量相关，但缺少摘要内容，难以确认其与 GRN/Regulon 或机制推理主题的具体关联。",
+        "caveat": "仅有标题且摘要为空，所有解读均受限；不能据此得出任何结果或结论。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42546633",
+      "title": "Gene regulatory network approach to decipher key transcriptional dynamics driving differentiation of induced pluripotent stem cells to neural lineage.",
+      "abstract": "Stem cell based approaches are increasingly studied as models for understanding neurodegenerative diseases. Despite progress, a unified mechanistic understanding of human iPSCs to neural commitment remains incomplete, due to variability in methodologies and experimental conditions, highlighting the need for a more standardized mechanistic framework. This study investigates the transcriptional landscape and regulatory mechanisms underlying the differentiation of induced pluripotent stem cells (iPSCs) towards neural commitment using three orthogonal methodologies across four scRNA seq datasets. In brief, each dataset was processed through a standard Seurat pipeline followed by identification of differentially expressed genes (DEGs) via the Wilcoxon rank-sum test. The significant transcription factors (TFs) were cross validated against the human TF catalogue and ranked accordingly. We identified 15 TFs up-regulated across datasets, and 54 TFs upregulated in three out of four datasets. Among these, ASCL1 emerged as the top candidate. The downregulation of LIN28A and SOX2 is consistent with silencing of the pluripotency network. The second part of the study involved the construction of a co -expression network through a consensus of the four datasets. The network yielded 24 co-expression modules which prioritised hub transcription factors of neural commitment. Module trait correlations were computed with WGCNA, identifying NCAM1 module as top hub. RTN regulon interference and master regulator analysis was applied as a third analysis method. The intersection resulted in identification of LCOR, MEIS3 and EBF1 as the top intramodular hub genes regulators. Current study offers a comprehensive map of key transcriptional dynamics and regulatory nodes involved in iPSC-to-NSC differentiation. This study offers insights into neural development and identifies prioritised candidates for experimental follow-up.",
+      "authors": [
+        "Ayushi Gupta",
+        "Sangeeta Singh"
+      ],
+      "published": "2026-09-13",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42546633/",
+      "pdf_url": "",
+      "doi": "10.1016/j.compbiolchem.2026.109284",
+      "venue": "Computational biology and chemistry",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 8.2,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network",
+        "regulon"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 7.0,
+        "新鲜度": 0.0
+      },
+      "category_scores": {
+        "bio-computing": 8.2
+      },
+      "summary": {
+        "takeaway": "该研究通过整合四个scRNA-seq数据集，采用三种正交方法鉴定了驱动iPSC向神经谱系分化的关键转录因子和调控节点，其中ASCL1为顶级候选。",
+        "methods": "使用标准Seurat流程处理四个scRNA-seq数据集，Wilcoxon秩和检验识别差异表达基因，并与人类TF目录交叉验证；构建共表达网络（WGCNA）识别模块；应用RTN regulon干扰和主调控分析。",
+        "relevance": "该工作直接围绕基因调控网络（GRN）和regulon分析，与给定主题“GRN / Regulon”高度相关，提供了iPSC神经分化中的调控动态图谱。",
+        "caveat": "摘要未提供具体的数据集来源、样本量或实验验证结果，结论主要基于计算分析，需实验跟进验证候选因子。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43126669",
+      "title": "Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport.",
+      "abstract": "Single-cell RNA sequencing enables high-resolution characterization of cellular heterogeneity, yet integrating datasets from diverse sources remains challenging due to batch effects. Current methods rely on implicit feature disentanglement and lack geometric constraints, often resulting in under-correction, over-correction, or compromised biological fidelity. Here, we present iDLC, a geometry-aware deep learning framework that performs dual-level correction through explicit feature disentanglement and optimal transport-regularized adversarial alignment. iDLC separates biological and technical components within a structured latent space, then leverages high-confidence mutual nearest neighbor pairs to guide geometrically constrained distribution alignment. Systematic evaluation across pancreatic cancer datasets with varying batch effect intensities, multi-cancer drug perturbation datasets, multi-source human immune cells, and large-scale cross-species atlases demonstrates that iDLC robustly eliminates complex batch effects while preserving fine-grained cell subtypes, continuous developmental trajectories, and rare populations. The framework scales efficiently to datasets approaching one million cells and shows favorable performance over existing methods in both batch correction and biological conservation metrics. iDLC provides a principled and reliable tool for constructing unified single-cell reference atlases across diverse experimental conditions and biological systems.",
+      "authors": [
+        "Chenghan Jiang",
+        "Ren Zheng",
+        "Yongle Ji",
+        "Shubin Cao",
+        "Yanhua Fang",
+        "Zhe Wang",
+        "Ruoyu Wang",
+        "Shanshan Liang",
+        "Shuai Tao"
+      ],
+      "published": "2026-12-02",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126669/",
+      "pdf_url": "",
+      "doi": "10.1101/gr.282012.126",
+      "venue": "Genome research",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 8.13,
+      "matched_topics": [
+        "药物扰动机制",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "drug perturbation"
+      ],
+      "score_breakdown": {
+        "药物扰动机制": 2.55,
+        "检索增强与对齐": 2.55,
+        "领域上下文": 0.5,
+        "新鲜度": 1.33
+      },
+      "category_scores": {
+        "bio-computing": 5.58,
+        "large-language-models": 5.58
+      },
+      "summary": {
+        "takeaway": "提出了iDLC框架，通过显式特征解耦和最优传输正则化的对抗对齐实现单细胞批次校正，在多个数据集上表现优于现有方法。",
+        "methods": "几何感知深度学习框架，分离生物和技术成分，利用高置信度互最近邻对指导分布对齐；在胰腺癌、多癌药物扰动、免疫细胞和跨物种图谱上评估。",
+        "relevance": "涉及药物扰动机制和检索增强与对齐主题，批次校正方法有助于整合药物扰动单细胞数据，提升下游机制推理的可靠性。",
+        "caveat": "摘要未提供具体的定量性能指标或与基线方法的详细比较数值，生物学保真度的评估主要基于保留细胞亚型等定性描述。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42968398",
+      "title": "Exercise and physiological monitoring in isolated, confined and extreme environments and space analogues: A scoping review.",
+      "abstract": "This scoping review synthesized evidence on physical activity/exercise and physiological monitoring in isolated, confined and extreme (ICE) environments, with emphasis on Antarctic missions and space analogues. ICE exposures combine cold stress, confinement, disrupted light-dark cycles and psychosocial strain, which can challenge musculoskeletal integrity, cardiovascular regulation, sleep/circadian function and cognition. Following Joanna Briggs Institute (JBI) methodology and PRISMA-ScR guidance, we searched Web of Science, Embase, Scopus and PubMed/Medline, complemented by grey literature and AI-assisted citation chasing. Eligible reports included human studies in ICE/analogue settings that implemented or quantified physical activity/exercise and/or physiological monitoring. Seventeen studies published between 2003 and 2025 met inclusion criteria and were mapped across ICE characteristics, exercise protocols, monitoring technologies, outcomes and research gaps. Exercise was reported as a potential countermeasure to attenuate selected aspects of deconditioning and support sleep and psychophysiological adaptation, particularly in bed rest and simulated confinement studies. Antarctic field studies more often characterized spontaneous physical activity, sleep/activity rhythms and field-adapted monitoring. Assessment strategies varied, ranging from self-reported logs and actigraphy in operational field settings to laboratory-grade measures in bed rest and simulated confinement studies. Overall, exercise emerged as a pragmatic, domain-specific countermeasure against deconditioning in ICE settings, with effectiveness varying by modality and physiological target. However, heterogeneity in exposure characterization, exercise dose and monitoring methods, despite feasible wearable-based capture of behavioural and physiological signals, limited comparability and mechanistic inference. Future ICE research should prioritize harmonized reporting, standardized monitoring and longitudinal designs linking exercise exposure to physiological, behavioural and operational outcomes.",
+      "authors": [
+        "Gustavo S O Lima",
+        "Kaline V F Dinis",
+        "Leonardo P Silva",
+        "Nayanne B Sousa",
+        "Maria Keiliane F S Silva",
+        "Danilo C Talhari",
+        "Josélia S Almeida",
+        "Michele M Moraes",
+        "Rosa M E Arantes",
+        "Marcos A Nascimento",
+        "Thiago T Mendes"
+      ],
+      "published": "2026-12-01",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42968398/",
+      "pdf_url": "",
+      "doi": "10.1113/EP093836",
+      "venue": "Experimental physiology",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 7.13,
+      "matched_topics": [
+        "机制推理",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "mechanistic inference"
+      ],
+      "score_breakdown": {
+        "机制推理": 2.4,
+        "检索增强与对齐": 2.55,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "bio-computing": 4.58,
+        "large-language-models": 4.73
+      },
+      "summary": {
+        "takeaway": "范围综述总结了孤立、封闭和极端环境（ICE）及太空模拟中运动与生理监测的证据，指出运动是缓解去适应的一种实用对策，但方法异质性限制了比较和机制推断。",
+        "methods": "遵循JBI方法和PRISMA-ScR指南，检索Web of Science、Embase、Scopus和PubMed/Medline，辅以灰色文献和AI辅助引文追踪，纳入17项研究。",
+        "relevance": "与机制推理和检索增强与对齐主题相关，综述强调了标准化监测和纵向设计对机制推断的重要性，并使用了AI辅助文献检索。",
+        "caveat": "纳入研究数量较少（17项），暴露特征、运动剂量和监测方法异质性大，导致可比性和机制推断受限。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.30.770338",
+      "title": "Transcription factor 4 coordinates striatal progenitor maintenance and medium spiny neuron specification",
+      "abstract": "The striatum plays critical roles in motor coordination, executive function, and reward learning. At the molecular level, striatal neurogenesis is governed by spatiotemporally precise gene expression programs that are orchestrated by master transcription factors (TFs) operating within defined progenitor populations. Notably, a host of neurodevelopmental disorders (NDDs) are associated with mutations in these TFs and are characterized by motor, cognitive, and reward-related behavioral dysfunction, thus implicating the striatum in their pathophysiology. However, the extent to which striatal neurodevelopment is impaired in these disorders remains poorly understood. By integrating gene expression profiling of an NDD mouse model with single-cell transcriptomics spanning neurotypical development in rodents and humans, we have uncovered a previously unknown function for the NDD-associated TF, transcription factor 4 (TCF4), in regulating pluripotency and neuronal specification in the developing striatum. Mechanistically, we found TCF4 choreographs parallel transcriptional networks that balance progenitor self-renewal with differentiation into medium spiny neurons (MSNs), the primary output neurons of the striatum. In line with this, TCF4 genetic depletion aberrantly enhanced progenitor expansion and dramatically skewed the distributions of molecularly, spatially, and functionally distinct MSN subtypes in vitro and in vivo. These alterations were mirrored in progenitors and neurons generated from patient-derived induced pluripotent stem cells (iPSCs) using an innovative differentiation protocol and were ameliorated by CRISPR/Cas9-mediated base editing. Our results reveal TCF4 as a key regulator of striatal progenitor dynamics and MSN specification. These findings expand our fundamental understanding of striatal development and provide a rationale for examining transcriptional dysfunction in the striatum as a driver of neurodevelopmental pathology.",
+      "authors": [
+        "Robinson, N. J.",
+        "James, L. M.",
+        "Tuscher, J. J.",
+        "Ianov, L.",
+        "Philpot, B. D.",
+        "Day, J. J."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770338",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770338.full.pdf",
+      "doi": "10.64898/2026.11.30.770338",
+      "venue": "neuroscience",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 6.68,
+      "matched_topics": [
+        "多智能体与奖励学习"
+      ],
+      "matched_categories": [
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "reward learning"
+      ],
+      "score_breakdown": {
+        "多智能体与奖励学习": 2.7,
+        "领域上下文": 2.0,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "reinforcement-learning": 6.68
+      },
+      "summary": {
+        "takeaway": "发现TCF4协调纹状体祖细胞维持与中型多棘神经元（MSN）特化的平行转录网络，其缺失导致祖细胞扩增和MSN亚型分布偏移，并在患者iPSC模型中重现且可通过碱基编辑改善。",
+        "methods": "整合NDD小鼠模型的基因表达谱与啮齿类及人类发育的单细胞转录组学；使用患者来源iPSC分化协议和CRISPR/Cas9碱基编辑。",
+        "relevance": "与多智能体与奖励学习主题的关联在于纹状体功能涉及奖励学习，但摘要未直接涉及多智能体或计算模型；更直接关联是GRN/Regulon（TCF4调控网络）。",
+        "caveat": "摘要未提供具体的转录组数据规模或统计细节，机制推断主要基于相关性和遗传操作，因果顺序需进一步实验验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42952019",
+      "title": "Artificial Cells and Biomimetic Cells: Intelligent Systems Driving a Paradigm Shift in Drug Discovery and Delivery.",
+      "abstract": "The convergence of synthetic biology, materials science, and artificial intelligence drives a transformative shift in biopharmaceutical research, advancing from passive drug carriers to intelligent, programmable therapeutics. This review evaluates artificial and biomimetic cells as a framework that connects fundamental biological discovery with clinical translation. It examines five key technological pathways: membrane-engineered artificial cells, membraneless organelle (MLO) systems, multicompartmental artificial cells, protocell communication networks, and virtual cells. These platforms enable precise regulation of drug stability, targeting, biosynthesis, and adaptive responsiveness. Recent progress includes microenvironment-triggered release, logic-gated intercellular communication, and virtual cell-assisted high-throughput screening and toxicity prediction. Despite these advances, challenges remain in scalable manufacturing, long-term stability, and regulatory adaptation. The integration of closed-loop learning, interpretable models, and advanced biomanufacturing will be essential to position artificial and biomimetic cell systems at the forefront of next-generation precision medicine.",
+      "authors": [
+        "Mengting Xiang",
+        "Boyu Su",
+        "Chen Jiang",
+        "Tao Sun"
+      ],
+      "published": "2026-12-04",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42952019/",
+      "pdf_url": "",
+      "doi": "10.1002/adhm.71906",
+      "venue": "Advanced healthcare materials",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 6.23,
+      "matched_topics": [
+        "虚拟细胞"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "virtual cell"
+      ],
+      "score_breakdown": {
+        "虚拟细胞": 3.0,
+        "新鲜度": 2.03
+      },
+      "category_scores": {
+        "bio-computing": 6.23
+      },
+      "summary": {
+        "takeaway": "综述了人工细胞和仿生细胞作为智能可编程治疗系统在药物发现和递送中的五个技术路径，认为闭环学习和可解释模型对下一代精准医学至关重要。",
+        "methods": "文献综述，涵盖膜工程人工细胞、无膜细胞器系统、多室人工细胞、原始细胞通讯网络和虚拟细胞等平台。",
+        "relevance": "直接涉及虚拟细胞主题，讨论了虚拟细胞在高通量筛选和毒性预测中的应用，与给定主题“虚拟细胞”相关。",
+        "caveat": "作为综述，未提供原始实验数据或定量比较；摘要指出可扩展制造、长期稳定性和监管适应等挑战仍存。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42946142",
+      "title": "Lysosomal biophysics in CLN3 disease: Connecting membrane transport, molecular homeostasis, and tissue dysfunction.",
+      "abstract": "CLN3 disease (CLN3 Batten disease) is a lysosomal neurodegenerative disorder characterized by early retinal degeneration and progressive neurological dysfunction, yet the mechanisms connecting CLN3-dependent membrane physiology to selective cellular and tissue vulnerability remain unresolved. This review integrates current evidence across four experimentally separable scales: membrane biophysics, molecular and organellar homeostasis, cell-specific function, and tissue pathology. Direct electrophysiological studies support a luminal pH-sensitive CLN3-dependent lysosomal chloride conductance associated, in tested systems, with changes in luminal chloride, pH, cathepsin activity, and protein degradation. Independently, CLN3 deficiency disrupts glycerophosphodiester clearance, phospholipid and cholesterol handling, cation-independent mannose 6-phosphate receptor trafficking, hydrolase delivery, and autophagic lysosomal reformation. These organellar abnormalities coexist with distinct phenotypes in retinal pigment epithelium, neurons, microglia, astrocytes, and brain endothelial cells, together with retinal, neural-circuit, and myelin abnormalities at the tissue level. Current evidence does not establish a universal chloride-first or storage-first cascade; instead, it supports interacting CLN3-dependent modules whose causal ordering may vary by cell type, model, and disease stage. We therefore propose a multiscale mechanistic framework that links measurable lysosomal physical variables to molecular homeostasis, cell-specific function, and tissue vulnerability while preserving the distinction between direct evidence and mechanistic inference. This framework defines testable priorities for causal ordering, rescue experiments, and mechanism-matched target engagement in CLN3 disease.",
+      "authors": [
+        "Najla Khaled Al Abdulsalam",
+        "Rabab S Hamad",
+        "Elsayed A Elmorsy",
+        "Sameh Saber"
+      ],
+      "published": "2026-11-25",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42946142/",
+      "pdf_url": "",
+      "doi": "10.1016/j.pbiomolbio.2026.101964",
+      "venue": "Progress in biophysics and molecular biology",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 6.15,
+      "matched_topics": [
+        "机制推理",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "mechanistic inference"
+      ],
+      "score_breakdown": {
+        "机制推理": 2.4,
+        "检索增强与对齐": 2.55,
+        "新鲜度": 0.0
+      },
+      "category_scores": {
+        "bio-computing": 3.6,
+        "large-language-models": 3.75
+      },
+      "summary": {
+        "takeaway": "综述提出CLN3疾病的多尺度机制框架，连接溶酶体膜生物物理、分子稳态、细胞功能和组织病理，强调因果顺序可能因细胞类型、模型和疾病阶段而异。",
+        "methods": "整合电生理、分子和细胞生物学证据，跨四个实验可分离尺度进行综述，区分直接证据与机制推断。",
+        "relevance": "与机制推理和检索增强与对齐主题相关，强调从多尺度证据进行因果推断的框架，并指出检索和整合证据的挑战。",
+        "caveat": "当前证据不支持统一的“氯离子优先”或“储存优先”级联，因果顺序未确定；框架主要基于综述推断，需实验验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42494967",
+      "title": "CRISPR/Cas9-mediated knockout of MsMLO1 confers enhanced powdery mildew resistance in alfalfa.",
+      "abstract": "Powdery mildew, a disease primarily caused by Erysiphe pisi, is one of the most devastating foliar diseases of alfalfa (Medicago sativa L.), a globally important forage crop. The MLO gene is a well-known susceptibility factor for powdery mildew in many plant species, but its role in alfalfa remains unclear. In this study, we used the CRISPR/Cas9 system to edit MsMLO1 in alfalfa cultivar 'Aohan'. We designed an sgRNA based on a conserved target site in the exon region of this gene, and introduced the genome-editing vector into alfalfa via Agrobacterium tumefaciens-mediated transformation. Among the regenerated plants, we obtained a homozygous mutant (Msmlo1-3) with all four haplotypes edited, as well as two heterozygous mutants (Msmlo1-1 and Msmlo1-2). In disease-resistance assays, the homozygous mutant exhibited significantly enhanced resistance to E. pisi, with markedly reduced hyphal growth and conidial density compared to wild-type (WT) plants, whereas heterozygous mutants displayed no obvious resistance. Importantly, the Msmlo1-3 mutant showed no detectable growth penalties or altered agricultural traits grown in a greenhouse for six months. Transcriptome analysis revealed that the MsMLO1 mutation affects a broad gene regulatory network, including genes encoding transcription factors (MYB, AP2/ERF, WRKY) and genes involved in phyto hormone signaling, cell wall remodeling, secondary metabolism, and reactive oxygen species pathways. Therefore CRISPR/Cas9-mediated knockout of MsMLO1 conferred robust and durable powdery mildew resistance without compromising normal plant growth, highlighting the potential of MsMLO1 as a target for breeding disease-resistant in alfalfa.",
+      "authors": [
+        "Zhuoting Hou",
+        "Qi Li",
+        "Yongqiang Wang",
+        "Hang Zong",
+        "Weiyue Zhao",
+        "Yiling Dong",
+        "Huanli Liu",
+        "Qing Wu",
+        "Jianghua Chen",
+        "Wen Wang"
+      ],
+      "published": "2026-07-24",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42494967/",
+      "pdf_url": "",
+      "doi": "10.1016/j.abiote.2026.100075",
+      "venue": "aBIOTECH",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 6.15,
+      "matched_topics": [
+        "GRN / Regulon",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 2.4,
+        "检索增强与对齐": 2.55,
+        "新鲜度": 0.0
+      },
+      "category_scores": {
+        "bio-computing": 3.6,
+        "large-language-models": 3.75
+      },
+      "summary": {
+        "takeaway": "利用CRISPR/Cas9敲除苜蓿MsMLO1，纯合突变体显著增强对白粉病的抗性且无生长惩罚，转录组分析揭示其影响广泛的基因调控网络。",
+        "methods": "基于保守靶点设计sgRNA，农杆菌介导转化苜蓿品种‘Aohan’，获得纯合和杂合突变体；进行抗病性 assay 和转录组分析。",
+        "relevance": "涉及GRN/Regulon主题，转录组分析显示MsMLO1突变影响包括MYB、AP2/ERF、WRKY等转录因子在内的调控网络。",
+        "caveat": "摘要未提供转录组数据的具体规模或统计细节，抗性评价主要在温室进行，田间持久性和广泛适应性需进一步验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43010164",
+      "title": "The road ahead for stem cell therapies in type 1 diabetes.",
+      "abstract": "AIMS: Type 1 diabetes results from autoimmune destruction of insulin-producing pancreatic β-cells. Although exogenous insulin remains the standard treatment, it does not restore physiological glucose regulation. Differentiation of human pluripotent stem cells into β-cells offers a scalable alternative to cadaveric islet transplantation and has progressed rapidly over the past decade, resulting in nine clinical trials at various stages of completion. Despite this progress, durable graft function remains constrained by two major challenges: the absence of key islet microenvironment components, such as vasculature, extracellular matrix and supporting cell types and continued vulnerability to autoimmune and alloimmune rejection. METHODS & RESULTS: This review considers emerging technological approaches to overcome these barriers. Bioengineered niches, including multilineage organoids, functionalized hydrogels, decellularized matrices and bioprinting, aim to recreate the native islet microenvironment, while synthetic biology approaches, such as hypoimmune gene editing, CRISPR-based transcriptional control and stimulus-responsive survival circuits, seek to enhance grafts' resilience. Computational and single-cell approaches, including gene regulatory network analysis and digital twin frameworks, are beginning to provide predictive tools for benchmarking differentiation quality and forecasting graft outcomes. CONCLUSION: Together, these complementary strategies, potentially tailored to individual patients, represent a realistic path towards safer, more effective and durable β-cell replacement therapies for type 1 diabetes.",
+      "authors": [
+        "Rosa Gasa",
+        "Rocio Sancho",
+        "Francesca M Spagnoli"
+      ],
+      "published": "2026-12-04",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43010164/",
+      "pdf_url": "",
+      "doi": "10.1111/dme.70511",
+      "venue": "Diabetic medicine : a journal of the British Diabetic Association",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 6.13,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 2.4,
+        "领域上下文": 0.5,
+        "新鲜度": 2.03
+      },
+      "category_scores": {
+        "bio-computing": 6.13
+      },
+      "summary": {
+        "takeaway": "综述指出干细胞来源β细胞治疗1型糖尿病已进入九项临床试验，但持久移植功能受微环境缺失和免疫排斥限制，新兴生物工程和合成生物学策略有望克服这些障碍。",
+        "methods": "文献综述，讨论生物工程生态位（多谱系类器官、功能化水凝胶、脱细胞基质、生物打印）和合成生物学方法（低免疫基因编辑、CRISPR转录控制、刺激响应存活电路），以及计算和单细胞方法（GRN分析、数字孪生）。",
+        "relevance": "直接涉及GRN/Regulon主题，提及基因调控网络分析和数字孪生框架用于基准分化质量和预测移植结果。",
+        "caveat": "作为综述，未提供原始实验数据或定量比较；数字孪生和GRN分析处于早期阶段，其预测能力需进一步验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42782170",
+      "title": "A Machine Learning Framework Enables Supervised Treatment Response Prediction from Tumor Transcriptomics across Cancer Types.",
+      "abstract": "UNLABELLED: Precision oncology aims to guide treatment decisions using biomarkers. Although DNA-based panels are increasingly applied, RNA transcriptomics remains underused because of limited datasets and the absence of robust models. To address this, we assembled the largest transcriptomic resource for drug response prediction to date, spanning 91 cohorts, 5,675 patients, 9 cancer types, and 6 first-line therapies: anti-PD-1/PD-L1 immune checkpoint inhibitors, trastuzumab, bevacizumab, BRAF inhibitors, paclitaxel, and FAC/FEC (fluorouracil-adriamycin-cyclophosphamide/fluorouracil-epirubicin-cyclophosphamide) chemotherapy. A supervised machine learning framework, EXPRESSO (EXpression Profile RESponSe Optimizer), was developed to predict treatment response from pretreatment transcriptomes by integrating drug targets and context-specific biomarkers. EXPRESSO effectively predicted patient treatment responses across therapies, outperforming 20 published transcriptomic signatures and other machine learning methods. Prospective validation on 22 independent cohorts confirmed that performance generalized beyond cross-validation. The EXPRESSO signature additionally stratified progression-free survival in immune checkpoint blockade-treated cohorts, demonstrating prognostic value beyond binary response prediction. Robustness analysis revealed that predictive performance plateaued for some therapies with increasing training cohorts but continued to improve for others. These findings suggest inherent limits of supervised brute-force learning for certain treatments, but additional data and deeper mechanistic modeling may further enhance transcriptomics-based predictors. SIGNIFICANCE: The EXPRESSO framework forms the next step in harnessing bulk transcriptomic data to inform therapeutic decision-making, advancing the role of transcriptomics from exploratory biomarker discovery to actionable predictive modeling.",
+      "authors": [
+        "Lipika R Pal",
+        "E Michael Gertz",
+        "Nishanth Ulhas Nair",
+        "Sumit Mukherjee",
+        "Sumeet Patiyal",
+        "Thomas Cantore",
+        "Emma M Campagnolo",
+        "Tian-Gen Chang",
+        "Saugato Rahman Dhruba",
+        "Yewon Kim",
+        "Eldad D Shulman",
+        "Padma Sheila Rajagopal",
+        "Danh-Tai Hoang",
+        "Sridhar Hannenhalli",
+        "Alejandro A Schäffer",
+        "Eytan Ruppin"
+      ],
+      "published": "2026-12-02",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42782170/",
+      "pdf_url": "",
+      "doi": "10.1158/0008-5472.CAN-25-5220",
+      "venue": "Cancer research",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 6.08,
+      "matched_topics": [
+        "药物扰动机制"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "drug response prediction"
+      ],
+      "score_breakdown": {
+        "药物扰动机制": 2.55,
+        "领域上下文": 1.0,
+        "新鲜度": 1.33
+      },
+      "category_scores": {
+        "bio-computing": 6.08
+      },
+      "summary": {
+        "takeaway": "提出EXPRESSO监督机器学习框架，仅用治疗前肿瘤转录组预测多种抗癌治疗响应，并在独立队列中验证其泛化性及对无进展生存的分层价值。",
+        "methods": "整合91个队列、5,675例患者、9种癌症和6类一线疗法的转录组数据，纳入药物靶点与情境特异性生物标志物构建模型；与20个已发表转录组signature及其他机器学习方法比较，并在22个独立队列中前瞻性验证。",
+        "relevance": "直接对应“药物扰动机制”主题：从患者转录组学习药物响应，将转录组从探索性标志物发现推进到可操作的预测建模。",
+        "caveat": "摘要指出部分疗法的预测性能随训练队列增加趋于平台期，提示监督学习存在固有局限；未报告具体性能数值与前瞻性验证的详细设计。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.29.770087",
+      "title": "Age-associated remodelling of peripheral immune cell states and circulating inflammatory proteins in childhood.",
+      "abstract": "Children differ from adults in their susceptibility to disease and their immune responses, yet age-associated changes in the healthy paediatric immune system remain incompletely characterised. Here, we used single cell transcriptomic profiling of peripheral blood mononuclear cells from 60 children aged 1-16 years and plasma proteomics to define how cellular and systemic immune states change across childhood. We found that age was associated with widespread transcriptional remodelling across immune populations, including downregulation of type I and type II interferon response signatures across multiple B cell, monocyte and T cell populations. In contrast, IL-2 STAT5 associated transcriptional programmes increased with age in B and conventional T cell populations, while cell cycle and proliferation associated signatures decreased in natural killer cells and effector T cell populations. These changes were accompanied by increasing memory T cell proportions and age-associated reductions in circulating proteins linked to interferon responses (CXCL9, LAMP3, CSF2RB, ITGB7, CD86) and cellular proliferation (TK1 and TYMS). Age was also associated with broader remodelling of cellular regulatory programmes, including post transcriptional regulation, metabolic processes and immune tissue interactions, alongside circulating protein changes associated with extracellular matrix regulation (MMP10, MMP12, MMP13). Together, these findings characterise childhood immune maturation as coordinated changes in immune cell composition and functional state, marked by a declining interferon-response signature, shifts in proliferative and cytokine signalling activity, and broader remodelling of immune-tissue regulatory programmes.",
+      "authors": [
+        "Du, M. R. M.",
+        "Gubbels, L.",
+        "Davies, K.",
+        "King, L.",
+        "Walker, H.",
+        "Wong, A. T. C.",
+        "Novakovic, B.",
+        "Saffery, R.",
+        "Levi, E.",
+        "Ramialison, M.",
+        "Ranganathan, S.",
+        "Rossello, F.",
+        "Shanthikumar, S.",
+        "Neeland, M. R."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770087",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770087.full.pdf",
+      "doi": "10.64898/2026.11.29.770087",
+      "venue": "immunology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.88,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "transcriptional regulation"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 2.4,
+        "领域上下文": 1.5,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "bio-computing": 5.88
+      },
+      "summary": {
+        "takeaway": "刻画1–16岁儿童外周免疫细胞状态与血浆蛋白随年龄的系统性重塑，核心表现为干扰素应答signature随年龄下降及记忆T细胞比例上升。",
+        "methods": "对60名儿童的外周血单个核细胞进行单细胞转录组测序，并结合血浆蛋白质组学，分析年龄相关的细胞组成与功能状态变化。",
+        "relevance": "与“GRN/Regulon”主题相关：研究涉及多类免疫细胞中干扰素应答、IL-2 STAT5及细胞周期等转录program随年龄的变化，可启发regulon层面的调控分析。",
+        "caveat": "摘要未提供regulon或基因调控网络层面的直接推断；为横断面关联分析，不能确立年龄与免疫重塑的因果关系，样本量为60名儿童。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43024972",
+      "title": "From HLA association to tissue injury: lessons from drug hypersensitivity and multiple sclerosis.",
+      "abstract": "HLA associations are among the strongest genetic risk factors in immune-mediated disease, yet they rarely explain incomplete penetrance, tissue localization, or opposing effects of different alleles. We use T cell-mediated drug hypersensitivity and multiple sclerosis as complementary mechanistic anchors. Drug hypersensitivity shows that a defined exposure can create or alter a peptide-HLA surface and may recruit pre-existing class I-restricted memory in some early reactions, while allowing naive-derived responses in others. Patch-confirmed abacavir reactions beginning as early as 36 h, together with responses in drug-unexposed HLA-B*57:01 carriers, are difficult to reconcile with obligatory de novo naive priming in every case; in other drug hypersensitivity reactions the relative contributions of memory- and naive-derived cells to clinical injury remain unresolved. Multiple sclerosis adds a lifelong antigen source and separates HLA-DRB1*15:01-associated class II specificity from class I associations with measured Epstein-Barr virus burden and from candidate tissue execution. Together, these systems separate three HLA functions: specificity and focusing, antigen-source control, and tissue execution; and three temporal stages: imprinting and licensing, tissue recall, and local amplification. For T-cell receptor-mediated injury, we propose interacting requirements involving receptor-HLA compatibility, functional ligand and abundance, natural tissue presentation, and local regulation. Within this general architecture, Keystone Epitope Theory proposes that persistent, human-adapted organisms exert disproportionate influence on durable immune memory. That memory-source hypothesis is independently testable and is not a prerequisite for the broader framework. We distinguish antigenic target recognition from inflammatory amplification and propose a lesion-anchored, receptor-first experimental strategy with explicit disconfirming outcomes. Predictive-value calculations distinguish clinical screening decisions from mechanistic inference and show how measured modifiers can motivate competing, experimentally testable causal models.",
+      "authors": [
+        "Simon Mallal",
+        "Amir Asiaee",
+        "Elizabeth Phillips"
+      ],
+      "published": "2026-12-04",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43024972/",
+      "pdf_url": "",
+      "doi": "10.1016/j.jaut.2026.103658",
+      "venue": "Journal of autoimmunity",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 5.63,
+      "matched_topics": [
+        "机制推理"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "mechanistic inference"
+      ],
+      "score_breakdown": {
+        "机制推理": 2.4,
+        "新鲜度": 2.03
+      },
+      "category_scores": {
+        "bio-computing": 5.63
+      },
+      "summary": {
+        "takeaway": "以药物超敏反应和多发性硬化为机制锚点，提出分离HLA功能（特异性聚焦、抗原来源控制、组织执行）与时间阶段（imprinting、组织recall、局部放大）的框架，并提出可检验的Keystone Epitope Theory。",
+        "methods": "综述性机制推理：比较T细胞介导的药物超敏反应与多发性硬化的HLA关联证据，区分抗原靶点识别与炎症放大，提出以病灶为锚、受体为先的实验策略及预测价值计算。",
+        "relevance": "对应“机制推理”主题：展示了如何从HLA关联出发构建可证伪的因果机制模型，并明确区分临床筛查决策与机制推断。",
+        "caveat": "为概念与假说性综述，未提供新的实验结果；作者明确指出记忆来源假说需独立检验，且并非整体框架的前提。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42716373",
+      "title": "Annotation of cell types in single-cell sequencing for cardiovascular disease: Concepts, workflows, challenges, and best practices.",
+      "abstract": "Single-cell and single-nucleus RNA sequencing (scRNA-seq and snRNA-seq) have transformed cardiovascular biology by resolving cellular heterogeneity and disease-specific cell states. The interpretive power of these technologies, however, hinges critically on accurate cell-type annotation, the assignment of biologically meaningful labels to clusters or individual cells. Mis-annotation risks systematic bias in mechanistic inference, obscures rare populations, and undermines cross-study reproducibility. This Review systematically integrates current conceptual frameworks, computational methodologies, and domain-specific best practices for cell-type annotation in cardiovascular single-cell research. We first examine the biological principles that underpin annotation, including the definition of cell types, the distinction between cell states and transitional phenotypes, considerations of granularity, and ontology mapping. We then delineate comprehensive analytical workflows spanning preprocessing and quality control (empty droplet filtering, doublet detection, normalization, and batch correction), dimensionality reduction (PCA, UMAP, t-SNE), and graph-based clustering. Turning to annotation strategies, we survey manual marker-based curation with canonical cardiovascular markers, reference-correlation methods (SingleR), supervised machine-learning classifiers (CellTypist, SingleCellNet, Garnett, scBERT), reference-mapping and label-transfer platforms (Azimuth, scArches, Symphony), and hybrid probabilistic frameworks (scANVI). We also summarize the software ecosystems of R/Seurat and Python/Scanpy/scvi-tools. Benchmarking evidence indicates that annotation accuracy depends more on reference data quality than on algorithmic sophistication. SingleR, CellTypist, and Azimuth have emerged as leading performers, whereas ensemble consensus approaches that integrate two or more independent methods enhance robustness. We further highlight cardiovascular-specific challenges, including modality-dependent differences in cardiomyocyte representation between scRNA-seq and snRNA-seq, vascular and stromal heterogeneity, immune cell tissue adaptation, disease-induced transitional cell states, and barriers to cross-species translation. Finally, we present a ten-step best-practice workflow, a comprehensive reporting and reproducibility checklist, and illustrative case studies drawn from the Adult Human Heart Atlas and CardioAtlas. We offer practical recommendations and discuss future directions encompassing multimodal integration, spatial transcriptomics, and AI-assisted annotation, all aimed at ensuring reproducible and interpretable annotations across laboratories [1-5].",
+      "authors": [
+        "Lu Sun",
+        "Li Ma",
+        "Lizhi Chen",
+        "Wenqian Cai",
+        "Jianrui Wei",
+        "Kaihua Guo",
+        "Huaiyu Gu",
+        "Lingqi Zhou"
+      ],
+      "published": "2026-11-04",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42716373/",
+      "pdf_url": "",
+      "doi": "10.1016/j.biocel.2026.107027",
+      "venue": "The international journal of biochemistry & cell biology",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 5.6,
+      "matched_topics": [
+        "机制推理"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "mechanistic inference"
+      ],
+      "score_breakdown": {
+        "机制推理": 2.4,
+        "领域上下文": 2.0,
+        "新鲜度": 0.0
+      },
+      "category_scores": {
+        "bio-computing": 5.6
+      },
+      "summary": {
+        "takeaway": "这项研究聚焦于机制推理。原文摘要要点：Single-cell and single-nucleus RNA sequencing (scRNA-seq and snRNA-seq) have transformed cardiovascular biology by resolving cellular heterogeneity and disease-specific cell states. The interpretive power of these technologies, however, hinges critically on accurate cell-type annotation, the assignment of biologically meaningful labels to clusters or indivi…",
+        "methods": "scRNA-seq、多模态学习、基准评测",
+        "relevance": "命中当前论文雷达的主题：机制推理。",
+        "caveat": "当前为无 API Key 的自动提取结果；关键结论、实验规模和局限请以原文为准。"
+      },
+      "summary_mode": "fallback"
+    },
+    {
+      "id": "pubmed:42624178",
+      "title": "Integrative multi-omics analysis identifies an enhancer-driven ELF3-CLDN4 regulatory axis that shapes an immunosuppressive microenvironment and predicts prognosis in high-grade serous ovarian cancer.",
+      "abstract": "OBJECTIVES: High-grade serous ovarian cancer (HGSOC) is marked by genomic instability, immune suppression, and poor outcome, yet enhancer-gene networks coordinating malignant epithelial programs and CD4⁺ T-cell states remain unclear. We aimed to identify enhancer-associated regulatory circuits linking tumor plasticity, CD4⁺ T-cell polarization, and prognosis in HGSOC. METHODS: We integrated H3K27ac ChIP-seq, Hi-C, single-cell RNA-seq, spatial transcriptomics, TCGA-OV data, CD4⁺ T-cell eQTLs, and pharmacogenomic annotations to reconstruct cell-type-specific enhancer-gene regulatory networks. Motif enrichment, SCENIC, Louvain clustering, CellChat, pseudotime analysis, spatial deconvolution, GSVA, and survival modeling were applied. Seven-color multiplex immunofluorescence was performed in 90 primary HGSOC and 10 non-malignant ovarian tissues. RESULTS: HGSOC showed redistribution of H3K27ac signals toward distal regulatory regions linked to immune and tumor-cell programs. Single-cell profiling identified an aneuploid malignant epithelial compartment and a Treg-skewed CD4⁺ T-cell landscape. Integrated network analysis highlighted ELF3, FLI1, KLF4, and ZNF250 as shared hub transcription factors. Among these, an ELF3-associated enhancer-CLDN4 axis was supported by chromatin contacts and CD4⁺ T-cell eQTL evidence. eGRN-active CD4⁺ Th17 cells showed altered communication patterns, aberrant pseudotime positioning, and preferential peritumoral localization, particularly in JAK1-high spatial samples, where they co-localized with Tregs and macrophages. Multiplex immunofluorescence confirmed elevated ELF3 and CLDN4 expression in HGSOC, positive associations with Treg accumulation, inverse associations with Th17 infiltration, and correlations with poor overall survival. ELF3-high and CLDN4-high status remained independent adverse prognostic factors. CONCLUSIONS: An enhancer-associated ELF3-CLDN4 axis links tumor-cell regulatory plasticity with CD4⁺ T-cell immunosuppression and adverse prognosis in HGSOC.",
+      "authors": [
+        "Pingping Xu",
+        "Kun Wang",
+        "Suyan Shen",
+        "Zuofei Song"
+      ],
+      "published": "2026-09-21",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42624178/",
+      "pdf_url": "",
+      "doi": "10.1016/j.gene.2026.150360",
+      "venue": "Gene",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 5.6,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 2.4,
+        "领域上下文": 2.0,
+        "新鲜度": 0.0
+      },
+      "category_scores": {
+        "bio-computing": 5.6
+      },
+      "summary": {
+        "takeaway": "整合多组学识别HGSOC中增强子驱动的ELF3-CLDN4调控轴，将其与CD4⁺ T细胞免疫抑制微环境及不良预后联系起来。",
+        "methods": "整合H3K27ac ChIP-seq、Hi-C、单细胞RNA-seq、空间转录组、TCGA-OV、CD4⁺ T细胞eQTL与药物基因组注释，使用motif富集、SCENIC、Louvain聚类、CellChat、拟时序、空间解卷积、GSVA与生存建模，并在90例HGSOC和10例非恶性卵巢组织中进行七色多重免疫荧光验证。",
+        "relevance": "对应“GRN/Regulon”主题：重建细胞类型特异性增强子-基因调控网络并识别ELF3等hub转录因子，展示eGRN如何连接肿瘤可塑性与免疫状态。",
+        "caveat": "主要为关联性与计算推断，ELF3-CLDN4轴的因果调控需功能实验验证；免疫荧光样本量有限，预后分析基于观察性队列。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43122934",
+      "title": "DIGEX-Curve: Predicting Drug-Induced Gene Expression Profiles through Continuous Dose-Response Curve Modelling.",
+      "abstract": "MOTIVATION: Understanding the molecular effects of drugs on target cells is crucial for elucidating drug mechanisms and advancing pharmaceutical development. Drug-induced gene expression (DIGEX) profiles capture these molecular responses and serve as a valuable resource for uncovering mechanisms of action and identifying drug repurposing opportunities. However, experimentally measuring DIGEX across the vast landscape of drugs, cell lines, and concentrations is infeasible. RESULTS: In this study, we propose DIGEX-Curve, a novel deep learning approach that predicts DIGEX profiles across arbitrary combinations of drugs, cell lines, and drug concentration. Our key innovation lies in predicting DIGEX for previously uncharacterized drug concentration within a Hill-slope equation framework, rather than treating it as a fixed input value like previous methods, enabling continuous interpolation of gene expression across dosages. In comprehensive evaluations using the LINCS L1000 dataset, the proposed model demonstrates superior performance compared to existing models, particularly in generalizing to unseen drugs and cell lines. The predicted DIGEX profiles capture drug-specific, cell-type-specific, and drug mechanism-related signals confirmed through network analysis and Gene Set Enrichment Analysis. Moreover, these profiles improve cancer drug response prediction for previously unseen drugs. AVAILABILITY: All datasets used in this work are publicly available: LINCS L1000 (https://clue.io/releases/data-dashboard), PRISM Drug Repurposing (https://depmap.org/repurposing/), and STRING (https://string-db.org/).The source code for reproducing the results presented in this work is available from the following GitHub repository. (https://github.com/GIST-CSBL/DIGEX-Curve). SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+      "authors": [
+        "Martin Schmuhalek",
+        "Iljung Jin",
+        "Hojung Nam"
+      ],
+      "published": "2026-12-02",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122934/",
+      "pdf_url": "",
+      "doi": "10.1093/bioinformatics/btag897",
+      "venue": "Bioinformatics (Oxford, England)",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 5.58,
+      "matched_topics": [
+        "药物扰动机制"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "drug response prediction"
+      ],
+      "score_breakdown": {
+        "药物扰动机制": 2.55,
+        "领域上下文": 0.5,
+        "新鲜度": 1.33
+      },
+      "category_scores": {
+        "bio-computing": 5.58
+      },
+      "summary": {
+        "takeaway": "提出DIGEX-Curve深度学习模型，在Hill-slope方程框架内连续插值药物浓度，预测任意药物、细胞系与浓度组合下的药物诱导基因表达谱。",
+        "methods": "以LINCS L1000数据训练与评估，将浓度作为连续变量建模而非固定输入；通过网络分析与GSEA检验预测谱中的药物特异性、细胞类型特异性及机制相关信号，并用PRISM数据评估对未见药物的抗癌药响应预测。",
+        "relevance": "直接对应“药物扰动机制”主题：无需实验即可预测跨剂量药物扰动转录组，服务于机制解析与药物重定位。",
+        "caveat": "性能依赖LINCS L1000数据的覆盖与质量，摘要未量化对分布外药物与细胞系的误差；预测谱的生物学真实性仅通过富集与网络分析间接支持。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.29.768455",
+      "title": "A COQ4-like enzyme catalyzes one-step oxidative decarboxylation in shikonin biosynthesis",
+      "abstract": "Shikonin/alkannin and their derivatives are bioactive naphthoquinones characteristic of Boraginaceae plants. Despite decades of research, the enzyme converting 3-geranyl-4-hydroxybenzoic acid (GBA) to geranylhydroquinone (GHQ), a central step in shikonin scaffold formation, has remained unknown. Here, we identify this enzyme and uncover its evolutionary recruitment into specialized metabolism. Using Onosma paniculata , we combined haplotype-resolved genome assembly, root single-nucleus transcriptomics, enzymatic screening, comparative genomics, and biochemical analyses to identify the COQ4-family protein OpC4L as the missing enzyme and reconstruct the evolutionary assembly of the pathway. We show that COQ4, typically a single-copy gene in angiosperms, underwent unusual expansion in Boraginales. OpC4L retained an ancestral activity shared by diverse eukaryotic COQ4 proteins but was recruited through expression enrichment in periderm-like cells and relocalization to the endoplasmic reticulum. Biochemical and isotope-labelling analyses demonstrate that OpC4L catalyses an O2-dependent, single-step oxidative decarboxylation of GBA to GHQ without releasing a free decarboxylated intermediate. This work fills a long-standing gap in shikonin biosynthesis and supports stepwise pathway evolution through gene-family expansion, duplication, and clustering. It also provides direct biochemical evidence relevant to the debated catalytic role of COQ4 in eukaryotic coenzyme Q biosynthesis, illustrating how specialized metabolism can illuminate unresolved enzyme chemistry in primary metabolism.",
+      "authors": [
+        "Xu, Y.",
+        "Wang, P.",
+        "Su, Z.",
+        "Chang, Y.",
+        "Zhan, C.",
+        "Zhang, Y.",
+        "Lei, Y.",
+        "Guo, H.",
+        "Feng, K.-N."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.768455",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.768455.full.pdf",
+      "doi": "10.64898/2026.11.29.768455",
+      "venue": "plant biology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.53,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "领域上下文": 1.0,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "large-language-models": 5.53
+      },
+      "summary": {
+        "takeaway": "在Onosma paniculata中鉴定出缺失的COQ4家族酶OpC4L，催化GBA一步氧化脱羧生成GHQ，填补紫草素生物合成途径的关键空白。",
+        "methods": "结合单倍型解析基因组组装、根单核转录组、酶学筛选、比较基因组学与生化分析；用同位素标记证明OpC4L依赖O2进行单步氧化脱羧且不释放游离脱羧中间体。",
+        "relevance": "该文献与所给检索主题（检索增强与对齐）无直接关联，matched_topics标注可能为误匹配；其内容属于植物天然产物生物合成与酶进化。",
+        "caveat": "研究限于Onosma paniculata体系，向其他Boraginaceae植物的普适性未在摘要中说明；对COQ4在真核辅酶Q生物合成中催化作用的推论仍需进一步验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.06.11.731638",
+      "title": "Inferring Cell Fate Trajectories in Time-Resolved Metabolic RNA Labeling data",
+      "abstract": "Single-cell RNA sequencing provides high-resolution snapshots of cellular states but lacks direct information about transcriptional dynamics. Metabolic RNA labeling addresses this limitation by distinguishing newly synthesized RNA, offering insight into the direction of cell state changes, and providing valuable information when attempting to recover the underlying continuous dynamics from static snapshots of cell distributions. However, existing trajectory inference methods do not fully exploit this additional signal. Here, we propose FLOWSTATE, a framework for single-cell trajectory inference that leverages time-resolved RNA labeling within an Optimal Transport setting. We model cell dynamics as a gradient flow in an inferred potential landscape parameterized by a neural network, integrating both total and labeled RNA across time points. The learned potential enables identification of key genes and transcription factors driving cell fate decisions and supports prediction of future cellular states. We benchmark our approach on its ability to generalize unseen data and recover coherent trajectories . We also apply it to study colorectal cancer response to demethylation treatment as well as neuronal differentiation of embryonic stem cells.",
+      "authors": [
+        "Audit, A.",
+        "Peyre, G.",
+        "Cantini, L."
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.06.11.731638",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.11.731638.full.pdf",
+      "doi": "10.64898/2026.06.11.731638",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.53,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "领域上下文": 1.0,
+        "新鲜度": 0.98
+      },
+      "category_scores": {
+        "large-language-models": 5.53
+      },
+      "summary": {
+        "takeaway": "提出FLOWSTATE框架，在最优传输框架中利用时间分辨代谢RNA标记推断单细胞命运轨迹，并学习可解释的势能景观以识别驱动基因与转录因子。",
+        "methods": "将细胞动力学建模为神经网络参数化势能景观中的梯度流，整合多时间点的总RNA与标记RNA；在未见数据泛化与轨迹一致性上做benchmark，并应用于结直肠癌去甲基化治疗响应与胚胎干细胞神经分化。",
+        "relevance": "该文献与所给检索主题（检索增强与对齐）无直接关联，matched_topics标注可能为误匹配；其内容属于单细胞轨迹推断与RNA动力学建模。",
+        "caveat": "摘要未报告benchmark的具体指标与基线比较结果；方法依赖代谢标记数据质量与时间点采样设计，应用于临床与分化体系的推断可靠性有待评估。"
+      },
+      "summary_mode": "openai"
+    }
+  ],
+  "fetch_report": {
+    "window_start": "2026-12-01",
+    "window_end": "2026-12-05",
+    "sources": {
+      "arxiv": {
+        "status": "error",
+        "count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)"
+      },
+      "biorxiv": {
+        "status": "ok",
+        "count": 300
+      },
+      "pubmed": {
+        "status": "ok",
+        "count": 33
+      },
+      "semantic_scholar": {
+        "status": "error",
+        "count": 0,
+        "error": "HTTPError: 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=single+cell+perturbation+prediction&limit=40&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2CpublicationDate%2Curl%2CopenAccessPdf%2CexternalIds%2Cvenue%2"
+      }
+    },
+    "total": 333
+  },
+  "summary_report": {
+    "requested": 32,
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "openai": 31,
+    "fallback": 1,
+    "errors": []
+  }
+}
