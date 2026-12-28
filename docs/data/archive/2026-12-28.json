@@ -1,0 +1,964 @@
+{
+  "generated_at": "2026-12-28T06:56:06+00:00",
+  "timezone": "Asia/Singapore",
+  "papers": [
+    {
+      "id": "biorxiv:10.64898/2026.08.15.745007",
+      "title": "CryoForge: a high-fidelity cryo-EM modeling agent that knows when to act and stop",
+      "abstract": "Determining high-fidelity atomic structures from cryo-EM maps remains challenging. Deep-learning builders accelerate initial modeling, but their one-shot outputs often contain steric clashes, chain breaks, distorted backbones, or hallucinated atoms, requiring extensive manual correction by domain experts. Here we present CryoForge, a builder-independent, evidence-gated agentic framework that bridges initial model generation and reliable structure determination through iterative inspection, repair, and validation of atomic models against cryo-EM evidence, with substantially reduced manual intervention. CryoForge operates as a closed-loop agent: it localizes defects via graph-based density geometry perception, schedules staged repairs through reinforcement learning, and uses a multimodal large language model to inspect local 3D views and retrieve pre-deposition literature for ambiguous boundaries. An independent evidence gate separates proposals from acceptance validated edits are retained, unsupported changes rolled back, and data-deficient regions halted for human inspection. Developed across 840 cryo-EM complexes (2.5-4.0 &Aring) and benchmarked on 120 post-2024 non-redundant targets, CryoForge reduced chain breaks by 69.6% and median Clashscore by 70.5% on ModelAngelo models, and transferred without retraining to CryoAtom models. In blinded expert review, CryoForge-refined models scored higher for overall fidelity (4.50 vs. 3.40; P = 0.00274) and readiness for use (4.47 vs. 3.40).",
+      "authors": [
+        "Feng, W.",
+        "Feng, C.",
+        "Zhou, L.",
+        "Wen, B.",
+        "Sun, F.",
+        "Yang, J.",
+        "Carazo, J. M.",
+        "Gao, X.",
+        "Zhang, F.",
+        "Han, R."
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.08.15.745007",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.15.745007.full.pdf",
+      "doi": "10.64898/2026.08.15.745007",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 11.2,
+      "matched_topics": [
+        "大语言模型",
+        "强化学习",
+        "多模态学习"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "large language model",
+        "multimodal large language model",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "强化学习": 3.0,
+        "多模态学习": 3.0,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "large-language-models": 5.2,
+        "reinforcement-learning": 5.35,
+        "multimodal-learning": 5.35
+      },
+      "summary": {
+        "takeaway": "CryoForge 是一个构建器无关、以证据门控为核心的 agentic 框架，通过迭代检查、修复和验证 cryo-EM 原子模型，在减少人工干预的同时显著降低链断裂和结构冲突。",
+        "methods": "基于 840 个 cryo-EM 复合物（2.5–4.0 Å）开发，并在 120 个 2024 年后非冗余靶标上基准测试；利用图结构密度几何感知定位缺陷，通过强化学习调度分阶段修复，并用多模态大语言模型检查局部 3D 视图和检索文献；独立证据门控决定保留、回滚或转人工检查。",
+        "relevance": "与“大语言模型”主题相关，展示多模态 LLM 与强化学习在科学结构建模流程中的闭环 agent 应用。",
+        "caveat": "摘要报告的结果主要基于 ModelAngelo 生成的模型，并仅在 CryoAtom 上做了无需重训练的迁移测试；证据门控阈值、人工干预比例及计算成本等细节未在摘要中给出。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.23.776492",
+      "title": "Application of modern shallow-learning and tabular foundation models for the prediction of bacterial phenotypes",
+      "abstract": "Machine learning (ML) is applied to bacterial genomes for two purposes: predicting the phenotypes of unseen isolates and identifying the genetic variants that may cause them. Bacterial datasets violate standard ML assumptions, because isolates share a strong population structure and variants far outnumber samples. It is also largely untested whether modern tabular models recover true causal loci. Here we present bac-nortia, a command-line tool that trains gradient-boosted decision trees (CatBoost, XGBoost, LightGBM), a deep tabular model (TabNet) and tabular foundation models (TabPFN, TabICL) on bacterial genomic data. The tool filters and clusters variants, splits data by population clusters, and ranks features by their importance. On 15 curated datasets from ten species, the bac-nortia gradient-boosted and tabular foundation models outperformed existing microbial ML tools, with CatBoost being the strongest model on both binary and continuous phenotypes, although population structure still influenced training. Using gene embeddings from a genome language model as input, instead of binary k-mer matrices, greatly reduced the number of features and gave comparable accuracy on most datasets. Finally, we used feature importance to test whether the models recover experimentally validated causal loci, and compared them with existing ML tools and a linear mixed model genome-wide association study (GWAS) method, showing how ML models are equally capable at recovering causal variants as a single-variant GWAS. bac-nortia provides a unified pipeline to apply state-of-the-art ML models to bacterial genomics datasets.",
+      "authors": [
+        "Masoni, A.",
+        "Galardini, M."
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776492",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776492.full.pdf",
+      "doi": "10.64898/2026.12.23.776492",
+      "venue": "microbiology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.85,
+      "matched_topics": [
+        "预训练"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model"
+      ],
+      "score_breakdown": {
+        "预训练": 7.0,
+        "领域上下文": 0.5,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "pretraining": 9.85
+      },
+      "summary": {
+        "takeaway": "bac-nortia 提供一个命令行流程，将梯度提升树、深度表格模型和表格基础模型统一用于细菌基因组表型预测，并评估其特征重要性恢复因果位点的能力。",
+        "methods": "在 15 个来自 10 个物种的策划数据集上训练 CatBoost、XGBoost、LightGBM、TabNet、TabPFN 和 TabICL；流程包括变异过滤与聚类、按群体聚类拆分数据、特征重要性排序，并比较二进制 k-mer 矩阵与基因组语言模型基因嵌入，还与线性混合模型 GWAS 比较因果位点恢复。",
+        "relevance": "与“预训练”主题相关，涉及表格基础模型和基因组语言模型嵌入在微生物基因组预测中的应用。",
+        "caveat": "摘要指出群体结构仍影响训练，且单变量 GWAS 作为比较基线；因果位点恢复仅限实验已验证位点，未说明统计功效或假阳性控制细节。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.08.08.743679",
+      "title": "scFair: Geometry-Aware Gene Selection with Cell-Type Marker Coverage",
+      "abstract": "Background: Highly variable gene (HVG) selection is a routine first step in single-cell RNA-seq analysis, yet list length is usually fixed near 2,000 genes. A fixed cutoff can omit structure on diffuse datasets or add noise on compact ones, and global mean-variance rankings often miss 25-50% of cell-type-specific markers, including among abundant and closely related lineages. Results: Across 18 labeled datasets (panel-18) under a frozen seurat_v3 ranking, k-sweeps show that n = 2,000 is ARI-optimal on 1/18 datasets (mean oracle headroom +0.033 ARI). We first examined a same-rank extension baseline combining geometry-aware base sizing (auto_n) with a short same-rank tail (append), which improved Leiden-label agreement over HVG@2000 (median {Delta}ARI = +0.016; 13/5; P = 0.0077) but raised top-50 marker recall only marginally. In scFair 1.0.1, the default path pairs geometry-aware base sizing with specificity-gated round-robin marker selection (up to 200 markers, excluding mitochondrial and ribosomal structural genes) inside a single highly_variable mask. Across panel-18 via the public API (two Leiden seeds; label-free resolution tie-breaking), the label-free default selected 1,126-3,500 genes (mean 2,004; 0 mitochondrial/ribosomal genes added), increasing macro marker recall by +0.104 (17/0/1; Wilcoxon P = 2.9x10-), worst-3 type recall by +0.100 (16/0/2; P = 4.4x10-), and macro kNN purity by +0.0060 (13/4/1; nominal P = 0.035). Mean clustering agreement changed little (Matched ARI median +0.0065, mean -0.0011, 12/5/1, P = 0.29; Matched NMI mean +0.0037, P = 0.12), although performance declined on some datasets. Supplying optional label_key yielded 700-3,500 genes (mean 1,921) with comparable recall (+0.096) and purity (+0.0064) gains. Conclusions: scFair combines geometry-based gene budgets with targeted marker selection. Across the evaluated datasets, it improved marker recall with a mean gene count close to 2,000. Clustering effects varied across datasets.",
+      "authors": [
+        "Li, Z.",
+        "James, A.",
+        "Li, S."
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.08.08.743679",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.08.743679.full.pdf",
+      "doi": "10.64898/2026.08.08.743679",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.65,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 6.8,
+        "领域上下文": 0.5,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "large-language-models": 9.65
+      },
+      "summary": {
+        "takeaway": "scFair 将几何感知的基因预算与细胞类型标记覆盖相结合，在平均基因数接近 2,000 的同时提高标记召回率。",
+        "methods": "在 18 个带标签数据集上，以冻结的 seurat_v3 排序进行 k 扫描；核心方法把几何感知的基础基因数选择与特异性门控的轮询标记选择（至多 200 个标记，排除线粒体和核糖体结构基因）放入同一个 highly_variable 掩码，并与 HVG@2000 及同排名尾部扩展基线比较 Leiden 聚类与标记召回。",
+        "relevance": "与“检索增强与对齐”主题在基因选择与标记覆盖层面相关，但摘要未涉及检索或对齐机制。",
+        "caveat": "聚类一致性变化有限（Matched ARI 中位数 +0.0065，P=0.29），部分数据集性能下降；标记召回提升依赖受控的 panel-18 评估。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.09.22.753549",
+      "title": "π-MNovo: expanding peptide coverage in metaproteomics through de novo sequencing informed by deep bacterial proteome profiling",
+      "abstract": "De novo peptide sequencing can expand the scope of metaproteomics, but accurate, reliable prediction across diverse microbial samples remains challenging. We establish an expandable microbial spectral resource comprising nearly 10 million high-confidence annotated spectra from deeply profiled bacterial isolates. We use this resource to fine-tune {pi}-PrimeNovo and develop {pi}-MNovo with candidate reranking, sequence confidence scoring and separate error-rate control. {pi}-MNovo outperforms four comparators in complete-peptide recall across 42 distinct bacterial species spanning six phyla. At [&ge;]95% reference-based precision, {pi}-MNovo improves maximum recall by 9.9%-15.0% relative to the strongest comparators in two stool metaproteomes and retains more correct predictions in wastewater. In a defined microbial mixture, {pi}-MNovo achieves the highest out-of-database peptide recall among five models at each strain-omission level across 1,023 combinations. {pi}-MNovo-guided database reduction provides additional sequence-specific peptide evidence for 465 candidate microproteins. These advances support large-scale metaproteomics through expanded spectral resources and improved sequencing methods.",
+      "authors": [
+        "Ye, J.",
+        "Zhang, X.",
+        "Sun, B.",
+        "Liang, Z.",
+        "Ling, T.",
+        "Yang, X.",
+        "Wang, S.",
+        "Dong, J.",
+        "Zheng, Y.",
+        "Yuan, J.",
+        "Jin, L.",
+        "Hao, Z.",
+        "He, F.",
+        "Li, L.",
+        "Chang, C."
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.09.22.753549",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.22.753549.full.pdf",
+      "doi": "10.64898/2026.09.22.753549",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.3,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 6.8,
+        "领域上下文": 0.5,
+        "新鲜度": 1.0
+      },
+      "category_scores": {
+        "large-language-models": 9.3
+      },
+      "summary": {
+        "takeaway": "π-MNovo 利用深度细菌蛋白质组谱建立的近千万条高置信谱图资源微调 π-PrimeNovo，并通过候选重排、序列置信度评分和独立错误率控制扩展宏蛋白质组肽段覆盖。",
+        "methods": "构建约 1,000 万条高置信注释谱图的微生物谱图资源；微调 π-PrimeNovo 并进行候选重排与错误率控制；在 42 个细菌物种、两个粪便宏蛋白质组、废水样本、定义微生物混合物及数据库缩减实验中与四个比较器评估。",
+        "relevance": "与“检索增强与对齐”主题相关，涉及使用扩展谱图资源和数据库缩减提供序列特异性肽段证据。",
+        "caveat": "摘要主要报告召回指标，未充分说明不同样本类型下的假发现控制、计算成本以及对训练菌株覆盖偏差的敏感性。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.10.07.757122",
+      "title": "Decomposing scanner batch effects and their impact on pathology foundation models",
+      "abstract": "Pathology foundation models (PFMs) pretrained on large datasets are expected to represent tissue biology consistently across acquisition scanners, but their embeddings still encode scanner-associated variation. Recent studies have therefore developed methods to quantify and correct scanner effects. However, it remains poorly understood how scanner-induced image changes shift PFM embeddings. To separate scanner effects from tissue biology, we built PanNormal by imaging slides from 37 normal tissue types across six scanners and matched the same tissue locations across scanners. Decomposing the image differences showed that each scanner had a distinct phenotype of joint changes in color and spatial frequency, which combinations of image augmentations could not easily reproduce. Scanner effects also interacted with tissue type: a scanner's effect could not be fully described without considering the tissue. In line with these findings, corrections toward the real paired target improved image fidelity more than representation alignment. The same corrected images decreased the embedding distance to the target in some PFMs but increased it in others. Thus, image correction did not consistently reduce scanner signals in PFM embeddings. Across eight PFMs pretrained on whole-slide image tiles, sensitivity to small spatial-frequency changes was strongly and negatively correlated with robustness to real scanner differences. In a continued-pretraining experiment, changing the scanner composition of the training data altered both this sensitivity and the embedding distance between scanners. These changes suggest that PFMs learn the image characteristics of the scanners in their pretraining data alongside tissue biology.",
+      "authors": [
+        "Lee, J.",
+        "Takemaru, L.",
+        "Zhu, Y.",
+        "Sullivan, W.",
+        "Lee, M. E.",
+        "Ge, A.",
+        "Kreiger, P. A.",
+        "Baxter, A. E.",
+        "Huang, Z.",
+        "Kim, D.",
+        "Oldridge, D. A."
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.07.757122",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.07.757122.full.pdf",
+      "doi": "10.64898/2026.10.07.757122",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 9.0,
+      "matched_topics": [
+        "预训练"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "pretraining"
+      ],
+      "score_breakdown": {
+        "预训练": 7.0,
+        "新鲜度": 1.0
+      },
+      "category_scores": {
+        "pretraining": 9.0
+      },
+      "summary": {
+        "takeaway": "扫描仪效应在病理基础模型嵌入中持续存在，且不同扫描仪与组织类型交互；图像校正不必然减少嵌入中的扫描仪信号。",
+        "methods": "构建 PanNormal，对 37 种正常组织的切片在 6 台扫描仪上成像并匹配同一组织位置；分解颜色与空间频率变化，比较图像增强、面向真实配对目标的校正，并在 8 个全切片图像块预训练病理基础模型及继续预训练实验中评估嵌入距离和鲁棒性。",
+        "relevance": "与“预训练”主题相关，检验病理基础模型是否学习到预训练数据中的扫描仪特征。",
+        "caveat": "研究基于正常组织和 6 台扫描仪，向病变组织和更多设备的外推有限；摘要未量化校正方法的临床或下游任务影响。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.26.769510",
+      "title": "GeneArbiter enables selective and traceable updating of plant genome annotations",
+      "abstract": "Updating genome annotations requires incorporating improved gene models while preserving reliable structures and established gene identifiers. Using the existing annotation as a backbone, GeneArbiter employs a large language model to select among predefined local gene configurations based on splice junction and protein evidence. Fixed rules then determine which revisions to accept and which gene identifiers to retain. In rice (Minghui 63), GeneArbiter increases the gene-level exact match rate from 70.76% to 78.34% while retaining 94.59% of existing exact matches. In Arabidopsis, it outperforms rice trained supervised models in cross-species candidate selection (83.27% versus 71.73 to 71.92% hit rate). Across 16 plant genomes, it improves BUSCO completeness by 1.99 percentage points on average and preserves 99.0% of original identifiers. Applied with a compact local 4 bit model across 22 rapeseed (Brassica napus) accessions, it retains 99.46% of original identifiers and increases the number of core orthogroups by 2,417. GeneArbiter enables scalable, traceable annotation updating that balances structural accuracy with release continuity.",
+      "authors": [
+        "Wang, X.",
+        "Zong, Z.",
+        "Jia, S.",
+        "Zhong, R.",
+        "Fu, K.",
+        "Zhao, H."
+      ],
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769510",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769510.full.pdf",
+      "doi": "10.64898/2026.11.26.769510",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 8.45,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "检索增强与对齐": 2.55,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 8.45
+      },
+      "summary": {
+        "takeaway": "GeneArbiter 以大语言模型在预定义局部基因配置中选择，并用固定规则决定修订接受和基因标识符保留，实现选择性、可追溯的植物基因组注释更新。",
+        "methods": "以现有注释为骨架，用 LLM 根据剪接位点和蛋白质证据选择局部基因配置，再由固定规则控制接受修订和保留标识符；在水稻、拟南芥、16 个植物基因组和 22 个油菜品种中评估精确匹配率、BUSCO 完整性和标识符保留，并使用紧凑本地 4 bit 模型。",
+        "relevance": "与“大语言模型”和“检索增强与对齐”主题相关，展示 LLM 在基因组注释决策中的规则约束应用，但摘要未体现检索增强机制。",
+        "caveat": "摘要未报告对错误修订的假阳性率、LLM 选择的校准程度或不同模型和提示设置的敏感性；跨物种表现主要依据候选命中率。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43242881",
+      "title": "Transcranial magnetic stimulation and neuroimmune modulation: Cellular targets, emerging anti-inflammatory pathways, and translational potential.",
+      "abstract": "Neuroinflammation contributes to the pathophysiology of diverse neurological and psychiatric disorders through interactions among neurons, glial cells and peripheral immune compartments. Transcranial magnetic stimulation (TMS), particularly repetitive TMS (rTMS), is a non-invasive neuromodulatory approach with putative anti-inflammatory effects. However, the evidence remains fragmented across experimental systems, disease models and clinical settings. This review synthesizes cellular, molecular and translational studies of TMS-associated neuroimmune modulation.Preclinical studies report that rTMS can alter neuronal activity, glial reactivity and inflammatory mediator profiles. Reported changes include reduced interleukin-1beta, tumour necrosis factor-alpha and interleukin-6, together with increases in selected anti-inflammatory signals. These findings have been associated with NF-kB, Toll-like receptor 4, NLRP3 inflammasome, NRF2, JAK/STAT, PI3K/Akt, purinergic and regulatory T-cell pathways. However, the direction and magnitude of these effects depend on stimulation parameters, biological context and outcome measures. Evidence from stroke, neurodegeneration, immune-mediated demyelination, psychiatric disorders, neuropathic pain and spinal cord injury therefore supports context-dependent neuroimmune modulation rather than a universal mechanism.Clinical studies report circulating biomarker changes that accompany symptomatic improvement. Nevertheless, protocol heterogeneity, limited cell-specific measurements and predominantly associative designs limit mechanistic inference. Future studies should combine cell-specific perturbations, longitudinal biomarker profiling and spatial multi-omics to test pathway necessity and cell-specific mechanisms.",
+      "authors": [
+        "Yangtao Liu",
+        "SiXian Zhan",
+        "Jun Mu"
+      ],
+      "published": "2026-12-26",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242881/",
+      "pdf_url": "",
+      "doi": "10.1016/j.intimp.2026.117871",
+      "venue": "International immunopharmacology",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 8.35,
+      "matched_topics": [
+        "机制推理",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "mechanistic inference"
+      ],
+      "score_breakdown": {
+        "机制推理": 2.4,
+        "检索增强与对齐": 2.55,
+        "领域上下文": 0.5,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "bio-computing": 5.8,
+        "large-language-models": 5.95
+      },
+      "summary": {
+        "takeaway": "该综述认为 TMS/rTMS 的神经免疫调节作用具有情境依赖性，现有证据来自多种实验和临床系统，但不足以支持普遍机制。",
+        "methods": "综述细胞、分子和转化研究，汇总 rTMS 对神经元活动、胶质反应性和炎症介质的改变，并讨论 NF-kB、TLR4、NLRP3、NRF2、JAK/STAT、PI3K/Akt、嘌呤能和调节性 T 细胞等通路证据。",
+        "relevance": "与“机制推理”和“检索增强与对齐”主题相关，涉及跨实验系统的机制证据整合和通路推断。",
+        "caveat": "摘要明确指出临床研究以关联性设计为主，存在方案异质性、细胞特异性测量有限等问题，因此机制必要性尚未建立。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.08.24.746658",
+      "title": "Regulatory stochasticity drives opposing phenotypic outcomes in cell-fate decision networks",
+      "abstract": "Models of gene regulatory networks (GRNs) underlying cell-fate decisions treat regulatory parameters as fixed quantities, although the effective strength of transcriptional regulation varies with molecular context. We asked how temporal fluctuations in interaction strength alter phenotype occupancy in multistable GRNs. We applied three stochastic update rules to the fold-change parameters of RACIPE ensembles of mutually inhibitory circuits. The rules describe fluctuations anchored to their initial values, a bounded additive random walk, and a multiplicative walk that strengthens interactions toward a maximal strength. We also tested additive and stationary (anchored) noise in Boolean models of epithelial--mesenchymal plasticity and gonadal-fate determination. Anchored fluctuations largely preserved deterministic occupancies of network states. Additive fluctuations increased occupancy of all-high co-expression states, an effect that extended to hybrid team-expression states in both biological networks. Multiplicative fluctuations increased single-high occupancy in most ODE motifs; the increase depended on network topology and on the maximum allowed interaction strength. Fixed-parameter controls reproduced much of the occupancy shift at low noise amplitudes. Faster fluctuations further increased all-high occupancy under additive noise, because derepression acts independently of the regulator whereas repression requires it, and reduced single-high occupancy under multiplicative noise, relative to controls with fixed draws from the same distribution. Thus, both the distribution and the timescale of regulatory fluctuations shape phenotype occupancy, with outcomes constrained by network topology.",
+      "authors": [
+        "Hari, K.",
+        "Gupta, A.",
+        "Shivakumar, L. M.",
+        "Kulkarni, P.",
+        "Salgia, R.",
+        "Jolly, M. K.",
+        "Levine, H."
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.08.24.746658",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.24.746658.full.pdf",
+      "doi": "10.64898/2026.08.24.746658",
+      "venue": "systems biology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 7.15,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network",
+        "transcriptional regulation"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 4.8,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "bio-computing": 7.15
+      },
+      "summary": {
+        "takeaway": "调控相互作用强度的时间波动会改变多稳态基因调控网络的表型占据情况，且结果同时受波动分布、时间尺度和网络拓扑约束。",
+        "methods": "对互抑制电路的 RACIPE 集合应用三种随机更新规则（锚定初始值、有界加性随机游走、增强相互作用的乘性游走），并在上皮-间质可塑性和性腺命运决定的布尔模型中测试加性与平稳噪声。",
+        "relevance": "与“GRN / Regulon”主题直接相关，研究基因调控网络参数波动对细胞命运决策的影响。",
+        "caveat": "结论基于计算模型和所选网络模体，摘要未提供实验验证；加性噪声与乘性噪声的效应方向和大小依赖拓扑、噪声幅度及最大相互作用强度。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.09.16.751717",
+      "title": "MINT: Generative Reconstruction of Single-Cell Spatial Transcriptomics and Cross-Section Orthogonal Modalities",
+      "abstract": "Serial-section spatial multi-omics profiles orthogonal modalities lacking shared cells or features, where tissue deformation and incomplete capture undermine geometry-only alignment. Morphological Integrative Network for Transcriptomics (MINT) uses predicted molecular profiles to refine cross-section alignment via local unbalanced optimal transport. Across zero-shared-feature RNA-protein and RNA-metabolite sections under deformation and tissue loss, RNA-conditioned predictors align corresponding regions and predict target protein or metabolite signals with calibrated uncertainty (88.8-95.3% split-conformal coverage). Slide-tags leaves roughly 75% of nuclei in the profiled section without a transcriptomic measurement; from these sparse measurements, a histology-conditioned generative model infers whole-transcriptome expression distributions for nuclei located on an adjacent H&E section, recovering coherent expression across 70% contiguous gaps. On pre-aligned spatial transcriptomics arrays spanning nearly one million cells, the transcriptomic model disaggregates pooled spots without an external atlas or mean collapse, preserving 88-100% (Xenium pseudo-Visium) and 70.8% (Visium HD) of within-spot variation with sharp boundaries and 88.1-92.9% coverage of 90% intervals. Across in-house Slide-tags cohorts of mouse organs, human lung resections, and glioblastoma, MINT reveals continuous organ zonation and tumor niches, exposes spatial sampling bias, resolves tertiary lymphoid follicle maturation and rare immune subsets, and delineates infiltrative margins and perinecrotic hypoxia-mesenchymal programs.",
+      "authors": [
+        "Chen, L.",
+        "Zhang, Z.",
+        "Wang, B.",
+        "Ye, T.",
+        "Ren, W.",
+        "Peng, H.",
+        "Lu, S.",
+        "Xu, M.",
+        "Zhou, Y.",
+        "Luo, X.",
+        "Zhu, Q.",
+        "Yan, F.",
+        "Tian, L."
+      ],
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.09.16.751717",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.16.751717.full.pdf",
+      "doi": "10.64898/2026.09.16.751717",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 7.1,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "领域上下文": 1.5,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 7.1
+      },
+      "summary": {
+        "takeaway": "MINT提出以预测的分子图谱指导跨切片对齐，在缺乏共享细胞和特征的串行切片空间多组学中联合完成对齐、信号重建与转录本生成，并在稀疏测量下推断相邻切片的基因表达分布。",
+        "methods": "利用形态表型与分子预测联合局部非平衡最优传输实现跨切片对齐，使用RNA条件预测器推断目标蛋白或代谢物信号并给出校准不确定性；在Slide-tags稀疏测量上以组织学条件生成模型推断全转录本表达分布；在预对齐空间转录组阵列上解聚混合spot。",
+        "relevance": "直接对应主题中的对齐与检索增强：将跨切片模态对齐作为核心问题，并通过分子预测和生成式重建加强几何与生物学信息之间的对应关系。",
+        "caveat": "摘要中的性能数值来自不同任务与数据集，尚缺少独立外部验证、跨平台泛化及计算可扩展性的系统报告；生成式填补结果的生物学可靠性也需在已知真值或正交实验中进一步确认。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.1101/2025.11.26.690853",
+      "title": "SpliceVI: joint modeling of alternative splicing and gene expression at single-cell resolution",
+      "abstract": "Motivation: Measuring cell-type-specific alternative splicing remains difficult at single-cell resolution. Full-length protocols such as Smart-seq2 and combinatorial-indexing methods such as EasySci capture splice junction reads alongside gene expression, but coverage per cell is sparse. Which junctions are detected therefore depends largely on which genes a cell expresses, confounding splicing with expression. Sparse coverage leaves pseudobulk tests such as LeafCutter unable to test most alternative splicing events, especially in rare cell types. Results: We present SpliceVI, a multimodal variational autoencoder of gene expression and alternative splicing in single cells. Its partial splicing encoder uses only detected junctions and centers each junction's usage on its population average. To test whether a method separates expression from splicing variation, we propose two evaluations that induce a controlled usage shift or remove splicing signal by resampling. Across 132,706 cells from two mouse atlases, only SpliceVI and LeafletFA of five splicing models passed both. SpliceVI accurately imputed junction usage for events masked from its encoder, including known differences between neuron types. In Smart-seq mouse brain cells downsampled to EasySci depth, SpliceVI recovered three times as many full-depth differentially spliced junctions as LeafCutter at equal precision, and outperformed an unfiltered pseudobulk test at low read support. In the EasySci atlas of over a million nuclei, most junctions SpliceVI found differentially spliced were in events LeafCutter could not test. Of those with enough reads in unseen nuclei, nearly all replicated. These include a known isoform switch in rare Purkinje neurons and a candidate neuron-enriched Slain1 exon.",
+      "authors": [
+        "Vaidyanathan, S.",
+        "Isaev, K.",
+        "Zweig, A.",
+        "Knowles, D. A."
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.11.26.690853",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.11.26.690853.full.pdf",
+      "doi": "10.1101/2025.11.26.690853",
+      "venue": "systems biology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 6.4,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "领域上下文": 1.5,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "large-language-models": 6.4
+      },
+      "summary": {
+        "takeaway": "SpliceVI联合建模单细胞基因表达与可变剪接，利用部分覆盖的剪接连接检测并归纳结使用率，在稀疏测序深度下提升差异剪接检测并对掩蔽事件进行插补。",
+        "methods": "采用多模态变分自编码器，其中部分剪接编码器仅使用已检测到的连接，并将每个连接的使用率以其群体均值居中；提出受控扰动和对剪接信号重采样的两类评估。分析132,706个小鼠图谱细胞，并在Smart-seq小鼠脑细胞下采样至EasySci深度以及百万核EasySci图谱中比较LeafCutter等模型。",
+        "relevance": "涉及检索与对齐之外的跨模态表示学习，但其核心是把表达与剪接相关但可分离的信号联合对齐，主题相关性有限。",
+        "caveat": "摘要报告的是特定小鼠图谱与下采样设置中的结果，尚未说明人类样本、其他剪接事件类型及真实低覆盖极限下的性能；将部分连接缺失视为可插补信号也可能受基因表达水平影响。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.11.773232",
+      "title": "Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?",
+      "abstract": "Spatial transcriptomics (ST) measurements are routinely used as the ground truth to benchmark methods that predict gene expression from histology. Yet each measurement is itself a noisy, low-count sample of the true expression, so a prediction may be closer to the truth than the measurement it is compared with. We show that, when prediction and measurement errors are independent given the truth, the correlation between prediction and measurement factorizes into the product of their correlations with the truth. This yields a simple criterion for when the prediction is more accurate than the measurement, which can be tested from observed data alone. We provide estimators of measurement precision, a bootstrap test validated on held-out counts, and an estimate of the fraction of genes on which the prediction wins. With predictors built on the M-Optimus foundation model, we estimate that, on the scale of gene proportions, the prediction is more accurate than the Visium measurement for 35--71% of tested genes when trained on other regions of the same slide, 27% when trained on other patients, and 18% (prostate) to 32% (breast and rectum) when used zero-shot, without any training on these data. On the more precise Xenium measurements, the zero-shot prediction still wins for 8% of genes with the 5,000-gene panel and 2% with standard panels. Prediction from histology can therefore denoise, and not merely imitate, spatial transcriptomics.",
+      "authors": [
+        "Vert, J.-P."
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773232",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773232.full.pdf",
+      "doi": "10.64898/2026.12.11.773232",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 6.2,
+      "matched_topics": [
+        "预训练"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model"
+      ],
+      "score_breakdown": {
+        "预训练": 2.7,
+        "领域上下文": 1.5,
+        "新鲜度": 1.0
+      },
+      "category_scores": {
+        "pretraining": 6.2
+      },
+      "summary": {
+        "takeaway": "该文指出空间转录组测量本身含噪声，并利用预测误差与测量误差在给定真实表达时独立的假设，提出判断组织学预测何时比观测更接近真实表达的检验和数据驱动估计。",
+        "methods": "将预测与测量相关性分解为二者各自与真实值相关性的乘积，基于观测数据估计测量精度、开展bootstrap检验，并估计预测优于测量的基因比例；使用M-Optimus基础模型预测组织学相关表达，在Visium、Xenium及跨切片、跨患者和零样本设置中评估。",
+        "relevance": "与预训练主题直接相关，展示基础模型从组织学预测空间转录组的准确性，并强调参考或观测数据质量会改变对齐和评测结论。",
+        "caveat": "方法依赖预测与测量误差条件独立的可识别性假设，若两类误差共享组织学、技术批次或真实表达相关偏差，结论可能受影响；报告的基因获胜比例依赖于精度度量、基因面板和训练设置。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.24.776683",
+      "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
+      "abstract": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared sleep macroarchitecture and non-rapid eye movement (NREM) sleep microarchitecture across BP (n = 60), SCZ (n = 59), and healthy controls (HC; n = 85) using overnight high-density EEG. Sleep macroarchitecture was largely preserved in BP relative to HC. BP showed 15 Hz spindle deficits similar to those in SCZ, along with elevated frontal slow sigma power that was absent in both SCZ and HC. This signature reflected longer frontal 11 Hz spindles with altered waveform morphology, as well as an excess of low-amplitude 11 Hz spindles. Strikingly, Akap11 mutant mice, a genetic model of BP and SCZ risk, showed a similar excess of low-amplitude spindles, supporting a genetic contribution and offering a tractable system for dissecting the underlying circuitry. An elastic net classifier driven primarily by slow spindle measures discriminated BP from HC with high accuracy (held-out AUC up to 0.90) but poorly separated BP from SCZ (AUC 0.63-0.67). Fine-tuning a sleep EEG foundation model improved BP and SCZ discrimination (AUC 0.80-0.86). Together, these findings identify a BP-specific 11 Hz spindle biomarker with a cross-species correlate in a genetic risk model, and demonstrate that a foundation model fine-tuned on a small sample can extract diagnostically relevant sleep EEG information in psychiatric disorders.",
+      "authors": [
+        "Gong, N. N.",
+        "Huang, Z.",
+        "Wang, Y.",
+        "Asan, A.",
+        "Iqbal, S.",
+        "Kozhemiako, N.",
+        "Jiang, C.",
+        "Guo, Z.",
+        "Huang, H.",
+        "Hall, M.-H.",
+        "Global Research Initiative on the Neurophysiology of Schizophrenia (GRINS),",
+        "Wang, J.",
+        "Purcell, S. M.",
+        "Pan, J. Q."
+      ],
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776683",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776683.full.pdf",
+      "doi": "10.64898/2026.12.24.776683",
+      "venue": "neuroscience",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.75,
+      "matched_topics": [
+        "预训练"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model"
+      ],
+      "score_breakdown": {
+        "预训练": 2.7,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "pretraining": 5.75
+      },
+      "summary": {
+        "takeaway": "研究发现双相情感障碍与精神分裂症均存在约15 Hz睡眠纺锤波缺陷，双相障碍还呈额部慢sigma功率升高，并在Akap11突变小鼠中观察到低幅纺锤波增多；微调睡眠EEG基础模型可改善两种精神疾病区分。",
+        "methods": "对双相障碍60例、精神分裂症59例和健康对照85例进行整夜高密度EEG，比较NREM睡眠宏观与微观结构；使用Akap11突变小鼠验证跨物种表型；采用主要由慢纺锤波驱动的弹性网分类器，并微调睡眠EEG基础模型。",
+        "relevance": "与预训练主题相关，展示在较小临床样本上微调基础模型以提取诊断信息的案例。",
+        "caveat": "摘要未给出模型微调的具体数据划分、外部验证和混杂因素控制；分类性能来自样本内或留出评估，不能直接推定临床适用性，小鼠表型与人类特征的机制对应也仅是相关性证据。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.08.01.742250",
+      "title": "PGViS: Personal Genome Variant interpretation Score for lung cancer genomes",
+      "abstract": "Inherited lung cancer risk involves both coding and non-coding germline variation, but the functional non-coding component remains poorly characterized. Genome-wide association studies and polygenic risk scores identify associated tag variants, not the regulatory elements they perturb. DNA foundation models such as DNABERT predict non-coding variant effects directly from sequence, but no framework links these predictions to population-level variant prevalence at the level of individual patients. We present PGViS (Personal Genome Variant interpretation Score), a framework that summarizes non-coding germline regulatory burden per patient in non-small cell lung cancer (NSCLC). PGViS combines two variant-level signals, the DNABERT-predicted disruption of transcription factor binding and splice sites and the change in regulatory interaction strength (\\(\\Delta W_{iINT}\\)). Allele frequency shift selects the variants and is kept out of the score. Variants are converted to percentiles within their dataset and aggregated into a single reference-normalized score per patient. We applied PGViS to germline whole-genome sequencing data from 1,102 TCGA and CPTAC patients, using the 1000 Genomes Project (n = 3,202) as a cancer-free reference. PGViS was moderately higher in adenocarcinoma and squamous cell carcinoma patients than in ancestry-matched 1000 Genomes controls (European AUC 0.65-0.78; East Asian CPTAC adenocarcinoma, n = 106, AUC 0.69, Cohen's d = 0.73). Scoring smokers and non-smokers on separate smoking-dependent variant sets did not increase pooled separation. Prioritized loci mapped to genes in PI3K-Akt, Wnt, DNA damage response and epithelial-mesenchymal transition programs, whereas smoking-stratified analysis shifted this signal toward canonical NSCLC driver pathways. PGViS is a modular prioritization layer that can be extended to other ancestries and solid tumors, offering a cost-effective route to personal-genome risk assessment from inherited variants alone.",
+      "authors": [
+        "Surana, P.",
+        "Dutta, P.",
+        "Boffetta, P.",
+        "Davuluri, R. V."
+      ],
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.08.01.742250",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.01.742250.full.pdf",
+      "doi": "10.64898/2026.08.01.742250",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.75,
+      "matched_topics": [
+        "预训练"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model"
+      ],
+      "score_breakdown": {
+        "预训练": 2.7,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "pretraining": 5.75
+      },
+      "summary": {
+        "takeaway": "PGViS将DNA基础模型预测的非编码变异效应与调控相互作用变化整合为患者级变异解释分数，用于概括非小细胞肺癌的遗传性非编码调控负担。",
+        "methods": "结合DNABERT预测的转录因子结合与剪接位点破坏，以及调控相互作用强度变化ΔW_iINT；以等位基因频率偏移筛选变异但不纳入评分，按数据集分位数汇总为参考标准化的患者分数。应用于1,102名TCGA和CPTAC患者的生殖系全基因组数据，并以1000 Genomes Project的3,202人作无癌参考。",
+        "relevance": "与预训练主题相关，使用DNA基础模型输出作为非编码变异功能信号，并考察其与人群遗传负担的联系。",
+        "caveat": "区分能力为中等，且跨人群泛化仍有限；等位基因频率偏移被排除在分数外，但可能仍通过筛选步骤影响结果。回顾性癌症病例对照设计不能确定预测性风险或因果作用，摘要也未提供外部临床队列验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.21.775776",
+      "title": "Strand-specific Cas13 knockdown reveals regulatory roles of enhancer RNA transcripts in zebrafish development",
+      "abstract": "Enhancers control the spatial and temporal expression of genes throughout development and adult life. Besides orchestrating target gene expression, enhancers are themselves transcribed into capped, non-polyadenylated and thus short-lived enhancer RNAs (eRNAs). Although eRNAs have been implicated in transcriptional regulation, direct evidence for a functional role in an organismal context remains scarce. Here, we profiled enhancer transcription at three stages of zebrafish embryogenesis using capped small RNA sequencing and integrated it with histone modifications to identify active enhancers. We then used CRISPR-RfxCas13d to deplete eRNAs from two uni-directionally transcribed tbxta enhancers and from the bidirectionally transcribed Lateral Stripe Element (LSE) of the proneural gene neurog1. Knockdown of tbxta-associated eRNA reduced tbxta expression without an overt phenotype. In contrast, depleting the LSE eRNAs individually or in combination had distinct effects on neurog1 expression and impaired Rohon-Beard neuron development. Last, using single-molecule fluorescence in situ hybridization to quantify neurog1 transcription at single cell level, we demonstrated that sustained neurog1 transcription depends on the presence of LSE eRNAs. Our findings establish CRISPR-RfxCas13d as a tool for the functional analysis of eRNAs in vivo, and they show that individual transcripts from the same enhancer might contribute unequally to target gene regulation.",
+      "authors": [
+        "Kess, S.",
+        "Pittroff, A.",
+        "Schwab, J.",
+        "Voigt, J. L.",
+        "Walther-Richter, P.",
+        "Cavalcanti-Adam, E. A.",
+        "Begemann, G.",
+        "Kuhn, C. D."
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775776",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775776.full.pdf",
+      "doi": "10.64898/2026.12.21.775776",
+      "venue": "developmental biology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.75,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "transcriptional regulation"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 2.4,
+        "领域上下文": 1.0,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "bio-computing": 5.75
+      },
+      "summary": {
+        "takeaway": "研究利用链特异性CRISPR-RfxCas13d敲低增强子RNA，证明同一增强子的不同eRNA转录本对目标基因调控贡献不均，并显示神经g1增强子LSE的eRNA影响Rohon-Beard神经元发育。",
+        "methods": "在斑马鱼胚胎三个发育阶段用帽化小RNA测序结合组蛋白修饰鉴定活跃增强子；分别敲低tbxta两个单向转录增强子及神经g1的Lateral Stripe Element双向eRNA；以单分子荧光原位杂交量化单细胞神经g1转录。",
+        "relevance": "与GRN及调控主题直接相关，揭示增强子转录产物作为调控层参与目标基因表达，可为基因调控网络和细胞状态解析提供证据。",
+        "caveat": "摘要主要呈现在斑马鱼特定发育阶段和有限增强子上的功能验证，尚未说明脱靶控制、eRNA作用机制及是否可推广至其他增强子；tbxta相关eRNA敲低虽有表达下降，但未见明显表型。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.22.776030",
+      "title": "A generative neocortical-hippocampal network model of memory replay",
+      "abstract": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation. The hippocampus quickly stores experiences using sparse, pattern-separated representations, which minimize interference between experiences. The neocortex slowly learns regularities from experience using dense, overlapping representations that allow it to generalize. The hippocampus replays the stored experiences back to the neocortex, where they are slowly transformed into semantic memory during memory consolidation. Recent work indicates that replay in the hippocampus not only recapitulates past experiences, but also generates novel experiences, suggesting the idea that replay is also a generative process. These two forms of replay were implemented in neural networks as \"experience replay'' and \"generative replay''. Whereas replay is thought to originate in CA3, where the memories are supposed to be stored, it is not clear how the sparse, pattern-separated representations in CA3 could support the generation of novel experiences, which would require a degree of generalization. We propose a computational model of the hippocampus, connected to a predictive coding model of the neocortex, to study the origin of memory replay in the hippocampus. We find that the nature of the representations in CA3 is well suited to fast storage, but comes at the cost of not being able to generalize, limiting its ability to generate novel patterns. On the contrary, we observe that CA1 gradually extracts the structure from experiences, much like the neocortex, enabling it to generalize across experiences and thus to generate novel patterns. These findings suggest that complementary learning pathways within the hippocampus support its dual role in memorization and generalization, providing a plausible implementation of experience replay and generative replay in the hippocampus.",
+      "authors": [
+        "Fontaine, L.",
+        "Alexandre, F."
+      ],
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776030",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776030.full.pdf",
+      "doi": "10.64898/2026.12.22.776030",
+      "venue": "neuroscience",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.6,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.6
+      },
+      "summary": {
+        "takeaway": "该计算模型提出海马CA3适合快速、模式分离地存储记忆但不利泛化，CA1则逐渐提取经验结构并支持生成新模式，从而为经验重放与生成式重放的互补实现提供机制解释。",
+        "methods": "构建与预测编码新皮层模型相连的海马计算模型，比较CA3、CA1及记忆重放相关表征的存储、泛化与生成能力。",
+        "relevance": "与检索增强主题间接相关，讨论记忆存储、经验提取和生成式重放，可为检索式记忆与生成模型的关系提供理论视角。",
+        "caveat": "这是计算模拟模型，并非对海马回路的直接实证测量；摘要未给出网络结构、训练协议和预测验证细节，因此CA1与CA3的分工仍属模型解释而非已证实的唯一机制。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.18.775106",
+      "title": "Genome size predicts biological invasion success and impacts in the reptile-bird tetrapod lineage",
+      "abstract": "The planetary-scale spread of biological invasions ranks among the major human-induced threats to environmental and socio-economic stability. Therefore, elucidating the profile of established non-native populations (biological invasions) with the potential to inflict impacts has become a pressing priority in scientific, social and political agendas. Traditionally, these invasive profiles have been based on phenotypic traits. However, although genome size variation is predicted to influence the potential of species to rapidly adjust to new environments, its role in influencing invasion potential remains fundamentally neglected across animals. Here, we implement the first global-scale, tetrapod-wide (spanning >2,900 species) test of the hypothesis that genome size drives invasions and their resulting impacts (establishment success, ecological and economic impact occurrence). Our results reveal that large genome size is associated with an increase in the likelihood of establishment success and with a decreasing ecological impact occurrence in the reptile-bird lineage. No such effects were observed among amphibians or mammals. The incorporation of genome size into trait profiling exhibits the potential to improve the effectiveness of predicting future biological invasions and encourages further utilisation of genomic traits within horizon-scanning and species profiling tools.",
+      "authors": [
+        "Miall, A.",
+        "Bodey, T. W.",
+        "Cuthbert, R. N.",
+        "Pincheria-Donoso, D."
+      ],
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775106",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775106.full.pdf",
+      "doi": "10.64898/2026.12.18.775106",
+      "venue": "evolutionary biology",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.6,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.6
+      },
+      "summary": {
+        "takeaway": "在覆盖2,900余种物种的四足动物全球分析中，较大的基因组大小与爬行-鸟类谱系建群成功概率增加及生态影响发生概率降低相关，而两栖类和哺乳类未见同样关系。",
+        "methods": "开展跨四足动物的全球尺度比较分析，检验基因组大小与生物入侵建群成功、生态影响和经济影响发生之间的关联。",
+        "relevance": "与检索增强及对齐主题相距较远，主要属于比较基因组学与入侵生态学研究，仅可作为基因组特征与物种画像的旁证。",
+        "caveat": "摘要报告的是统计关联而非因果效应，且未说明系统发育校正、采样偏差和混杂因素控制；结果仅见于爬行-鸟类谱系，不能推广到所有四足动物。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.1101/2025.04.21.649820",
+      "title": "Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search",
+      "abstract": "The function of proteins and other biological macromolecules is regulated by conformational dynamics. Many functional changes take place on millisecond timescales which cannot be experimentally captured by manual sample preparation for cryo-EM. Here we introduce Chronobot, a robust, data-driven platform enabling reproducible, time-resolved cryo-EM sample preparation to visualise these transient intermediates. We estimate ice thickness, a reliable predictor of cryo-EM sample quality, using two complementary methods: a deep learning model that predicts ice coverage and thickness distributions from high-speed camera videos acquired before vitrification, and analytical per-hole measurements from standard TEM screening atlases. These complementary estimates guide optimisation of grid preparation, for which we show an 11-fold increase in holes with ice below 60 nm compared to our previously reported workflow. To demonstrate the ability of Chronobot to capture transient reaction intermediates for cryo-EM and single-particle analysis, we focused on RecA homology search. The RecA family of recombinases performs the essential task of rapidly scanning for homologous dsDNA sequences to initiate homologous recombination. Rapid and transient RecA-DNA interactions limit structural insights. We capture time-resolved homology search intermediates at 250 milliseconds. These structures suggest a role for the secondary DNA binding site in early dsDNA capture and reveal conformations associated with homology sampling. We also observe three-strand homology sampling intermediates, where the homologous strand is not fully displaced, and homology is not stably bound. Our results suggest a model of how RecA-family recombinases function in early homologous recombination, by coordinating the incoming DNA between RecA's various DNA binding sites depending on the stage of homology search and the presence of sufficient homology. We anticipate the Chronobot method to be broadly applicable to processes which cannot be captured by manual sample preparation methods. Camera-based estimates provide feedback before TEM screening, complementing analytical measurements used to optimise preparation conditions for each sample.",
+      "authors": [
+        "Mäeots, M.-E.",
+        "Tupin, S.",
+        "Esfahani, M. M. N.",
+        "Rodriguez-Molina, J. B.",
+        "Clapperton, J. A.",
+        "Amin, A.",
+        "Imbert, A.",
+        "Enchev, R. I."
+      ],
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.04.21.649820",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.04.21.649820.full.pdf",
+      "doi": "10.1101/2025.04.21.649820",
+      "venue": "biochemistry",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.6,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.6
+      },
+      "summary": {
+        "takeaway": "Chronobot 是一个数据驱动的平台，用于可重复的时间分辨冷冻电镜样品制备，可捕获毫秒级瞬态中间体；在 RecA 同源搜索中捕获了 250 毫秒时的中间结构，提示次级 DNA 结合位点参与早期 dsDNA 捕获并展示了同源采样构象。",
+        "methods": "利用高速相机视频经深度学习模型预测冰覆盖率与厚度分布，并结合 TEM 筛选图的分析性逐孔测量，作为冰厚估计来优化制样；随后以 RecA 同源搜索为对象进行时间分辨冷冻电镜与单颗粒分析，并以手动流程为对照显示冰厚低于 60 nm 的孔数提升 11 倍。",
+        "relevance": "虽然匹配主题标注为“检索增强与对齐”，但该研究与检索增强生成无明显关系；其相关性主要在于深度学习指导的实验流程优化与时间分辨结构解析，可用于需要检测瞬态中间状态的生物大分子机制研究。",
+        "caveat": "摘要未说明深度模型的训练数据规模、泛化性、误差范围，也未给出时间分辨率与结构分辨率的系统评估；11 倍提升仅针对特定比较流程，且 RecA 机制结论仍需更多独立验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.1101/2025.04.16.648998",
+      "title": "Cell type-specific epigenomic variation and its association with genotype in the human breast",
+      "abstract": "Background: Understanding the interplay between genomic variation and the epigenome is fundamental to the study of development and mechanisms of disease. Previous studies have leveraged population-scale genotype surveys to associate alleles with epigenomic states in heterogenous tissue types. However, epigenomes are inherently cell type-specific, giving rise to unique genome-epigenome interactions that can influence distinct functional states and susceptibility to disease. Moreover, the extent of individual variation in cell type-specific epigenotypes remains poorly understood, posing additional challenges to accurately link genotypes with epigenomic features. Results: We generated comprehensive genomic and epigenomic profiles of four functionally defined human breast epithelial cell types from eight healthy individuals. To quantify inter-individual epigenomic variation, we developed a statistical framework that measures variability in histone modification landscapes across individuals. This analysis revealed substantially greater variation in repressive chromatin marked by H3K27me3 than in active chromatin marked by H3K27ac and H3K4me3. Integrative chromatin state analysis further identified enhancer elements as the principal source of epigenomic divergence between individuals. Stable enhancer states corresponded to high-confidence cis-regulatory elements that underpin cell type-specific transcriptional programs, whereas variable enhancer states were enriched for environmentally responsive regulatory circuits. Mapping genetic variants associated with chromatin state variation uncovered extensive cell type specificity, with nearly 90% of regulatory variants detected in only a single cell type. These associations were strongly enriched within active regulatory chromatin and, when integrated with gene expression, enabled the prioritization of functional regulatory variants. We experimentally validated one such variant, rs75071948, demonstrating allele-specific regulation of ANXA1 expression using CRISPR/Cas9 genome editing. Conclusions: Our study defines the landscape of normal epigenomic variation across the major human breast epithelial cell types and demonstrates that genome-epigenome interactions are highly cell type-specific. These findings establish cell type as a critical determinant of the functional interpretation of regulatory genetic variation and provide a framework for understanding how inherited genetic variation shapes normal breast biology and disease susceptibility.",
+      "authors": [
+        "Hauduc, A.",
+        "Steif, J.",
+        "Bilenky, M.",
+        "Moksa, M. M.",
+        "Cao, Q.",
+        "Ding, S.",
+        "Eaves, C. J.",
+        "Hirst, M."
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.04.16.648998",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.04.16.648998.full.pdf",
+      "doi": "10.1101/2025.04.16.648998",
+      "venue": "genomics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 5.55,
+      "matched_topics": [
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "领域上下文": 1.0,
+        "新鲜度": 1.0
+      },
+      "category_scores": {
+        "large-language-models": 5.55
+      },
+      "summary": {
+        "takeaway": "该研究刻画了正常人类乳腺上皮细胞类型特异性的表观基因组变异景观，发现个体间变异在抑制性 H3K27me3 染色质和增强子区域更明显，并且近 90% 的调控变异仅在单一细胞类型中被检测到。",
+        "methods": "对 8 名健康个体的 4 种功能定义乳腺上皮细胞类型进行基因组与表观基因组分析，建立统计框架量化个体间组蛋白修饰景观变异，并进行染色质状态整合分析、基因组变异关联映射、与基因表达整合以及用 CRISPR/Cas9 验证 rs75071948 对 ANXA1 的等位基因特异性调控。",
+        "relevance": "与“检索增强与对齐”主题无直接关联；其更相关于细胞类型特异的表观基因组变异、调控变异功能解读和疾病易感性研究。",
+        "caveat": "样本量仅 8 名个体、4 种细胞类型，可能限制对罕见变异和群体层面效应的推断；实验验证仅针对一个变异，且摘要未说明表观基因组分析的测序深度、变异检测阈值及多重检验校正细节。"
+      },
+      "summary_mode": "openai"
+    }
+  ],
+  "fetch_report": {
+    "window_start": "2026-12-24",
+    "window_end": "2026-12-28",
+    "sources": {
+      "arxiv": {
+        "status": "ok",
+        "count": 0
+      },
+      "biorxiv": {
+        "status": "ok",
+        "count": 211
+      },
+      "pubmed": {
+        "status": "ok",
+        "count": 3
+      },
+      "semantic_scholar": {
+        "status": "error",
+        "count": 0,
+        "error": "HTTPError: 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=single+cell+perturbation+prediction&limit=40&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2CpublicationDate%2Curl%2CopenAccessPdf%2CexternalIds%2Cvenue%2"
+      }
+    },
+    "total": 214
+  },
+  "summary_report": {
+    "requested": 18,
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "openai": 18,
+    "fallback": 0,
+    "errors": []
+  }
+}
