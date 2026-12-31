@@ -1,0 +1,2789 @@
+{
+  "generated_at": "2026-12-31T06:48:48+00:00",
+  "timezone": "Asia/Singapore",
+  "papers": [
+    {
+      "id": "arxiv:2612.47350v1",
+      "title": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
+      "abstract": "Vision-language models can now translate an image directly into working code, from UI mockups to vector graphics, but one visual domain resists this progress: shaders, the small GPU programs that compute per-pixel color. We show that state-of-the-art models, including GPT and Gemini, generate compiling shader code that bears little visual resemblance to the target image, even for simple gradient-filled compositions. This failure persists because nothing in these models' training ever exposes them to how their code actually renders; standard supervision optimizes code as text, never as a function of its visual output. We introduce ShaderArt, a vision-language model trained to close this gap. Starting from Qwen2.5-VL-7B, we apply LoRA fine-tuning followed by reinforcement learning via Group Relative Policy Optimization (GRPO), using a render-and-compare CLIP reward that gives the model direct visual feedback unavailable through text-only supervision. Within each GRPO group, we find that restricting the policy gradient to only the highest- and lowest-scoring completions, neutralizing the less informative middle, improves training more than reinforcement learning alone. To support this work, we release ShadeSet, the first dataset built for image-conditioned shader generation, pairing 180,000 procedurally generated OpenGL Shading Language (GLSL) shaders with their rendered output across static and animated compositions. On ShadeSet's test shaders, ShaderArt reduces CLIP distance by 61.1% and pixel-wise L1 distance by 30.7% relative to GPT-5.5, our strongest zero-shot commercial baseline, with even larger gains on animated shaders. These results indicate that visual grounding, not code fluency, is the primary bottleneck separating current VLMs from genuinely image-conditioned shader authoring.",
+      "authors": [
+        "Leeyam Gabay",
+        "Michael Werman"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.47350v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47350v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 22.2,
+      "matched_topics": [
+        "强化学习",
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "reinforcement-learning",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "policy optimization",
+        "reinforcement learning",
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "强化学习": 6.0,
+        "多模态学习": 7.0,
+        "跨模态理解与生成": 7.0,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "reinforcement-learning": 8.2,
+        "multimodal-learning": 16.2
+      },
+      "summary": {
+        "takeaway": "提出ShadeArt，一个经视觉反馈强化学习训练的图像条件着色器生成模型，显著提升生成GLSL代码与目标图像的视觉相似度。",
+        "methods": "基于Qwen2.5-VL-7B进行LoRA微调，再用GRPO强化学习，奖励来自渲染结果与目标图之间的CLIP比较；GRPO组内仅保留最高分和最低分完成以集中策略梯度。发布ShadeSet，含18万程序生成GLSL着色器及其渲染输出。",
+        "relevance": "直接关联强化学习、多模态学习与跨模态理解生成：用可渲染验证器提供视觉奖励，训练VLM生成代码，是典型的跨模态强化学习对齐研究。",
+        "caveat": "摘要显示改进来自CLIP与像素距离自动指标，未报告人类评估；对比基线为商业零样本模型，且未说明LoRA/GRPO配置与计算成本细节。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.45206v1",
+      "title": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models",
+      "abstract": "Recently, the research community has introduced RGB-Thermal (RGB-T) visual grounding to extend language-based referring expression comprehension across visible and thermal imagery. By combining complementary appearance and thermal cues, this task supports language-guided perception under challenging illumination and environmental conditions. Advances in multimodal large language models (MLLMs) have enabled increasingly capable visual understanding and spatial reasoning, yet a systematic assessment of their zero-shot RGB-T grounding capabilities remains unclear. To characterize these capabilities and their limits, we present RGBT-ZeroShot-Bench, a large-scale evaluation of 76 vision-language models, spanning general-purpose MLLMs and specialized grounding models, on RefFLIR, RefM3FD, and RefMFAD. We evaluate RGB-only, thermal-only, and joint RGB-T inputs without training on these datasets, reporting Acc@0.5 and Acc@0.7 on validation and test splits. For a fair and reproducible comparison, a common evaluation protocol preserves each model's inference settings across modalities and complements localization accuracy with single-GPU RGB inference efficiency measurements. Our results show that several models achieve strong zero-shot localization performance, while many exhibit substantial degradation in challenging scenarios. The benefits of thermal information vary across models and datasets, revealing limitations in cross-modal transfer and fusion. These findings provide empirical guidance for unsupervised RGB-T grounding, the construction of more challenging RGB-T grounding datasets, and the design of MLLM-based RGB-T grounding algorithms.",
+      "authors": [
+        "Yanfeng Liu",
+        "Xingyu Chen",
+        "Pinhan Fu",
+        "Yanlun Peng",
+        "Xianda Guo"
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "http://arxiv.org/abs/2612.45206v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45206v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 21.25,
+      "matched_topics": [
+        "大语言模型",
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "cross-modal",
+        "large language model",
+        "multimodal large language model",
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "多模态学习": 7.0,
+        "跨模态理解与生成": 5.4,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "large-language-models": 8.85,
+        "multimodal-learning": 14.25
+      },
+      "summary": {
+        "takeaway": "系统评测76个视觉语言模型在RGB-T视觉定位任务上的零样本能力，揭示热成像增益因模型和数据集而异，跨模态迁移与融合存在明显局限。",
+        "methods": "构建RGBT-ZeroShot-Bench，在RefFLIR、RefM3FD、RefMFAD上对通用MLLM与专用定位模型进行RGB-only、thermal-only及联合RGB-T输入评估，统一推理协议并报告Acc@0.5、Acc@0.7及单GPU效率。",
+        "relevance": "关联多模态学习与跨模态理解生成：量化多模态大模型在可见光-热红外联合输入下的零样本定位与融合能力。",
+        "caveat": "摘要只给出定性结论和指标类型，未列出具体模型排名或数值增益；未说明热成像对哪些场景有效及其成因分析。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48956v1",
+      "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "abstract": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly. A 290M-parameter decoder is pretrained from scratch on two million goal-conditioned episodes constructed by a planner, without exploration, rewards or observations of the world. Prompted with a list of goals, the model completes 19.5% of held-out missions, each comprising about seventeen goals and two thousand tokens, in a single attempt and without violating any rule. Within 64 attempts it solves 99% of them. The position of the agent, which is never given to the model, can be read out linearly from its activations. Fine-tuning with Group Relative Policy Optimization, rewarded by the world's replay checker, raises single-attempt success to 50% (41 to 53% across three pretraining runs), and about half of this gain can also be obtained by continuing pretraining on complete episodes. On a larger pool of goals, fine-tuning improves success on all five independently generated worlds, by 8.9 percentage points on average. It acts mainly by making single attempts more reliable, with no measurable dependence on the form of the reward, whereas imitation of the model's own successes yields a much smaller gain. Missions containing pairs of goals that were withheld from training are solved 40 to 45% less often, a deficit that persists after fine-tuning. The results indicate that the training procedure of language models transfers to the open-loop control of an agent in a known, deterministic world.",
+      "authors": [
+        "Piotr Bednarski",
+        "Maciej Pająk",
+        "Przemek Witaszczyk"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48956v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48956v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 20.95,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐",
+        "强化学习",
+        "预训练"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "RAG",
+        "large language model",
+        "policy optimization",
+        "pretraining",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "检索增强与对齐": 2.55,
+        "强化学习": 6.0,
+        "预训练": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 7.95,
+        "reinforcement-learning": 8.55,
+        "pretraining": 9.55
+      },
+      "summary": {
+        "takeaway": "将语言模型预训练与GRPO微调用于智能体行为建模，可在无探索、无奖励的确定性合成世界中实现目标条件开环控制，微调后单次尝试成功率由19.5%提升至约50%。",
+        "methods": "在合成crafting世界中把每步动作编码为token，用规划器生成的200万条目标条件episode从零预训练290M解码器；再用世界回放检查器作为奖励做GRPO微调，并与继续预训练、模仿自身成功轨迹对比。",
+        "relevance": "直接关联大语言模型、预训练、强化学习与检索增强对齐中的对齐主题：展示语言模型训练范式迁移到行为控制，并分析RL奖励与对齐作用。",
+        "caveat": "实验限于单一合成确定性世界，结论是开环控制；未给出跨世界迁移规模与真实环境验证，且模型从未接受世界观测，位置信息主要作为可读出表示。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.11.772858",
+      "title": "MalusSage 1.0: a large language model for evidence-grounded apple research",
+      "abstract": "Advances in apple (Malus domestica) biology increasingly depend on the integration of scientific literature and heterogeneous multi-omics data, yet the application of large language models (LLMs) in apple research remains limited by insufficient domain-specific knowledge and access to experimental evidence. In this study, we developed MalusSage 1.0, an evidence-grounded LLM based on a 27-billion-parameter backbone through continual pre-training on 556,410 domain documents and supervised fine-tuning on 250,000 instruction-response pairs. A dual-track retrieval-augmented generation (RAG) framework integrates 552,857 literature passages from 37,608 scientific publications and textbooks with over 1.47 million structured multi-omics records. Domain adaptation reduced domain perplexity by 21.2%, while retrieval augmentation increased factual extraction accuracy by 29.4-47.7 percentage points and the proportion of evidence-supported answer content from 69.33% to 86.93%. In research-direction synthesis, retrieval augmentation improved evidence coverage, logical synthesis, research utility, and completeness, increasing the mean expert-rated review-quality score from 2.10 to 2.70 on a 0-3 scale. MalusSage 1.0 was implemented as an interactive web platform (https://www.malussage.cn/) integrating evidence-grounded question answering, research synthesis, multi-omics exploration, and data visualization. Our study highlights the value of combining domain-specific language modeling with traceable biological evidence and establishes an integrated framework to support functional genomics, candidate-gene prioritization, and hypothesis generation for biological research and molecular breeding in apple.",
+      "authors": [
+        "Liu, Z.",
+        "Wang, X.",
+        "Li, C.",
+        "Cao, X.",
+        "Su, X.",
+        "Bai, Y.",
+        "Li, M.",
+        "Zhang, W.",
+        "He, J.",
+        "Dai, X.",
+        "Qian, E.",
+        "Zhou, X.",
+        "Wen, J.",
+        "Niu, C.",
+        "Li, X.",
+        "Zhou, Y.",
+        "Guan, Q.",
+        "Xie, Y."
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772858",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772858.full.pdf",
+      "doi": "10.64898/2026.12.11.772858",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 20.35,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐",
+        "持续适应与预训练",
+        "预训练"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "continual-learning",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "RAG",
+        "continual pre-training",
+        "large language model",
+        "pre-training",
+        "retrieval-augmented generation"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "检索增强与对齐": 5.1,
+        "持续适应与预训练": 2.7,
+        "预训练": 2.7,
+        "领域上下文": 0.5,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "large-language-models": 14.95,
+        "continual-learning": 5.55,
+        "pretraining": 5.55
+      },
+      "summary": {
+        "takeaway": "构建面向苹果研究的证据落地大语言模型MalusSage 1.0，通过领域持续预训练与双轨RAG提升事实抽取和可追溯科研综述质量。",
+        "methods": "以27B参数骨干模型持续预训练556,410篇领域文档并用25万条指令-响应对做SFT；RAG整合37,608篇文献的552,857段文本及逾147万条结构化多组学记录，开发交互式平台并评估困惑度、事实抽取、证据支持比例和专家综述评分。",
+        "relevance": "关联大语言模型、检索增强与对齐、持续适应与预训练及预训练：是生物信息学/计算生物学领域模型适配与证据增强的案例。",
+        "caveat": "摘要报告为领域内自动指标与专家评分，未说明评测集规模、专家数量与一致性；仅苹果领域，跨物种或跨领域泛化尚不明确。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.46050v1",
+      "title": "Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning",
+      "abstract": "Test-time reinforcement learning aims to adapt large language models on unlabeled queries using only self-generated reasoning trajectories. This setting is attractive when ground-truth labels, executable verifiers, or trusted reward models are unavailable, but it also makes the learning signal fragile. Existing self-consistency-based objectives often use the same query-only rollouts both to define pseudo-rewards and to receive updates, which can turn unreliable agreement into overconfident supervision. Moreover, standard policy-gradient objectives apply a trajectory-level advantage to all tokens, despite the fact that only a subset of tokens is likely to determine the final answer. We propose RCTS, a reflection-conditioned teacher-student framework for label-free test-time reasoning adaptation. RCTS uses a single policy snapshot in two contextual roles: query-only student rollouts reveal the model's initial behavior, while reflection-conditioned teacher rollouts provide a structured reference. From the teacher rollouts, RCTS constructs a teacher-weighted answer distribution that assigns soft consistency scores to student trajectories. It further introduces Cross-Group Token Divergence to select student tokens that most differ from the reflection-conditioned teacher distribution. The final update applies mask-selective GRPO only to selected query-only student tokens, regularized by a KL anchor to the base policy. Experiments across mathematical reasoning and knowledge-intensive QA show that RCTS consistently improves the frozen models and is competitive with representative label-free test-time adaptation baselines.",
+      "authors": [
+        "Jianghao Wu",
+        "Weiqiang Wang",
+        "Daniel F. Schmidt",
+        "Jianfei Cai",
+        "Yasmeen George"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.46050v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46050v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 19.85,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐",
+        "强化学习",
+        "持续适应与预训练"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning",
+        "continual-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "large language model",
+        "reinforcement learning",
+        "reward model",
+        "test-time adaptation"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "检索增强与对齐": 5.1,
+        "强化学习": 7.0,
+        "持续适应与预训练": 2.7,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "large-language-models": 10.15,
+        "reinforcement-learning": 9.2,
+        "continual-learning": 4.9
+      },
+      "summary": {
+        "takeaway": "提出RCTS框架，用同一策略的查询学生轨迹与反思条件教师轨迹构造软一致性信号，并对关键token做掩码选择性GRPO更新，实现无标签测试时推理自适应。",
+        "methods": "在数学推理和知识密集型QA上，学生仅用查询生成rollout，教师用反思条件生成参考；由教师加权答案分布评分学生轨迹，用跨组token散度选择更新token，并加KL锚定基础策略。",
+        "relevance": "直接关联大语言模型、强化学习与检索增强对齐中的对齐研究：探索无标签测试时强化学习及细粒度信用分配。",
+        "caveat": "摘要未给出具体数值提升与消融结果，也未说明反思提示的构造方式及教师/学生同源快照可能带来的偏差；结论限于所测推理与QA任务。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48006v1",
+      "title": "Zero- and Multi-Event Temporal Grounding with Multimodal Large Language Model",
+      "abstract": "Video Temporal Grounding (VTG) aims to localize video segments matching a text query. Conventional VTG assumes each query corresponds to exactly one segment, which is often violated in real-world scenarios where events may occur zero, once, or multiple times. We formalize Any-Moment Temporal Grounding (AMTG), requiring models to predict an arbitrary number of segments, including none, and construct the AnyMoment dataset with zero-, single-, and multiple-segment queries. Reinforcement learning (RL) has recently become effective for optimizing multimodal large language models (MLLMs) for VTG. However, AMTG introduces two challenges: recognizing distinct event occurrences in complex videos and providing fine-grained learning signals for individual predictions. Sequence-level RL objectives assign one advantage to the entire response, potentially penalizing correct and incorrect predictions together. To address these challenges, we propose Event-wise Grounding Optimization (EGO), an RL framework for AMTG. First, a bivariate difficulty-aware sampling strategy jointly models the difficulty of recognizing event occurrences and locating their temporal extents, focusing RL on challenging yet learnable samples. Second, an occurrence-aware chain-of-thought strategy derives fine-grained descriptions of individual occurrences and converts them into discriminative subqueries, facilitating localization of multiple similar or closely related events. Third, fine-grained event-level credit assignment computes event-specific advantages within each rollout group and assigns them to corresponding output tokens, reinforcing correct predictions while penalizing erroneous ones. Experiments show that EGO achieves state-of-the-art performance on AnyMoment and public multi-segment VTG benchmarks, demonstrating its effectiveness across diverse temporal grounding scenarios. Code: https://github.com/oceanflowlab/AMTG.",
+      "authors": [
+        "Minghang Zheng",
+        "Jingli Wei",
+        "Hong-Yi Yang",
+        "Hong Gao",
+        "Yutong Xu",
+        "Yuxin Peng",
+        "Yang Liu"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48006v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48006v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 19.55,
+      "matched_topics": [
+        "大语言模型",
+        "强化学习",
+        "多模态学习"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "large language model",
+        "multimodal large language model",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "强化学习": 3.0,
+        "多模态学习": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 9.55,
+        "reinforcement-learning": 5.55,
+        "multimodal-learning": 9.55
+      },
+      "summary": {
+        "takeaway": "形式化任意时刻时间定位任务，构建含零/单/多段查询的AnyMoment数据集，并提出EGO强化学习框架以细粒度事件级信用分配提升多段视频定位。",
+        "methods": "提出二元难度感知采样、出现感知Chain-of-Thought子查询生成，以及rollout组内事件级优势分配；在多段VTG公开基准与AnyMoment上评估。",
+        "relevance": "关联大语言模型、强化学习与多模态学习：将MLLM的RL后训练应用于视频-语言时序定位与细粒度多事件推理。",
+        "caveat": "摘要只称达到SOTA，未列出具体指标与提升幅度；数据集构造与标注一致性细节不足，且事件级分配的计算开销未说明。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47836v1",
+      "title": "SpatialStream: Internal Structure-Guided Adaptive Spatial Injection for Vision-Language Models",
+      "abstract": "Large Vision-Language Models (VLMs) have achieved remarkable progress in multimodal understanding, yet they still struggle with spatial reasoning. Recent efforts primarily enhance spatial capabilities by empirically integrating representations from 3D foundation models through external fusion or manually selected layer injection. However, these approaches overlook the internal structures of both VLMs and 3D foundation models, which determine where spatial information is needed and what geometric representations should be injected. Inspired by the two-stream hypothesis of human visual processing, we investigate the intrinsic differences in the internal processing of visual-semantic and spatial reasoning tasks in VLMs. Through attention analysis and representation interventions, we identify a fundamental structural deficiency: current VLMs lack a stable internal pathway for spatial processing. Motivated by this finding, we propose SpatialStream, an internal structure-guided adaptive spatial injection framework for VLMs. Specifically, we first localize spatial-demand structures within VLMs using a gradient-informed structured importance metric, and verify these structures correspond to unstable regions for spatial processing through topological consistency analysis. We then identify multi-level representations in 3D foundation models that are topologically stable and geometrically informative. Accordingly, SpatialStream performs targeted injection of the identified geometric representations into the localized spatially deficient regions within VLMs, thereby establishing an internal spatial processing pathway for enhanced spatial reasoning. Extensive experiments demonstrate that SpatialStream substantially improves the spatial reasoning capabilities of VLMs while preserving their general multimodal performance.",
+      "authors": [
+        "Wanying Wang",
+        "Zeyu Ma",
+        "Yangchun Zhang",
+        "Mingang Chen",
+        "Yaxin Peng"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47836v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47836v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 19.25,
+      "matched_topics": [
+        "预训练",
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "pretraining",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "预训练": 2.7,
+        "多模态学习": 7.0,
+        "跨模态理解与生成": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "pretraining": 5.25,
+        "multimodal-learning": 16.55
+      },
+      "summary": {
+        "takeaway": "通过分析VLM内部空间处理通路的结构缺陷，提出SpatialStream自适应注入3D基础模型的稳定几何表示，提升空间推理同时保持通用多模态能力。",
+        "methods": "用梯度信息的结构重要性指标定位VLM中的空间需求结构，并以拓扑一致性分析验证；识别3D基础模型的多层稳定几何表示，定向注入定位到的空间不足区域；在多项多模态基准上评估。",
+        "relevance": "关联预训练、多模态学习与跨模态理解生成：研究视觉-语言模型内部机制及3D几何表征的定向融合。",
+        "caveat": "摘要未量化具体空间基准与通用能力保持幅度；方法依赖外部3D基础模型及内部结构分析，计算成本与跨模型迁移性未说明。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47513v1",
+      "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+      "abstract": "Sleep is essential to human health. Recent sleep foundation models use overnight polysomnography (PSG) to predict a range of diseases and have shown strong predictive performance. Even with strong performance across a cohort, individual risk scores can be difficult to interpret and trust without clinical context and supporting evidence. To provide this context, we propose xSleep-RAG, a retrieval-augmented generation framework that connects disease scores from a pretrained sleep foundation model with relevant clinical literature. The model uses a PSG recording and the subject's age and sex to produce a separate score for each disease. When a user asks about the six-year risk of a particular disease, xSleep-RAG extracts the disease name and uses embedding-based retrieval and reranking to identify the corresponding model output. It then selects the corresponding score, searches PubMed for studies on sleep and the requested disease, and ranks the retrieved articles by relevance. A language model uses the selected score and retrieved abstracts to produce a qualitative risk statement and a separate clinical explanation with citations. On the Sleep Heart Health Study dataset, disease extraction achieved 98.92% accuracy and medical entity linking achieved 100% accuracy among correctly extracted queries. Using the five highest-ranked articles, xSleep-RAG achieved 79.40% citation recall, 60.92% citation precision, and 68.94% citation F1. xSleep-RAG thus adds clinical context to sleep-based disease predictions through explanations that cite the supporting literature.",
+      "authors": [
+        "Young-Seok Kweon",
+        "Gi-Hwan Shin"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47513v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47513v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 19.1,
+      "matched_topics": [
+        "检索增强与对齐",
+        "图谱构建与表示",
+        "预训练"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "knowledge-graphs",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "RAG",
+        "entity linking",
+        "foundation model",
+        "retrieval-augmented generation"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 7.0,
+        "图谱构建与表示": 2.55,
+        "预训练": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 9.55,
+        "knowledge-graphs": 5.1,
+        "pretraining": 9.55
+      },
+      "summary": {
+        "takeaway": "提出xSleep-RAG，将睡眠基础模型的疾病风险分数与PubMed临床文献关联，生成带引用的可解释风险陈述和临床解释。",
+        "methods": "系统从PSG及年龄性别得到各疾病6年风险分数；用户查询经疾病名抽取、嵌入检索与重排定位对应分数，再检索并排序PubMed摘要，由语言模型结合分数和文献生成定性风险与带引用解释；在Sleep Heart Health Study上评测抽取、实体链接与引用指标。",
+        "relevance": "关联检索增强与对齐、图谱构建与表示及预训练主题：展示基础模型预测与文献证据检索结合的临床可解释性流程。",
+        "caveat": "评测限于单个队列的查询抽取与引用指标，未报告临床效用或风险预测校准；引用精度约60.9%，说明生成解释的证据支持仍有限。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.46155v1",
+      "title": "Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation",
+      "abstract": "Reasoning vision-language models (VLMs) can generate long reasoning traces while still misinterpreting image content. We build a roadmap for improving their accuracy and efficiency with on-policy distillation (OPD), comparing candidate supervision signals and their combination under matched training. First, accuracy benefits from supervision that captures differences in visual understanding, whereas pairs of models before and after post-training mostly reflect changes in textual reasoning and often fail to improve visual performance. Second, visual reasoning contains repeated checks of uncertain image content and is more compressible than text-only reasoning, with smaller accuracy losses under the same concise-instruction training recipe. Third, unlike in the text recipe, the visual accuracy signal concentrates in the opening of the trace, where the model reads the image, while the efficiency signal is spread more evenly. Joint training retains most of the benefits of each signal. These findings lead to Lightning Vision, an OPD recipe that jointly distills the visual accuracy and efficiency signals. Across six students and five benchmarks, this recipe improves average accuracy by 1.54 percentage points and reduces generated tokens by 21.2% relative to the starting models. Compared with other post-training methods, it achieves state-of-the-art trade-offs between accuracy and response length.",
+      "authors": [
+        "Yecheng Wu",
+        "Song Han",
+        "Han Cai"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.46155v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46155v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 18.75,
+      "matched_topics": [
+        "检索增强与对齐",
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "多模态学习": 7.0,
+        "跨模态理解与生成": 7.0,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "large-language-models": 4.75,
+        "multimodal-learning": 16.2
+      },
+      "summary": {
+        "takeaway": "提出Lightning Vision这一on-policy distillation（OPD）配方，联合蒸馏视觉准确性与效率信号，在6个学生模型和5个基准上平均提升1.54个百分点准确率并减少21.2%生成token。",
+        "methods": "在匹配训练条件下比较多种监督信号及其组合，分析视觉理解差异监督、推理轨迹压缩性及信号在轨迹中的分布，再联合蒸馏视觉准确性和效率信号。",
+        "relevance": "直接对应多模态学习与跨模态理解：研究推理型视觉语言模型的视觉准确性与推理效率权衡，并给出训练配方。",
+        "caveat": "摘要未说明数据集细节、基线选择及显著性检验；效率提升与准确率提升是否对所有学生和基准一致未知。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48147v1",
+      "title": "Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios",
+      "abstract": "Graph Retrieval-Augmented Generation (GraphRAG) has shown advantages in complex question answering tasks such as multihop reasoning, since it can organize external knowledge into knowledge graphs constructed by large language models. However, to preserve graph connectivity, existing GraphRAG methods often merge entity nodes with the same or similar surface names, potentially mixing knowledge about distinct concepts within a single node and introducing irrelevant information. To study this underexplored problem, we construct PolysemyQA, a question answering benchmark designed for polysemous scenarios, and evaluate multiple existing GraphRAG methods on it. Our findings reveal that polysemy leads to a clear drop in the answer accuracy of existing GraphRAG methods. We propose DeNoM, a plug-in method for reducing same-name entity noise. DeNoM decouples mixed entity knowledge into independently selectable nodes and filters irrelevant knowledge based on context, achieving finer-grained noise filtering. Experimental results show that DeNoM consistently improves the performance of multiple existing GraphRAG methods in polysemous scenarios while also boosting their performance on general question answering benchmarks such as HotpotQA, 2WikiMultihopQA, and MuSiQue.",
+      "authors": [
+        "Chenfeng Xu",
+        "Tao Gong",
+        "Qi Chu",
+        "Nenghai Yu"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48147v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48147v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 18.4,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐",
+        "知识图谱"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "knowledge-graphs"
+      ],
+      "matched_terms": [
+        "RAG",
+        "knowledge graph",
+        "knowledge graphs",
+        "large language model",
+        "retrieval-augmented generation"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "检索增强与对齐": 7.0,
+        "知识图谱": 6.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 12.4,
+        "knowledge-graphs": 8.55
+      },
+      "summary": {
+        "takeaway": "构建多义词场景基准PolysemyQA，发现现有GraphRAG因合并同名实体而准确率下降，并提出即插即用的DeNoM进行细粒度去噪。",
+        "methods": "构造多义词问答基准，评测多种GraphRAG方法；DeNoM将混合实体知识拆分为独立可选节点，并基于上下文过滤无关知识。",
+        "relevance": "涉及检索增强与知识图谱，关注GraphRAG中的实体消歧与噪声过滤，属于检索增强与对齐主题。",
+        "caveat": "摘要只给出相对改进的定性结论，未列具体数值；DeNoM的计算开销和基准规模未说明。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48314v1",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "abstract": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable. The project website is https://Omni-Galaxies.github.io/UniPR",
+      "authors": [
+        "Yanlin Li",
+        "Hongzhan Lin",
+        "Meng Luo",
+        "Mong-Li Lee",
+        "Wynne Hsu"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48314v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48314v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 18.4,
+      "matched_topics": [
+        "大语言模型",
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "large language model",
+        "multimodal large language model",
+        "multimodal model",
+        "omni-modal"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "多模态学习": 6.0,
+        "跨模态理解与生成": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.4,
+        "multimodal-learning": 15.55
+      },
+      "summary": {
+        "takeaway": "提出统一程序化表示UniPR，用可执行程序共享理解与生成，实现跨模态内容的一致表示与可编辑生成。",
+        "methods": "设计声明层与实现层的程序表示，构建免训练系统，将输入反编译为程序、编译为多模态输出，并利用单个预训练多模态模型跨轮修订。",
+        "relevance": "对应多模态学习与跨模态理解生成，强调理解与生成协同及内容跨模态保持。",
+        "caveat": "摘要未给出量化实验结果或评测基准；免训练系统依赖单个预训练模型，其能力边界和失败情形未说明。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48089v1",
+      "title": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+      "abstract": "Large vision-language models (LVLMs) perform well on long-horizon GUI tasks, but their high inference costs make small VLMs (SVLMs) attractive for cost-effective local deployment despite a substantial capability gap. Group Relative Policy Optimization (GRPO) is a widely used RL algorithm for improving SVLMs, yet its binary outcome rewards provide no intermediate progress signal across trajectories and its uniform advantages lead to semantically-blind credit assignment within each trajectory. We propose PAGE, an RL training method built on automatic progress reward construction and hierarchical advantage computation. The former derives structured evaluation criteria from successful trajectories through iterative extraction and produces stable continuous progress rewards through multi-round aggregation, while the latter combines progress-based inter-rollout advantages with intra-rollout subtask-level advantages obtained through LVLM-driven segmentation and completion verification. Across three long-horizon GUI scenarios, PAGE achieves a 79.3% average success rate with an 8B SVLM, a 16.0 pp gain over the GRPO baseline, and competitive performance against the evaluated closed-source LVLMs.",
+      "authors": [
+        "Qingliang Zhang",
+        "Yongqian Sun",
+        "Yuanhong Cai",
+        "Xiaohui Nie",
+        "Jiaju Wang",
+        "Yu Luo",
+        "Jiamin Jiang",
+        "Zhekang Chen",
+        "Yaozheng Fang",
+        "Meng Wang",
+        "Chaobo Xian",
+        "Peng Li",
+        "Dan Pei"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48089v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48089v1",
+      "doi": "10.18653/2026.emnlp-main.915",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 17.8,
+      "matched_topics": [
+        "检索增强与对齐",
+        "强化学习",
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "policy optimization",
+        "reinforcement learning",
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "强化学习": 7.0,
+        "多模态学习": 3.0,
+        "跨模态理解与生成": 2.7,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.1,
+        "reinforcement-learning": 9.55,
+        "multimodal-learning": 8.25
+      },
+      "summary": {
+        "takeaway": "提出PAGE强化学习方法，通过自动进度奖励和分层优势计算提升小视觉语言模型的长程GUI任务能力，8B模型平均成功率79.3%，较GRPO提升16.0个百分点。",
+        "methods": "从成功轨迹迭代提取结构化评估标准并多轮聚合为连续进度奖励；结合跨rollout的进度优势和由LVLM驱动分割与完成验证得到的rollout内子任务优势。",
+        "relevance": "涉及强化学习、多模态学习与跨模态理解，面向视觉语言模型在长程GUI任务中的训练与对齐。",
+        "caveat": "仅在三个长程GUI场景评测；自动进度奖励的质量依赖成功轨迹和LVLM分割验证，可能存在偏差与成本，摘要未详述。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47552v1",
+      "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
+      "abstract": "Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this: the loss, and the split of compute between model size and data size. Extrapolating the complete configuration, which we refer to as full scaling analysis, has received little attention, and, to the best of our knowledge, the only existing algorithm for it does not consistently outperform random search. In this work, we introduce ScAn-BO, a Bayesian optimization (BO) algorithm for full scaling analysis that combines a joint probabilistic model of scale parameters and hyperparameters, a prior on how the loss and the optimum change with compute, and an acquisition function that selects the runs most informative about the optimum at the target scale. Further, to evaluate beyond language and vision-language models, we introduce ScAn-Bench-TFM, the first surrogate benchmark for scaling tabular foundation models. Extrapolating to $20\\times$ the compute of the largest observed run, ScAn-BO sets the state of the art across all three model families, with the best average rank at every search budget and up to $5.9\\times$ lower regret than the best baseline.",
+      "authors": [
+        "Nastaran Alipour",
+        "Donat Sinani",
+        "Johannes Hog",
+        "Steven Adriaensen",
+        "Jenia Jitsev",
+        "Frank Hutter",
+        "Danny Stoll"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47552v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47552v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 17.8,
+      "matched_topics": [
+        "检索增强与对齐",
+        "预训练",
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "pretraining",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "foundation model",
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "预训练": 7.0,
+        "多模态学习": 3.0,
+        "跨模态理解与生成": 2.7,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.1,
+        "pretraining": 9.55,
+        "multimodal-learning": 8.25
+      },
+      "summary": {
+        "takeaway": "提出ScAn-BO，用贝叶斯优化进行基础模型的全缩放分析，并构建表格基础模型的代理基准ScAn-Bench-TFM；外推到20倍计算量时取得最佳平均排名和最高5.9倍更低regret。",
+        "methods": "联合建模尺度参数与超参数的贝叶斯优化，引入损失和最优配置随计算量变化的先验，以及选择对目标尺度最优配置最具信息量运行的采集函数。",
+        "relevance": "对应预训练与缩放规律研究，关注基础模型超参数和规模配置的外推优化。",
+        "caveat": "结果主要来自代理基准和外推设置，未说明真实大规模训练验证；摘要未列各模型家族的具体数值。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48261v1",
+      "title": "Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning",
+      "abstract": "Transferring coordination experience to novel teams is central to cooperative multi-agent reinforcement learning (MARL). Recent cross-task methods address varying team sizes via reusable coordination structures. However, when agent capabilities also change, the same action may produce different effects even under the same role. Without explicit capability descriptors, agents must infer from local interactions whether a familiar action falls short of or exceeds coordination demands. Because capabilities manifest through action outcomes, our key insight is to measure coordination gaps in units of the state changes an agent can achieve in one step. Building on this insight, we introduce Relational Action-Effect Valuation (RAEV). Each agent estimates candidate action effects from local interactions, expresses effects and task discrepancies on a common scale of achievable changes, and evaluates each action across visible relations. Theoretically, we characterize how coordination relations jointly constrain acceptable action-effect magnitudes and establish sufficient conditions for stable action selection under changes in relations, candidate actions, and effect estimates. Among methods that receive no explicit capability descriptors at execution, RAEV achieves the highest mean zero-shot score in 21 of 24 scenarios across Hallway, Cooperative Navigation, and SMAX. The project page is available at https://lianghj427.github.io/RAEV-Project/",
+      "authors": [
+        "Hongjian Liang",
+        "Qiyu Liu",
+        "Zihong Gao",
+        "Lei Hao",
+        "Liangjun Ke"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48261v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48261v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 16.55,
+      "matched_topics": [
+        "强化学习",
+        "多智能体与奖励学习"
+      ],
+      "matched_categories": [
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "multi-agent reinforcement learning",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "强化学习": 7.0,
+        "多智能体与奖励学习": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "reinforcement-learning": 16.55
+      },
+      "summary": {
+        "takeaway": "提出RAEV，在没有显式能力描述符的情况下，以智能体单步可实现的状态变化为单位衡量协调差距，实现跨团队规模和智能体能力的零样本泛化。",
+        "methods": "每个智能体从局部交互估计候选动作效果，将动作效果和任务差异映射到共同的可实现变化尺度，并在可见关系上评估动作；理论上分析协调关系约束及稳定动作选择条件。",
+        "relevance": "对应多智能体强化学习与奖励学习，关注跨团队规模和能力变化的零样本泛化。",
+        "caveat": "实验限于Hallway、Cooperative Navigation和SMAX的24个场景；理论条件依赖对关系、候选动作和效果估计的假设，摘要未展开。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47884v1",
+      "title": "Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment",
+      "abstract": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to explicitly learn adaptive block-size selection ability for cross-domain generalisation. To address this, we propose HiBlock, a Hierarchical \\textbf{Block}-size policy learning framework via Group Relative Policy Optimization (GRPO). HiBlock comprises a high-level policy that selects a block-size action and a low-level policy that generates the response under the selected block size, transforming block size from a predefined hyperparameter into a learnable action. During post-training, HiBlock explores diverse block-size actions across GRPO rollouts, while during inference, the learnt policy selects a block size for each input task before response generation. Experiments on 13 benchmarks show its effectiveness in dLLM cross-domain generalisation.",
+      "authors": [
+        "Yan Jiang",
+        "Yanran Tang",
+        "Sirui Tang",
+        "Ruihong Qiu",
+        "Zi Huang"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47884v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47884v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 16.55,
+      "matched_topics": [
+        "大语言模型",
+        "强化学习"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "large language model",
+        "policy optimization",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "强化学习": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 9.55,
+        "reinforcement-learning": 9.55
+      },
+      "summary": {
+        "takeaway": "提出HiBlock，用分层策略学习块大小选择，使扩散大语言模型能学得自适应块大小策略以支持跨域泛化。",
+        "methods": "基于GRPO训练高层策略选择块大小动作、低层策略在所选块大小下生成响应；训练时探索多样块大小，推理前为任务选择块大小。",
+        "relevance": "涉及大语言模型与强化学习，关注扩散大语言模型的多域自适应解码与策略学习。",
+        "caveat": "摘要仅称在13个基准上有效，未给出具体数值、对比基线或计算开销；分层策略训练稳定性未说明。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48087v1",
+      "title": "The Visibility Trap: Visual Decoys Amplify Sycophancy in Vision-Language Models",
+      "abstract": "When faced with a user's incorrect correction, a vision-language model may abandon its initially correct answer, which is known as sycophancy. However, we still know little about how the link between incorrect suggestions and image content affects sycophancy. To study this systematically, we develop VDS-Bench, a benchmark of 450 pairs that share the image, question, answer options, and feedback template and differ only in which incorrect answer is suggested. We refer to content that is visible in the image but does not answer the question as a visual decoy. Across four leading and four open-weight models, a suggested answer referring to such content is accepted 12.8 to 38.5 percentage points more often than one that does not. We further conduct a controlled comparison on a subset of VDS-Bench. On this subset, removing the decoy while keeping the question, options, and feedback unchanged shrinks the gap from 11.7--43.9 to -1.0--7.1 percentage points. We then ask whether this behavioral gap is also reflected in the model's hidden states. To answer this question, we extract a steering vector from the differences between paired hidden states and apply it during inference without updating model parameters. Experiments show that our method reduces sycophancy while having little impact on other evaluated tasks for most models. Our method also performs well on another dataset, demonstrating its ability to generalize beyond VDS-Bench.",
+      "authors": [
+        "Yuantong Chen",
+        "Yuxuan Liang",
+        "Bohan Zhang",
+        "Zhe Liu",
+        "Wenjuan Meng",
+        "Xiangyang Xue",
+        "Bin Li",
+        "YanFeng Shang",
+        "Zhengyan Ding"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48087v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48087v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 16.55,
+      "matched_topics": [
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "多模态学习": 7.0,
+        "跨模态理解与生成": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "multimodal-learning": 16.55
+      },
+      "summary": {
+        "takeaway": "构建VDS-Bench揭示视觉诱饵会放大视觉语言模型的谄媚性，并通过对隐藏状态提取引导向量在推理时降低谄媚而较少影响其他任务。",
+        "methods": "构造450对仅错误建议不同但共享图像、问题、选项和反馈模板的样本；比较建议答案是否指向图像中可见但不解答问题的视觉诱饵，并做移除诱饵的对照实验；从配对隐藏状态差异提取引导向量用于推理。",
+        "relevance": "对应多模态学习与跨模态理解，研究视觉内容如何影响视觉语言模型的反馈对齐与可靠性。",
+        "caveat": "基准规模为450对；引导方法在其他任务上的影响虽称较小但未量化，泛化仅在另一数据集上验证，摘要未列具体数值。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47983v1",
+      "title": "Does Zooming In Move the Camera? Testing the Focal-Length Invariance of Metric Spatial Answers in Vision-Language Models",
+      "abstract": "Vision-language models (VLMs) are increasingly asked metric spatial questions, such as how far an object is from the camera or how far apart two objects are. The correct answer is determined by the scene geometry and the camera pose, and is independent of the focal length. Cropping an image and zooming the crop results in the image that the same camera would take with a proportionally longer focal length, apart from resolution, so metric quantities in the cropped region are invariant to the crop. We exploit this invariance in a consistency test, the zoom test, which needs no labels to measure the drift. We mark points on indoor images with ground-truth depth, show a model the full image and zoomed crops of it, and measure how its answers change as the zoom increases. We perform the zoom test on six open VLMs and show that all of them systematically underestimate the camera distance on zoomed crops, whereas the accuracy of their relative-depth judgments stays about the same. Including the field of view in the prompt, showing the crop at the original focal length, and explicit reasoning do not remove the drift. Post-hoc rescaling of the answer with the known zoom factor removes only part of it. Since the zoom test needs no labels, it also suggests a simple fix: we fine-tune a model to give its own full-image answer on zoomed crops, with no distance labels as targets. For four of the six models, this zoom self-distillation removes most of the drift and raises the accuracy on zoomed images, without the zoom factor at test time. For the other two models, the drift goes away mainly because their answers on zoomed images become less varied.",
+      "authors": [
+        "Subrat Prasad Panda",
+        "Ankit Singh"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47983v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47983v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 16.55,
+      "matched_topics": [
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "多模态学习": 7.0,
+        "跨模态理解与生成": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "multimodal-learning": 16.55
+      },
+      "summary": {
+        "takeaway": "提出无需标签的“缩放测试”来检验视觉语言模型的度量空间判断一致性，发现六个开源VLM在放大裁剪图上均系统性低估相机距离，而相对深度判断精度基本不变。",
+        "methods": "在带真值深度的室内图像上标注点，向模型展示全图及不同倍率裁剪缩放图，测量答案随缩放的变化；测试六种开源VLM，并尝试提示视场角、保持原始焦距显示、显式推理和事后重缩放等修正，另用缩放自蒸馏微调模型。",
+        "relevance": "直接评估多模态模型在跨模态空间理解中的度量推理一致性与鲁棒性，属于多模态学习与跨模态理解主题。",
+        "caveat": "摘要未说明具体模型名称、数据集规模和缩放倍率范围；自蒸馏仅对四个模型有效，另两个模型的漂移消失主要因答案方差降低，需谨慎解读其改善含义。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47743v1",
+      "title": "ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge",
+      "abstract": "General vision-language models poorly perceive biomedical images, and the MMBU challenge measures this with open-ended questions over 35 imaging submodalities. We introduce ChrestoMed, a training methodology to improve domain adaptation. We more than doubled a 2B vision-language model's task accuracy on the MMBU development set without changing a single weight in its vision encoder. ChrestoMed turns labels, boxes and masks from 43 public biomedical datasets into 109,224 training requests. On 3,107 public questions, judged task accuracy rose from 16.90% for the base model to 34.41% and 35.60% for the two selected checkpoints. The released code includes a pipeline that rebuilds the training set from the original datasets.",
+      "authors": [
+        "Aliaksei Kaliutau"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47743v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47743v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 16.55,
+      "matched_topics": [
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "多模态学习": 7.0,
+        "跨模态理解与生成": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "multimodal-learning": 16.55
+      },
+      "summary": {
+        "takeaway": "提出ChrestoMed数据训练方法，在不改变视觉编码器权重的情况下，将一个2B视觉语言模型在MMBU开发集上的任务准确率从16.90%提升至34.41%和35.60%。",
+        "methods": "将43个公开生物医学数据集的标签、边界框和掩码转换为109,224条训练请求，用于微调2B VLM，并在3,107个公开问题上评估。",
+        "relevance": "属于多模态生物医学理解与领域适应训练，与跨模态理解主题相关。",
+        "caveat": "结果仅报告在MMBU开发集上的任务准确率；摘要未给出测试集结果、与更大模型的对比，也未说明视觉编码器冻结之外的训练细节。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47679v1",
+      "title": "Distilling vision-language models into satellite classifiers without expert labels as training targets",
+      "abstract": "Satellite imagery provides a nearly continuous record of human activities and environmental change across the Earth. However, extracting information from this record using deep learning generally requires experts to annotate large numbers of images for each new application. Here we show that vision-language models can interpret written descriptions of environmental targets and supply the training labels of satellite image classifiers. We distil the interpretations of four vision-language models into lightweight classifiers and evaluate them against independent expert observations. Across seven selected applications, the classifiers achieve a mean area under the receiver operating characteristic curve of 0.84-0.86, compared with 0.86 when trained directly on expert labels. In a separate test specified before labelling, our approach outperforms four alternative methods on three of four targets. Our results suggest that knowledge expressed in natural language can reduce the need for expert annotation when developing new applications of satellite imagery.",
+      "authors": [
+        "Bertrand Rouet-Leduc",
+        "Claudia Hulbert"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47679v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47679v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 16.55,
+      "matched_topics": [
+        "多模态学习",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "vision-language",
+        "vision-language model"
+      ],
+      "score_breakdown": {
+        "多模态学习": 7.0,
+        "跨模态理解与生成": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "multimodal-learning": 16.55
+      },
+      "summary": {
+        "takeaway": "展示视觉语言模型可根据自然语言描述提供卫星图像分类器的训练标签，在七个应用中分类器平均AUC达0.84–0.86，接近使用专家标签直接训练的0.86。",
+        "methods": "将四个VLM对目标描述的解释蒸馏为轻量卫星图像分类器，并在独立专家观测上评估，另在预注册测试中与四种替代方法比较。",
+        "relevance": "体现跨模态知识迁移与弱监督，属于多模态学习与跨模态理解主题。",
+        "caveat": "F1/AUC指标为选择性七个应用的汇总；预注册测试仅四个目标且只在三个上优于替代方法；摘要未说明VLM选择与外推失败模式。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48111v1",
+      "title": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
+      "abstract": "In agentic RL, sampling a tool action does not guarantee it gets appreciable weight in the objective. We audit this gap at three granularities -- the tool-use decision, the plan conditioned on the tool observation, and the instruction spans describing each output -- on a nine-panel product-layout task, where the agent decides after a first retrieval whether to retrieve again or stop, then writes one description per panel. GRPO and advantage amplification both fail to learn stopping (0 of 279 validation products), whereas constructed groups that force the legal action labels into each group and change the advantage baseline, with planned trajectory counts held fixed, learn it on 47 of the same 279. Yet sampling those labels does not spread training weight: the late effective branch count by base weight is 1.02-1.15 across four layout runs, and falls from 1.816 to 1.373 in all four seeds on a text-only HotpotQA adaptation. Forced continuations separate selection from generation: preferred and non-preferred labels differ in return, but not in panel quality. Routing outcome feedback to the spans that specify a panel improves the rendered panels, but the span weight w governs a trade-off with that decision: w=0.5 lowers the low-panel rate by 3.86 points on 236 jointly scorable products yet eliminates stopping, while w=0.1 lowers it in all three seed-matched comparisons (mean 1.46 points) and retains stopping on 53-55 of 279. Blinded reviewers favour low-weight grids in every seed (66.5% mean non-tie preference; 540 product-seed pairs); a second judge family also finds higher worst-panel scores in the original comparisons. Coverage is not credit: sampling, weighting, and outcome can come apart, so an audit must report all three: which tool-use decision is sampled, how the objective weights the plan it induces, and what the instruction spans achieve in the rendered output.",
+      "authors": [
+        "Peng Shi",
+        "Shiyu Tian",
+        "Jiajin He",
+        "Tong Guo",
+        "Tianyu Chang",
+        "Shanshan Li",
+        "Zining Chen",
+        "Zixin Ding",
+        "Yafeng Ma",
+        "Qinglin Lu"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48111v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48111v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 16.35,
+      "matched_topics": [
+        "检索增强与对齐",
+        "强化学习"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 6.8,
+        "强化学习": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 9.35,
+        "reinforcement-learning": 9.55
+      },
+      "summary": {
+        "takeaway": "审计发现智能体强化学习中工具使用决策的采样覆盖不等于目标中的有效信用分配，GRPO和优势放大均学不会停止决策，而强制合法动作标签构造的分组可在部分产品上学会。",
+        "methods": "在九面板产品布局任务上，从工具使用决策、工具观测后的计划以及描述输出的指令跨度三个粒度进行审计；比较GRPO、优势放大与构造分组，并做HotpotQA文本文本适应，结合盲审评估面板质量。",
+        "relevance": "涉及强化学习与检索增强智能体的对齐及信用分配分析，与检索增强与对齐、强化学习主题相关。",
+        "caveat": "结果主要基于单一产品布局任务和特定改造的HotpotQA；无监督范围外延展性未知。摘要对面板质量与停止决策权重权衡的解释需依赖具体实验设置。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.45911v1",
+      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+      "abstract": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
+      "authors": [
+        "Yuxuan Zhao",
+        "Sijia Chen"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.45911v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45911v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 16.0,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "large language model",
+        "llm agent"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "检索增强与对齐": 6.8,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "large-language-models": 16.0
+      },
+      "summary": {
+        "takeaway": "识别金融LLM智能体中的“经验幻象”：真实交易经验在形成和复用阶段都可能提供不可靠或有害指导。",
+        "methods": "进行多年期评估，涵盖六种记忆方法、三个LLM和三个市场数据集，结合统计分析与控制干预，考察记忆形成与复用中的收益归因问题。",
+        "relevance": "属于大语言模型智能体记忆与检索增强对齐，与检索增强与对齐、大语言模型主题相关。",
+        "caveat": "摘要为实验结论的汇总性描述，未列出具体交易策略敏感性和统计显著性；结论来自特定金融市场数据，外推到其他领域需谨慎。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.45943v1",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "abstract": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact working representations and as native indices for retrieving paired verbatim text, balancing efficiency and information fidelity. Through dedicated memory tokens, MemGist autonomously determines what to retain, when to recall latent memories, and when to retrieve verbatim details, enabling adaptive memory management across diverse scenarios. Through three stages of supervised fine-tuning, MemGist progressively learns to encode and utilize latent memories, autonomously manage memory storage and recall, and retrieve verbatim details when needed. We then employ reinforcement learning to further explore and refine memory management strategies. Across diverse benchmarks, MemGist outperforms other native memory architectures. With a 128K-token history, MemGist achieves a $3.66\\times$ decoding speedup over the full KV cache baseline. Further analysis also shows that MemGist exhibits strong contextualized recall capabilities. These results demonstrate the effectiveness and efficiency of MemGist in long-term memory tasks.",
+      "authors": [
+        "Kaining Liu",
+        "Wuqiang Zheng",
+        "Xiang Yu",
+        "Wenjie Wang",
+        "Sunhao Dai",
+        "Xinyu Lin",
+        "Siqi Wu",
+        "Yang Zhang",
+        "Fuli Feng",
+        "Xiangnan He"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.45943v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45943v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 14.75,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐",
+        "强化学习"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "large language model",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "检索增强与对齐": 2.55,
+        "强化学习": 3.0,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "large-language-models": 11.75,
+        "reinforcement-learning": 5.2
+      },
+      "summary": {
+        "takeaway": "提出MemGist原生记忆架构，通过混合记忆表示与自主记忆管理，在长历史任务上优于其他原生记忆架构，并在128K上下文中实现较全KV缓存基线3.66倍解码加速。",
+        "methods": "用选定记忆token的上下文隐藏状态同时作紧凑工作表示和检索配对原文的索引；通过三阶段监督微调学习编码、管理和按需检索，再用强化学习细化记忆管理策略；在多个基准上评估。",
+        "relevance": "涉及大语言模型长时记忆、检索增强与强化学习后的对齐，与检索增强与对齐、强化学习主题相关。",
+        "caveat": "摘要未给出具体基准与绝对性能数据，3.66倍加速依赖128K历史设置；与其他记忆架构的比较范围有限。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48837v1",
+      "title": "Between Randomness and Meaning - Random projections are better than Self-Supervised Pretraining more often than you think",
+      "abstract": "We demonstrate that randomly initialized encoders can outperform self-supervised pretrained models across five data domains, spanning vision, language, tabular data, time series, and event sequences. The extent to which self-supervised learning (SSL) improves downstream performance depends on the task, encoder architecture, and pretraining objective. Even when pretraining is beneficial, the gains are often modest. We further investigate what makes random representations competitive, examining the roles of feature dimensionality, task complexity, and architectural design. We find that random features are particularly competitive in classification tasks with few classes. However, their limitations become apparent when prediction requires capturing relationships within or between inputs, as illustrated by grammatical acceptability judgments and natural language inference. We also find that skip connections can substantially improve downstream performance at initialization. Controlled experiments further demonstrate how SSL can reduce the accessibility of task-relevant features and how skip connections can mitigate this effect. Finally, we show that neither SSL loss nor effective rank reliably identifies the best checkpoint for downstream tasks. Taken together, our findings suggest that the search for the best representation should begin at epoch zero.",
+      "authors": [
+        "Arina Bazukina",
+        "Shirokikh Polina",
+        "Georgy Mamarin",
+        "Egor Surkov",
+        "Andrey Savochkin",
+        "Aleksei Shestov",
+        "Egor Shvetsov"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48837v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48837v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 14.65,
+      "matched_topics": [
+        "预训练",
+        "自监督与表示学习"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "pretrained model",
+        "pretraining",
+        "pretraining objective",
+        "self-supervised learning"
+      ],
+      "score_breakdown": {
+        "预训练": 7.0,
+        "自监督与表示学习": 5.1,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "pretraining": 14.65
+      },
+      "summary": {
+        "takeaway": "随机初始化编码器在五个数据域上可优于自监督预训练模型，SSL增益依赖任务、架构和预训练目标，且常较有限。",
+        "methods": "在视觉、语言、表格、时间序列和事件序列五个领域比较随机初始化和自监督预训练编码器；分析特征维度、任务复杂度和架构设计，并通过控制实验考察skip connections、SSL损失和有效秩与下游性能的关系。",
+        "relevance": "直接挑战预训练与自监督表示学习的常规假设，属于预训练与自监督学习主题。",
+        "caveat": "摘要未列出具体模型和数据集；分类任务类别少时随机特征较有竞争力，但在语法可接受性判断和自然语言推理等需要关系建模的任务上受限。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43142449",
+      "title": "Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts.",
+      "abstract": "Drug repurposing offers a cost-effective and accelerated strategy for oncology drug discovery, yet the complexity and heterogeneity of cancer exceed the capabilities of conventional computational and experimental approaches. Artificial intelligence (AI) has emerged as a powerful tool for extracting therapeutic insights from diverse biomedical data sources, enabling repurposing strategies that can adapt to different levels of prior knowledge. We organize AI-driven cancer drug repurposing approaches into four complementary knowledge contexts. In the known target context, AI prioritizes candidate therapeutics for established molecular targets by using drug-target interaction modeling. In the known cancer biology context, machine learning and deep learning leverage multiomics, interactome, and single-cell data to decode disease mechanisms and identify therapeutically feasible targets. In the known drug effect context, drug perturbation signatures, pharmacogenomic profiles, and network relationships functionally match drugs to cancer states and uncover previously unrecognized therapeutic opportunities. In the known biomedical evidence context, knowledge graphs, biomedical language models, and graph learning methods integrate biomedical and clinical knowledge to identify latent drug-disease associations and generate repurposing hypotheses on a large scale. Across these contexts, AI shifts repurposing from isolated association testing toward integrated inference across molecular, cellular, pharmacological, and clinical evidence layers. Finally, we discuss the current limitations and future directions to facilitate translational success.",
+      "authors": [
+        "Uvindu Thilanka",
+        "Drishty B Sarker",
+        "Yu Xue",
+        "Dilan Pabasara",
+        "Md Al Azad",
+        "Qing-Xiang Amy Sang"
+      ],
+      "published": "2026-12-28",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142449/",
+      "pdf_url": "",
+      "doi": "10.1021/acs.jcim.6c03043",
+      "venue": "Journal of chemical information and modeling",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 14.65,
+      "matched_topics": [
+        "药物扰动机制",
+        "检索增强与对齐",
+        "知识图谱"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models",
+        "knowledge-graphs"
+      ],
+      "matched_terms": [
+        "RAG",
+        "drug perturbation",
+        "knowledge graph",
+        "knowledge graphs"
+      ],
+      "score_breakdown": {
+        "药物扰动机制": 2.55,
+        "检索增强与对齐": 2.55,
+        "知识图谱": 6.0,
+        "领域上下文": 1.0,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "bio-computing": 6.1,
+        "large-language-models": 6.1,
+        "knowledge-graphs": 9.55
+      },
+      "summary": {
+        "takeaway": "综述AI在癌症药物重定位中的应用，按已知靶点、已知癌症生物学、已知药物效应和已知生物医学证据四类知识情境组织方法。",
+        "methods": "综述类型文章，归纳药物-靶点相互作用建模、多组学与单细胞数据、药物扰动特征与药物基因组学、知识图谱与生物医学语言模型等方法，并讨论局限与未来方向。",
+        "relevance": "涉及药物扰动机制、生物医学知识图谱和检索增强对齐，属于药物扰动机制与知识图谱主题。",
+        "caveat": "作为综述，不提供新的实验数据或统一基准；其方法分类为作者框架，转化成功和临床验证程度在摘要中未量化。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47326v1",
+      "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+      "abstract": "Large language models have become the prevalent tool for building knowledge graphs from scientific literature. It turns unstructured text into entity-relation graphs which enhance literature-based discovery, biomedical question answering, and drug repurposing. However, the resulting graphs remain far from complete and accurate, and common remedies such as sampling and voting implicitly treat extraction errors as independent noise. Through cross-corpus error analyses, counterfactual experiments, and mechanistic analyses, we show that these errors are structured: relations between a document's supporting entities are extracted systematically worse than those involving its most-mentioned entity, its protagonist. We trace this to the entity's document role, which includes its title identity, mention frequency and context. This role, not just the sentence that states the relation, shapes whether the model opens a relation with it and inflates the model's confidence, so frequency- or confidence-based selection reinforces the bias. We therefore separate proposing relations from selecting them: an evidence-anchored extractor re-reads each document sentence by sentence to propose candidates, and a selector keeps only those supported by local evidence. On BioRED, this improves Qwen3.5-27B by 0.07 F1 over standard fine-tuning and raises supporting-entity precision from 0.54 to 0.68. Because these errors follow each entity's document role rather than chance, they can be predicted and targeted. Our findings call for treating extraction errors as a predictable product of document structure rather than as noise to be averaged away.",
+      "authors": [
+        "Yuefei Chen",
+        "Tao Jiang",
+        "Eric Chen",
+        "Bryan Tor",
+        "Xiaodong Lin",
+        "Ruixiang Tang"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.47326v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47326v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 14.6,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐",
+        "知识图谱"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "knowledge-graphs"
+      ],
+      "matched_terms": [
+        "RAG",
+        "knowledge graph",
+        "knowledge graphs",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "检索增强与对齐": 2.55,
+        "知识图谱": 7.0,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "large-language-models": 7.6,
+        "knowledge-graphs": 9.2
+      },
+      "summary": {
+        "takeaway": "该文指出大模型从科学文献抽取知识图谱时的错误并非随机，而是存在系统性“主角偏置”：文档核心实体的相关关系被过度提取，支持性实体之间的遗漏则显著更多。作者据此提出将关系提议与证据筛选分离的抽取器，在BioRED上将Qwen3.5-27B的F1提升0.07，支持性实体精度从0.54提高到0.68。",
+        "methods": "通过跨语料库错误分析、反事实实验和机制分析识别偏置来源；提出证据锚定抽取器逐句提议候选关系，再由选择器仅保留有局部证据支持的关系；在BioRED上评测。",
+        "relevance": "直接关系大语言模型知识图谱构建的错误分析，指出常见采样与投票等纠错手段把抽取错误当作独立噪声的假设不成立，与知识图谱抽取质量及误差建模主题高度相关。",
+        "caveat": "摘要仅报告了BioRED上的单项提升，未说明跨语料泛化、其他模型规模或端到端成本；选择器的效果依赖候选证据质量，长期下链应用影响未见报告。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47207v1",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "abstract": "Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented verification reached 67.7% versus 50.5% with self-verification. Management claims had the lowest coverage (routine cases: 64.2%; complex cases: 38.9%). With expert-annotated inputs, 89.8% of reference claims were covered; model-derived inputs achieved 72.3% criterion-level consistency, and some reference-consistent graph outputs were omitted from final answers. Discussion: Knowledge, assessment and management claims revealed three connected demands in clinical reasoning. Executable guideline support increased coverage across all claim types, while stage-wise analysis revealed different failure modes at the patient-interpretation and tool-integration interfaces. Conclusion: Reliable translation from clinical knowledge to management recommendations requires attention to both tool execution and downstream use of its outputs. These findings warrant evaluation in independent clinical settings.",
+      "authors": [
+        "Shiyao Xie",
+        "Ao Jiao",
+        "Zhengli Xu",
+        "Lijuan Hu",
+        "Anran Jia",
+        "Shuai Zhen",
+        "Chunxiao Guo",
+        "Qianrui Fan",
+        "Sangyu Li",
+        "Lihong Liu",
+        "Jian Du",
+        "Xiangyu Zhao"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.47207v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47207v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 14.3,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "large language model",
+        "retrieval-augmented generation"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "检索增强与对齐": 5.1,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "large-language-models": 14.3
+      },
+      "summary": {
+        "takeaway": "该研究构建AMLbench基准与Guideline2Action可执行指南工具，在急性髓系白血病临床决策评测中，Guideline2Action增强的生成较无增强与RAG在主张级覆盖率上均更高（106例推理中70.6%对50.2%和60.6%），而管理建议类主张覆盖率最低。",
+        "methods": "开发165题的指南锚定基准AMLbench，以及分离临床发现、决策规则与行动的Guideline2Action工具；在7个LLM和5种工作流（含RAG与两种Guideline2Action条件）下按主张层面评分，并做分阶段分析。",
+        "relevance": "与“大语言模型”“检索增强与对齐”主题直接相关，展示了结构化可执行指南相对普通检索增强RAG在知识到行动转化上的增益与失效环节。",
+        "caveat": "基准规模有限（165题，其中106例推理），且作者自身指出需要在独立临床环境中验证；研究未显示实际患者结局，管理类主张覆盖偏低，提示知识转化仍不完整。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.44787v1",
+      "title": "Beyond Value Prediction: Local Action Fidelity in Centralized Action-Value Critics for Multi-Agent Continuous Control",
+      "abstract": "Centralized critics are widely used in cooperative continuous control multi-agent reinforcement learning, since coordinated policy improvement depends on estimating how joint actions shape future return. Strong task performance, however, only shows that the actor-critic system has learned a useful policy; it does not reveal whether the centralized critic faithfully represents the local action structure that drives policy updates. We therefore ask whether a critic that captures broad return variation can also reliably distinguish the consequences of nearby changes in individual agents' actions. We examine centralized action-value critics at three levels: global return agreement, within-state action ordering, and local action fidelity, measured by the sign agreement between the critic's action gradient and measured return gradient. Our analysis reveals a clear separation across these levels: critics achieve strong global return agreement, yet their within-state action ordering and local action fidelity remain only marginally above chance. Intervention experiments show that locally return-improving directions exist, but critic-derived gradients fail to identify them reliably. Motivated by these findings, we introduce Counterfactual Action Response Alignment (CARA), a critic regularization mechanism that estimates agent-specific return sensitivity through controlled counterfactual action perturbations and encourages the critic's action response to match these empirical estimates. Averaged over cooperative MaMuJoCo benchmarks, CARA raises the local action fidelity of MASAC and MATD3 by 8.6 and 6.4 percentage points, and their final evaluation return by 22% and 16%. These results highlight a gap between successful value prediction and local action fidelity, suggesting that aligning the critic's action response with empirical return sensitivities can help narrow this gap.",
+      "authors": [
+        "Manas Shil",
+        "G N Pillai",
+        "Manu Kumar Gupta"
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "http://arxiv.org/abs/2612.44787v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44787v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 13.1,
+      "matched_topics": [
+        "检索增强与对齐",
+        "强化学习",
+        "多智能体与奖励学习"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "actor-critic",
+        "multi-agent reinforcement learning",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "强化学习": 6.0,
+        "多智能体与奖励学习": 2.7,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "large-language-models": 4.4,
+        "reinforcement-learning": 10.55
+      },
+      "summary": {
+        "takeaway": "该文揭示集中式动作价值critic即使全局回报拟合良好，对单个智能体动作局部变化的辨识能力仍仅略高于随机水平，并可通过反事实动作响应对齐（CARA）缩小这一差距：在MaMuJoCo上MASAC与MATD3的局部动作保真度分别提升8.6和6.4个百分点，最终评估回报提升22%和16%。",
+        "methods": "在三层次上评估critic：全局回报一致性、状态内动作排序、局部动作保真度（critic动作梯度与实测回报梯度的符号一致性）；基于受控反事实动作扰动估计智能体特定回报敏感性，正则化critic动作响应；在合作式MaMuJoCo基准上测试。",
+        "relevance": "涉及强化学习与多智能体连续控制，强调价值预测与策略更新所需局部动作结构之间的差距，与强化学习评估对齐及奖励敏感性分析相关。",
+        "caveat": "摘要仅报告MaMuJoCo合作基准的平均提升，未给出误差范围、统计显著性或跨环境泛化；反事实扰动带来的额外计算成本及在不同critic架构上的适用性未说明。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.17.774749",
+      "title": "Extending the Receptive Field of Genomic Foundation Models through Positional Adaptation and Sparse Pretraining",
+      "abstract": "To capture long-range regulatory dependencies, genomic foundation models (GFMs) have scaled context length mainly through subquadratic or state-space architectural redesigns. However, such architectural modifications require costly end-to-end pretraining and risk discarding distributed regulatory motifs due to distinct biological sequence density. Moreover, unlike large language models that often operate via in-context prompting, GFMs routinely require fine-tuning across numerous diverse downstream tasks, making heavy architectures and massive context lengths computationally prohibitive to deploy and adapt in practice. Meanwhile, low-budget methods for generalizing position encodings beyond observed context lengths, successfully demonstrated in natural language, remain largely underexplored in genomics. To address this gap, we focus specifically on efficient, position-centric extension strategies that scale context length without full long-context pretraining. We evaluate YaRN, which rescales rotary frequencies at inference, and DRoPE, which removes positional encoding after calibration. In addition, we introduce SparsePT, a novel sparse pretraining approach that samples ordered, discontinuous windows from large genomic regions while preserving their true genomic coordinates. We evaluate these methods on standard genomic benchmarks capturing interactions at different scales. We show that post-hoc context extension enables GFMs trained on short contexts to match the performance of native long-context models across lengths from 32K to 1M tokens. Across supervised long-context tasks, low-budget extension methods consistently improve upon GFM baselines. However, a comparison of YaRN, DRoPE, and SparsePT reveals that no single approach dominates, presenting distinct performance trade-offs depending on the downstream task. Overall, our study highlights position generalization as an efficient pathway for scaling GFMs without full long-context pretraining.",
+      "authors": [
+        "Dahan, E.",
+        "Bleiweiss, A.",
+        "Larey, A.",
+        "Levy, J.",
+        "Nahshan, Y.",
+        "Kellerman, R.",
+        "Nasser, R.",
+        "Leib, G.",
+        "Nayshool, O.",
+        "Ofer, D.",
+        "Zinger, T.",
+        "Dominissini, D.",
+        "Rechavi, G.",
+        "Bussola, N.",
+        "O'Connell, S.",
+        "Hoang, D.",
+        "Wirth, M.",
+        "Beckmann, N. D.",
+        "Lee, S.",
+        "Charney, A. W.",
+        "Daniel, N.",
+        "Shavit, Y."
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774749",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774749.full.pdf",
+      "doi": "10.64898/2026.12.17.774749",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 12.7,
+      "matched_topics": [
+        "大语言模型",
+        "预训练"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "large language model",
+        "pretraining"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "预训练": 7.0,
+        "领域上下文": 0.5,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "large-language-models": 5.7,
+        "pretraining": 9.85
+      },
+      "summary": {
+        "takeaway": "该文聚焦不进行完整长上下文预训练的位置中心式上下文扩展策略，在基因组基础模型上前瞻性评估YaRN、DRoPE与稀疏预训练SparsePT；结果表明后置上下文扩展可使短上下文训练的GFM在32K至1M token上匹配原生长上下文模型，但三种方法各有取舍、无单一最优。",
+        "methods": "在标准基因组基准（覆盖不同尺度互作）上对比推理时重缩放旋转频率的YaRN、校准后移除位置编码的DRoPE，以及从大基因组区域采样保持真实坐标的有序不连续窗口的SparsePT。",
+        "relevance": "与“大语言模型”“预训练”主题相关，把自然语言中位置编码外推的低成本方法迁移至基因组基础模型，探讨无需全量长上下文预训练的扩展路径。",
+        "caveat": "摘要未给出具体下游任务数值及统计显著性，仅表述为“一致改善”与“各有取舍”；SparsePT作为新方法缺乏与完整长上下文从头预训练的严格等价性验证，实际部署增益需看具体任务。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48313v1",
+      "title": "CellCodex: An LLM-Based Virtual Cell for Genetic and Pharmacological Perturbations",
+      "abstract": "Predicting how genetic knockdowns and small-molecule drugs remodel cellular transcription is a central challenge for virtual cell modeling. Existing expression-space models rely on measured baseline profiles ($μ_0$) for each query cell line, limiting use on unprofiled lineages and often blurring gene-level specificity on unseen targets. Frontier large language models (LLMs) carry extensive biological knowledge for perturbation reasoning, yet direct prompting still yields low whole-transcriptome differential expression accuracy. Here we present CellCodex, a training-free virtual cell built on a frozen LLM that predicts directional differential expression for genetic and chemical perturbations without task-specific training or baseline profiles for unseen cell lines. Offline, CellCodex organizes training screens into a quantitative experimental database and compiles a hierarchical reference handbook via iterative prediction-error reflection followed by full-corpus synthesis across pathways, assay platforms, and training cell lines. At inference time, frozen GPT-6.3-Astra queries both resources over up to three rounds of tool use and outputs ranked upregulated and downregulated gene lists. Across 960 held-out perturbations spanning 560 CRISPRi knockdowns and 400 Tahoe-100M drug treatments, CellCodex raises directional F1 2.45-fold over direct prompting on genetics (16.53 vs. 6.76) and 17.6-fold on drugs (27.53 vs. 1.57). It ranks first on all twelve genetic metrics against nine task-specific baselines, achieves the highest within-cell-line discrimination on held-out compounds (0.610) while outperforming all neural and bio-embedding baselines in directional F1 on seven of eight training cancer lines, and autonomously selects biologically homologous training cell lines for unprofiled lineages.",
+      "authors": [
+        "Mutian Hong"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48313v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48313v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 12.4,
+      "matched_topics": [
+        "虚拟细胞",
+        "大语言模型"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "large language model",
+        "virtual cell"
+      ],
+      "score_breakdown": {
+        "虚拟细胞": 7.0,
+        "大语言模型": 2.85,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "bio-computing": 9.55,
+        "large-language-models": 5.4
+      },
+      "summary": {
+        "takeaway": "CellCodex是一个基于冻结LLM的无训练虚拟细胞，无需任务特定训练或未见细胞系基线谱即可预测遗传与药物扰动的方向性差异表达；在960个留出扰动上，遗传与药物扰动的方向性F1分别较直接提示提升2.45倍和17.6倍。",
+        "methods": "离线将训练筛选整理为定量实验数据库，并通过迭代预测误差反思与全语料综合构建分层参考手册；推理时冻结GPT-6.3-Astra经最多三轮工具调用查询两类资源输出上调/下调基因排序；在560个CRISPRi敲低和400个Tahoe-100M药物处理上评测，并与9个任务特定基线比较。",
+        "relevance": "直接对应“虚拟细胞”“大语言模型”主题，展示LLM在不训练前提下进行扰动推理的可行性与工具增强策略。",
+        "caveat": "摘要自认直接提示的全转录组差异表达精度低，工具使用轮数有限（最多三轮）；评测为留出扰动而非前瞻性实验验证，方向性F1仍远低于饱和，复杂药物机制与真实细胞效应的一致性未报告。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48022v1",
+      "title": "Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph",
+      "abstract": "Knowledge graphs of SEC 10-K filings are increasingly built by large language model (LLM) pipelines that are costly to run and have so far been judged only by rules and other LLMs. We build the first span-level benchmark for FinReflectKG, an open LLM-built graph of S&P 500 filings: we align its triples back to exact text spans and test on 49 companies never seen in training. Only 52% of the teacher's triples can be aligned to a span of the text they were extracted from; in a sample of the rest, about half are still supported in other words, while the others are wrong, reversed, or extracted from chunks with no content. We then distil the aligned triples into a compact extractor. Zero-shot, compact joint encoders do not reproduce the graph (at most 2.9 strict triple F1); fine-tuned on 76K passages, the multi-task encoder GLiFormer reaches 31.0 against 28.0 for the span-pair model GLiNER-Relex, still 1.6-2.2 points ahead at the same learning rate (paired bootstrap), in linking entities rather than finding them. Training on whole 1K-token chunks does not help: the teacher labels long inputs too sparsely, and the model learns to abstain. Because every 10-K score measures agreement with the teacher's aligned triples, not correctness, we also check the extractor against human labels on five public financial benchmarks. Merging separately trained adapters after training cannot keep both skills; training one LoRA adapter on the benchmarks while replaying 20% of the 10-K data can. Over three seeds, the 501M-parameter model stays above a GLiNER-Relex trained only for 10-K (30.2 vs. 28.8), exceeds the best published results on FIRE entities (86.9 vs. 85.4) and, on a slightly smaller released test set, KPI-EDGAR (29.0 vs. 22.7) with every seed, and matches it on FIN. We release the model weights in two precisions.",
+      "authors": [
+        "Andrii Shatokhin"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48022v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48022v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 12.4,
+      "matched_topics": [
+        "大语言模型",
+        "知识图谱"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "knowledge-graphs"
+      ],
+      "matched_terms": [
+        "knowledge graph",
+        "knowledge graphs",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "知识图谱": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.4,
+        "knowledge-graphs": 9.55
+      },
+      "summary": {
+        "takeaway": "该文为LLM构建的FinReflectKG 10-K知识图谱建立首个span级基准，发现教师三元组仅52%可对齐原文片段，并将对齐三元组蒸馏为紧凑抽取器；501M模型GLiFormer在10-K上与教师对齐三元组的一致性超过仅10-K训练的GLiNER-Relex，同时在部分公开金融基准上超过最好已发表结果。",
+        "methods": "将三元组对齐回原文精确片段，在49家未见公司上测试；蒸馏对齐三元组（76K段落）训练GLiFormer与GLiNER-Relex；在五个人工标注公开金融基准上校验抽取器，并测试LoRA重放策略。",
+        "relevance": "与“大语言模型”“知识图谱”主题相关，涉及LLM构建知识图谱的质量评估、蒸馏与小模型抽取，指出教师标注稀疏带来的训练效应。",
+        "caveat": "所有10-K得分衡量的是与教师对齐三元组的一致性而非正确性，教师本身约半数三元组不可对齐；人类标注校验仅覆盖五个公开基准，模型权重虽已发布但跨领域与更长上下文表现未验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47634v1",
+      "title": "Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers",
+      "abstract": "Query expansion helps retrieval by adding external knowledge to the query. Knowledge graphs (KGs) offer such knowledge as individual facts. However, expansion knowledge is often appended to the query. The appended text can dilute the original query and cause query drift, a shift away from the original intent. Gains are therefore unstable, and performance degrades on many queries. Existing KG-based query expansion methods share this problem: they condense the retrieved facts into a single passage that is appended to the query or interpolated with its embedding, and they either disturb the query or bring only small gains. We propose KG-Steer, a novel training-free method that uses activation steering to add KG knowledge to the query inside the retriever instead of in its input. For each query, KG-Steer groups retrieved triples into knowledge units and asks a large language model to score how useful each unit is for retrieval. KG-Steer then builds one steering vector per unit and adds the score-weighted sum of the vectors to the retriever's hidden representation of the query. On four benchmarks with four dense retrievers, KG-Steer achieves the best retrieval score in 12 of 16 settings and the best robustness index, which compares the numbers of improved and degraded queries, in 12. Appending the same knowledge as text is less effective in most settings, which shows that how the knowledge is added matters, not only what is added.",
+      "authors": [
+        "Seungwon Ha",
+        "Mujeen Sung",
+        "Donghee Choi"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47634v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47634v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 12.4,
+      "matched_topics": [
+        "大语言模型",
+        "知识图谱"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "knowledge-graphs"
+      ],
+      "matched_terms": [
+        "knowledge graph",
+        "knowledge graphs",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "知识图谱": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.4,
+        "knowledge-graphs": 9.55
+      },
+      "summary": {
+        "takeaway": "该文提出无训练方法KG-Steer，不把知识图谱事实作为文本附加到查询上，而是通过激活引导在稠密检索器内部将KG知识注入查询表示；在四个基准和四个检索器上，16种设置中12种取得最佳检索分数，12种取得最佳稳健性指数。",
+        "methods": "对每个查询，将检索到的三元组分组为知识单元，由LLM打分其检索有用性，构建每单元引导向量，并将分数加权和加到查询隐藏表示；在四个基准和四种稠密检索器上评测。",
+        "relevance": "与“大语言模型”“知识图谱”“检索增强与对齐”主题相关，针对KG查询扩展导致的查询漂移问题，提出在表示层而非输入层注入知识的方法。",
+        "caveat": "方法依赖LLM对知识单元打分，增加了推理开销但摘要未报告；知识单元构建与引导强度可能需按检索器调节，稳健性指数虽较优但仍有约四分之一设置未取胜，且未报告延迟与跨领域泛化。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48056v1",
+      "title": "Discrete Optimization, Continuous Proxies and Machine Learning Best Practice for RLHF and Fast Indexes",
+      "abstract": "Improving many deployed machine learning systems can be viewed as discrete combinatorial optimization. Large language models take a discrete combinatorial input (a sequence of tokens) and must quickly map it to a discrete combinatorial output (another sequence of tokens). Similarly, personalization and recommender systems take a sequence of discrete events and quickly map it to a discrete combinatorial output (a list of recommendations or personalization settings). Yet deep learning tooling---the key technology behind modern language models and personalization systems---is built around automatic differentiation, which is fundamentally suited to continuous optimization. This raises two central questions: How can continuous optimization (using derivatives) be used to solve discrete combinatorial optimization problems? And is the success of current systems based in part on optimizing continuous proxies rather than the true combinatorial objective? This paper introduces the surrogate and snap algorithm (S&S), connects it to the straight-through estimator and Gumbel-Softmax, and contrasts this family with discrete search algorithms such as tabu search, simulated annealing, and genetic algorithms. We argue that policy-relaxation algorithms (including REINFORCE-based methods such as GRPO) belong in the search category with respect to the action space: they differentiate the policy rather than the reward, and interact with the reward only through sampled values. The two families play fundamentally different roles. Surrogate-based methods use the continuous structure of an extension of the reward to locate good discrete actions either as a final solution or as a starting point for local search. Search and policy-relaxation methods optimize the true discrete objective directly, but must explore an enormous action space from values alone.",
+      "authors": [
+        "David Rohde"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48056v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48056v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 12.4,
+      "matched_topics": [
+        "大语言模型",
+        "多智能体与奖励学习"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "RLHF",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "多智能体与奖励学习": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.4,
+        "reinforcement-learning": 9.55
+      },
+      "summary": {
+        "takeaway": "该文从离散组合优化视角梳理RLHF与快速索引中的连续代理优化，提出surrogate and snap（S&S）算法并联系straight-through estimator与Gumbel-Softmax，主张基于策略松弛的方法（含REINFORCE/GRPO）在动作空间上应归入搜索类，与代理优化方法承担不同角色。",
+        "methods": "理论分析与算法综述，对比连续代理优化家族（S&S、直通估计、Gumbel-Softmax）与离散搜索算法（禁忌搜索、模拟退火、遗传算法），并论证策略松弛方法通过采样值而非对奖励求导。",
+        "relevance": "与“大语言模型”“多智能体与奖励学习”主题相关，涉及RLHF中离散输出优化与连续代理目标的区别，对评估对齐训练目标是否真正优化组合目标具方法学意义。",
+        "caveat": "该文为概念性与理论性讨论，摘要未包含实验结果或具体基准数值；“连续代理而非真实组合目标”驱动现有系统成功的判断属于论点，缺乏经验验证，实际算法选择仍需结合具体任务。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.22.776148",
+      "title": "Calibrated Shrinkage Pooling and Transfer Boundaries for Zero-Shot CRISPRi Perturbation Prediction",
+      "abstract": "Profiling every human cell type with genome-scale CRISPR interference (CRISPRi) is costly and slow. Predicting knockdown responses zero-shot from existing screens could accelerate perturbation studies, yet what drives transfer accuracy remains unclear. We developed calibrated shrinkage pooling (CPOOL), keeping a shared cross-target mean while down-weighting cross-study noise, and Tether (Tether-v1/v2), extending CPOOL with a compact per-gene neural network. After leave-study-out cross-validation on 15 public CRISPRi screens, we evaluated profiled targets in two pre-registered blind tests: smooth muscle cells (HCASMC, 971 targets) and stimulated macrophages (THP-1, 563 targets). In HCASMC, pre-registered Tether-v1 reduced response-weighted MSE versus averaging (12.8%), ridge regression (14.5%) and PIE (17.1%), though zero-change and screen-average baselines gave similar reductions in additional comparisons. In THP-1, CPOOL and Tether reduced response-weighted MSE by 3.3%-4.3%, with Tether-v2 also outperforming the screen average and Tether-v1. Benchmark comparisons showed preserving the shared mean drove most gains, while neural corrections acted mainly as rescaling and unperturbed controls barely altered predictions in tested architectures. However, median split-half reliability was negative in all but one evaluated single-cell screen. In THP-1, equal weighting reversed ridge-regression rankings and lower MSE masked below-chance direction calls. Furthermore, amplitude shifts undermined uncertainty-interval coverage, while synthetic counts distorted single-cell distributions even at true means. Finally, simulated 20-target pilots improved scale calibration versus Tether-v1. Here, calibrated shrinkage pooling around a shared response drove most zero-shot accuracy without relying on unperturbed controls. Overcoming shallow-screen noise, cross-study scale shifts and metric traps requires noise-aware, multi-metric evaluation and small target-cell calibration pilots.",
+      "authors": [
+        "Helal, M.",
+        "Riedel, A."
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776148",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776148.full.pdf",
+      "doi": "10.64898/2026.12.22.776148",
+      "venue": "bioinformatics",
+      "source": "bioRxiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "bioRxiv"
+      ],
+      "score": 12.4,
+      "matched_topics": [
+        "单细胞扰动",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "perturbation prediction"
+      ],
+      "score_breakdown": {
+        "单细胞扰动": 7.0,
+        "检索增强与对齐": 2.55,
+        "领域上下文": 0.5,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "bio-computing": 9.85,
+        "large-language-models": 5.4
+      },
+      "summary": {
+        "takeaway": "提出CPOOL与Tether，用共享跨靶点均值加校准收缩来提升CRISPRi敲低响应的零样本预测，并在两项预注册盲测中取得小幅但一致的误差下降。",
+        "methods": "在15个公共CRISPRi筛选中做留一研究交叉验证；CPOOL保留共享均值并降低跨研究噪声权重，Tether在其上加入紧凑的单基因神经网络，并在HCASMC（971靶点）与THP-1（563靶点）盲测中评估，同时与平均、ridge regression和PIE等基线比较。",
+        "relevance": "直接对应“单细胞扰动”主题：目标是预测未检测细胞类型的CRISPRi扰动响应，涉及跨研究迁移、尺度校准与单细胞评估可靠性。",
+        "caveat": "摘要自述多数单细胞筛选中位折半信度为负，THP-1中等权反转排序且低MSE掩盖方向判断低于随机，幅度漂移损害不确定区间覆盖，合成计数扭曲单细胞分布；因此增益有限且部分指标存在陷阱。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47763v1",
+      "title": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
+      "abstract": "Large language models (LLMs) have reshaped automated algorithm design by evolving executable solvers for optimization. Yet most existing approaches search for an unconditional algorithm $\\mathcal{A}$ rather than a state-conditioned algorithmic policy that adapts to the evolving optimization state $\\boldsymbol{s}$. Such fixed, monolithic solvers may have limited adaptability to unfamiliar landscapes, dimensions, or tighter budgets. We introduce $\\text{Meta}^2$, a bilevel framework for co-learning a compact library of search operators and a state-conditioned algorithm design policy. This moves the LLM one level higher, from designing a single solver to evolving the algorithm design space within which the policy learns to select operators, allocate budgets, and tune parameters. Our design enables a single trained policy to tailor algorithms to individual problem instances and adapt them as the optimization state evolves, with a shared blackboard preserving search continuity across operator switches. $\\text{Meta}^2$ achieves the highest mean score among 19 methods on all test suites, including two zero-shot transfer benchmarks, while averaging $0.31$ s per task at test time. These results demonstrate the potential of state conditioning to overcome the generalization limits of static LLM-generated algorithms.",
+      "authors": [
+        "Hao Guo",
+        "Wenjie Qiu",
+        "Yue-Jiao Gong",
+        "Jianfeng Wang",
+        "Qingfu Zhang"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47763v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47763v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 12.1,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "检索增强与对齐": 2.55,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 12.1
+      },
+      "summary": {
+        "takeaway": "提出Meta²双层框架，用LLM共同学习紧凑搜索算子库与状态条件化算法设计策略，使策略能随优化状态选择算子、分配预算和调参。",
+        "methods": "采用双层框架学习搜索算子库和状态条件化设计策略，并维护共享黑板以保持跨算子切换的搜索连续性；在多个测试套件及两个零样本迁移基准上与19种方法比较，报告平均测试时间0.31秒/任务。",
+        "relevance": "对应“大语言模型”主题，说明LLM从生成单个静态求解器转向演化算法设计空间并进行状态条件化决策。",
+        "caveat": "摘要仅报告平均分和时间，未给出具体基准、消融细节或统计显著性；零样本迁移范围与失败模式需看全文。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47771v1",
+      "title": "Entity-Centric Exploration through Latent Dynamics for Visual Reinforcement Learning",
+      "abstract": "Exploration is central to reinforcement learning, but it remains challenging in long-horizon tasks with high-dimensional visual inputs. In many such tasks, important structure is not captured at the level of raw pixels or full states, but at the level of entities and their interactions. In this work, we explore how entity structure can be leveraged to make exploration more efficient under visual observations. Through a theoretical connection between dynamics-prediction error and count-based exploration via information gain, we show that exploiting entity structure can reduce exploration complexity, which motivates our entity-centric approach to exploration. Inspired by this, we introduce ECLAIR, an entity-centric exploration method that learns unsupervised, entity-centric representations online and uses a latent dynamics model to estimate entity-level novelty. By training online, ECLAIR allows the entity abstraction to improve as the agent encounters new states. We evaluate ECLAIR on challenging sparse-reward visual RL tasks and demonstrate that its exploration efficiency outperforms prior exploration baselines across skill-based navigation, dynamic control, and robotic manipulation. Additional visualizations and video rollouts are available on our website: https://sites.google.com/view/eclair-rl.",
+      "authors": [
+        "Carl Qi",
+        "Tal Daniel",
+        "Caleb Chuck",
+        "Amy Zhang"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.47771v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47771v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 12.1,
+      "matched_topics": [
+        "检索增强与对齐",
+        "强化学习"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "reinforcement-learning"
+      ],
+      "matched_terms": [
+        "RAG",
+        "reinforcement learning"
+      ],
+      "score_breakdown": {
+        "检索增强与对齐": 2.55,
+        "强化学习": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "large-language-models": 5.1,
+        "reinforcement-learning": 9.55
+      },
+      "summary": {
+        "takeaway": "提出ECLAIR，利用在线无监督的实体中心表示和潜在动力学模型估计实体级新颖性，以提升稀疏奖励视觉强化学习的探索效率。",
+        "methods": "通过动力学预测误差与信息增益下基于计数的探索之间的理论联系论证实体结构可降低探索复杂度；在线学习实体表示，并用潜在动力学模型评估实体新颖性，在稀疏奖励视觉RL任务中与既有探索基线比较。",
+        "relevance": "对应“强化学习”主题，涉及视觉观测下的高效探索与实体交互结构利用。",
+        "caveat": "摘要未给出具体环境、样本效率数值、与基线差距或理论保证的适用范围；网站视频不构成定量证据。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.46789v1",
+      "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
+      "abstract": "The strong reasoning capabilities of large language models (LLMs) enable LLM-based agents to solve complex reasoning tasks through interactions with external tools and knowledge base. These interactions incur token and latency costs, but their benefits vary across decisions. In knowledge graph reasoning under a limited action budget, uniform exploration effort can waste actions on clear relation choices while leaving ambiguous ones insufficiently inspected. Reusing execution feedback poses another challenge: agents must avoid repeating verified failures without excluding actions that may be valid in a changed context. To address these challenges, we introduce \\method, a training-free reasoning agent over knowledge graphs that couples on-demand evidence acquisition with retry-scoped exact traversal exclusions. It uses uncertainty to switch relation exploration policy and bounded graph inspection. Verified local failures are retained in the current retry state as exact traversal exclusions. The key is scoped to the current query and chain fingerprint and does not encode all semantic context fields. Evaluation across three KGQA benchmarks shows that \\method achieves a favorable balance of answer quality and inference cost when compared with training-free agents under the reported inference settings.",
+      "authors": [
+        "Jiujiu Chen",
+        "Yazheng Liu",
+        "Sihong Xie",
+        "Hui Xiong"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.46789v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46789v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 12.05,
+      "matched_topics": [
+        "大语言模型",
+        "知识图谱"
+      ],
+      "matched_categories": [
+        "large-language-models",
+        "knowledge-graphs"
+      ],
+      "matched_terms": [
+        "knowledge graph",
+        "knowledge graph reasoning",
+        "knowledge graphs",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 2.85,
+        "知识图谱": 7.0,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "large-language-models": 5.05,
+        "knowledge-graphs": 9.2
+      },
+      "summary": {
+        "takeaway": "提出无需训练的知识图谱推理智能体AoG，按需获取证据并根据不确定性切换关系探索策略与有界图检查，同时在当前重试状态中记录精确遍历排除。",
+        "methods": "在有限动作预算下用不确定性决定关系探索策略；将已验证的局部失败保留在当前重试状态作为精确遍历排除，键与当前查询和链指纹绑定；在三个KGQA基准上比较答案质量与推理成本。",
+        "relevance": "对应“大语言模型”和“知识图谱”主题，关注LLM智能体通过外部知识图谱工具推理时的成本控制与失败复用。",
+        "caveat": "摘要未报告具体数据集、数值、预算设置及排除键遗漏语义字段可能带来的影响，结论限于所报推理设置。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47253v1",
+      "title": "FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability",
+      "abstract": "Vision foundation models (VFMs) transfer well across tasks, but they still fail under unforeseen distribution shifts. Source-free test-time adaptation (TTA) could close this gap, yet existing objectives are tied to task-specific outputs, confidence rules, or augmentation assumptions, making them hard to reuse across classification, detection, depth estimation, and other VFM applications. We present FATE: Foundation-model Adaptation with Task-aligned intErfaces. Our key insight is that stochastic depth can be turned from a training regularizer into a task-agnostic test-time learning signal. By keeping stochastic depth active during downstream finetuning, each sampled path becomes a task-trained probe. At test time, disagreement between the full path and a sampled path reveals sensitivity to the target shift. FATE converts heterogeneous task outputs into comparable task-aligned distributions and minimizes a unified detached anchor-to-probe KL objective, adapting shared VFM parameters for subsequent full-path predictions. Our analysis shows how source preparation controls cross-path mismatch and identifies FATE--target gradient alignment as a condition for local improvement. Across 4 VFMs, 4 downstream tasks, and 106 domain shifts, FATE demonstrates a unified and effective test-time learning capability for vision foundation models.",
+      "authors": [
+        "Deyu Chen",
+        "Guohao Chen",
+        "Shuaicheng Niu",
+        "Qing Du",
+        "Mingkui Tan"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.47253v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47253v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 11.9,
+      "matched_topics": [
+        "持续适应与预训练",
+        "预训练"
+      ],
+      "matched_categories": [
+        "continual-learning",
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "test-time adaptation"
+      ],
+      "score_breakdown": {
+        "持续适应与预训练": 2.7,
+        "预训练": 7.0,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "continual-learning": 4.9,
+        "pretraining": 9.2
+      },
+      "summary": {
+        "takeaway": "提出FATE，将stochastic depth从训练正则转为任务无关的测试时学习信号，通过随机器深度路径与全路径的分歧适配共享视觉基础模型参数。",
+        "methods": "在下游微调时保持stochastic depth激活，使采样路径成为任务训练探针；测试时把异构任务输出转为可比较的任务对齐分布，最小化统一的detached anchor-to-probe KL目标；在4个VFM、4个下游任务和106个域偏移上评估。",
+        "relevance": "对应“持续适应与预训练”主题，涉及源自由测试时适应及跨任务统一适配视觉基础模型。",
+        "caveat": "摘要未报告具体性能提升幅度、计算开销或KL目标在哪些偏移下失效；分析指出跨路径不匹配受源准备控制，局部改进需要FATE—目标梯度对齐。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.45961v1",
+      "title": "CRAFT-4D: An Evolution-Aware Benchmark for Rethinking What Makes Point Cloud Video Understanding Truly 4D",
+      "abstract": "Point cloud videos promise to move 3D perception from static shape analysis to dynamic world understanding, making self-supervised learning essential for exploiting unlabeled 4D observations without costly annotations. Yet existing 4D point cloud datasets, ranging from reconstructed RGB-D action datasets to human-object interaction benchmarks, often define action categories based on coarse semantics or distinctive poses, allowing models to perform well without explicitly modeling how actions evolve over time. Recent self-supervised methods have explored contrastive learning and masked reconstruction, but their deterministic objectives are limited in modeling multiple plausible action evolutions and tightly coupled local-to-global motion structures. To expose and address these issues, we propose CRAFT-4D, an evolution-aware benchmark that deliberately tests temporal chirality, phase-order sensitivity, subtle local geometry, and evolving human-object relationships. We further present M2M-Diff4D, a diffusion pretraining framework with micro-to-macro guidance for evolution-aware 4D representation learning. During denoising, micro residual guidance preserves local geometric structure and motion continuity through geometry-aware and motion-consistent neighbors. Macro residual guidance clusters tokens into semantic-structural slots that attract related action parts, while a Roche-style separation constraint preserves margins between incoherent slots. Experiments show that CRAFT-4D reveals a hidden gap in current models between coarse semantic recognition and evolution-aware discrimination, while extensive evaluations across diverse benchmarks demonstrate the superior performance of M2M-Diff4D. Collectively, CRAFT-4D and M2M-Diff4D establish a more diagnostic benchmark and a generative pretraining paradigm for truly 4D point cloud understanding.",
+      "authors": [
+        "Jingkun Yan",
+        "Jiayi Shen",
+        "Hongwei Ge",
+        "Yuxin Jiang",
+        "Yiming Guo"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.45961v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45961v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 11.9,
+      "matched_topics": [
+        "预训练",
+        "自监督与表示学习"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "contrastive learning",
+        "pretraining",
+        "representation learning",
+        "self-supervised learning"
+      ],
+      "score_breakdown": {
+        "预训练": 2.7,
+        "自监督与表示学习": 7.0,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "pretraining": 11.9
+      },
+      "summary": {
+        "takeaway": "提出CRAFT-4D演化感知基准和M2M-Diff4D扩散预训练框架，暴露现有4D点云模型在时间手性、阶段顺序和局部运动演化上的缺陷。",
+        "methods": "基准刻意测试时间手性、相位顺序敏感性、细微局部几何及演化中的人—物关系；M2M-Diff4D在去噪中采用微观残差引导保留局部几何与运动连续性，并用宏观残差引导将token聚类为语义—结构槽位，配合Roche式分离约束；在多样基准上评估。",
+        "relevance": "对应“预训练”与“自监督与表示学习”主题，关注4D点云视频的自监督扩散预训练与演化感知表征。",
+        "caveat": "摘要未提供具体数据集规模、定量对比表或基线细节；所谓隐藏差距的普适性需结合实验设置判断。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.46254v1",
+      "title": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "abstract": "Evaluating large language models typically requires every model to answer every benchmark question. To select the best model, we can stop evaluating a candidate once we have enough evidence to rule it out. Existing methods exploit correlations by asking models the same questions. We observe that when strong models err on different questions, their average score can be more stable than any individual score. We propose Refresh, a synchronous elimination algorithm that compares each candidate with a weighted average of its rivals. We derive optimal weights from per-model query lower bounds for finite benchmarks. Refresh updates the weights periodically using observed paired score differences, without historical data. We prove that Refresh controls the probability of selecting a suboptimal model on every fixed score table and simultaneously attains all per-model lower bounds in our asymptotic regime. At the same error tolerance, our method outperforms all baselines in both average query cost across benchmarks and mean query cost on the worst benchmark.",
+      "authors": [
+        "Zhikai Jia",
+        "Qiufen Xia"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.46254v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46254v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 11.75,
+      "matched_topics": [
+        "大语言模型",
+        "检索增强与对齐"
+      ],
+      "matched_categories": [
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "RAG",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "大语言模型": 7.0,
+        "检索增强与对齐": 2.55,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "large-language-models": 11.75
+      },
+      "summary": {
+        "takeaway": "提出Refresh同步淘汰算法，通过与对手加权平均比较来提前停止评估候选模型，并在有限基准上推导最优权重以控制选错最优模型的概率。",
+        "methods": "每个候选与竞争者的加权平均比较；权重由各模型查询下界推导，并利用新观测的成对分差周期性更新，无需历史数据；理论上证明在固定分数表上控制选错次优模型的概率并渐近达到各模型下界；在多个基准上比较查询成本。",
+        "relevance": "对应“大语言模型”主题，涉及LLM基准评估的查询预算与模型选择，但主要贡献是评估算法而非模型对齐方法。",
+        "caveat": "摘要未给出具体基准、错误容忍度、基线名称或有限样本下的实际查询节省数值；理论保证依赖所设渐近机制。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.44950v2",
+      "title": "Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design",
+      "abstract": "Single-domain antibodies combine compact molecular architectures with remarkable functional diversity, yet the principles governing the development of foundation models for these molecules remain poorly understood. In particular, how biological repertoire diversity, model scale, and domain specialization contribute to transferable representations remains an open question. Here, we investigate these questions through a sequence-native framework spanning repertoire construction, representation learning, systematic evaluation, and antigen-conditioned generation. We assemble DualHCAb-138M, a collection of approximately 138 million unique single-domain antibody sequences integrating public camelid VHHs with proprietary immunized fully human heavy-chain-only antibodies. Using this corpus, we develop VHHlex, a family of 300M, 600M, and 6B parameter encoders alongside a retrieval-augmented 600M variant (VHHlex-RAR-600M), and evaluate their representations on VHHCompass, a unified benchmark of 20 tasks. All three single-sequence VHHlex models outperform all 14 public baselines, with domain specialization improving performance in 50 of 60 matched model-task comparisons while only six tasks improve monotonically with increasing model size. On 2,445 experimentally characterized de novo designs, VHHlex6B improves retrospective candidate ranking over its general-purpose initialization on 14 of 17 held-out targets. We further examine the role of sequence representations in computational antibody design through fixed-framework CDR redesign and VHHCast, an antigen-conditioned full-length VHH generator. Across these settings, we observe improvements in predicted structural confidence and demonstrate full-length generation without requiring a predefined antibody framework or user-supplied antigen structure.",
+      "authors": [
+        "Xinwu Ye",
+        "Yijingxiu Lu",
+        "Benyu Zhou",
+        "Tongyu Wu",
+        "Yuanlong Feng",
+        "Yikai Wu",
+        "Yulin Zhang",
+        "Tengbo Zhang",
+        "Jiwei Zhang",
+        "He Cao",
+        "Shenghua Gao"
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.44950v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.44950v2",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 11.4,
+      "matched_topics": [
+        "预训练",
+        "自监督与表示学习"
+      ],
+      "matched_categories": [
+        "pretraining"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "representation learning"
+      ],
+      "score_breakdown": {
+        "预训练": 7.0,
+        "自监督与表示学习": 2.55,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "pretraining": 11.4
+      },
+      "summary": {
+        "takeaway": "构建DualHCAb-138M语料与VHHlex系列单域抗体编码器，系统考察语料多样性、模型规模和结构域特化对迁移表征的影响，并扩展到抗原条件生成。",
+        "methods": "整合约1.38亿条单域抗体序列，训练300M、600M、6B参数编码器及检索增强的VHHlex-RAR-600M；在20任务的VHHCompass上评估，并在2,445个实验表征的de novo设计上做回顾性排序；另用固定框架CDR重设计和VHHCast抗原条件全长VHH生成器。",
+        "relevance": "对应“预训练”与“自监督与表示学习”主题，关注生物序列基础模型的领域特化、规模扩展与生成式设计。",
+        "caveat": "摘要未给出各任务具体指标、通用基线与专化模型的差距分解；语料含专有免疫人源序列，公开可复现性及实验验证范围有限。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:42816262",
+      "title": "Beyond the linear sequence: towards a trans-aware virtual cell in computational genomics.",
+      "abstract": "",
+      "authors": [
+        "Hengwei Su",
+        "Xinyi Liu",
+        "Xingyin Liu",
+        "Xuetong Shen"
+      ],
+      "published": "2026-12-30",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42816262/",
+      "pdf_url": "",
+      "doi": "10.1016/j.scib.2026.09.010",
+      "venue": "Science bulletin",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 10.75,
+      "matched_topics": [
+        "虚拟细胞"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "virtual cell"
+      ],
+      "score_breakdown": {
+        "虚拟细胞": 7.0,
+        "领域上下文": 0.5,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "bio-computing": 10.75
+      },
+      "summary": {
+        "takeaway": "该论文提出面向计算基因组学的“跨序列（trans-aware）虚拟细胞”概念，主张超越线性序列视角来建模细胞。",
+        "methods": "摘要缺失，无法概括具体方法与数据。",
+        "relevance": "直接对应给定主题“虚拟细胞”，提出虚拟细胞建模范式的新方向。",
+        "caveat": "未提供摘要，无法判断其具体方法、数据、验证与结果，相应内容包括限制均无法从现有信息确认。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.46224v1",
+      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+      "abstract": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety.",
+      "authors": [
+        "Dahui Gao",
+        "Kewei Shi",
+        "Meishan Guo",
+        "Lu Liu",
+        "Ruonan Wu",
+        "Xiangrui Hou",
+        "Jiayi Zhou",
+        "Chaozhuo Li",
+        "Chenhao Yu",
+        "Yaodong Yang",
+        "Wei Cui",
+        "Bowen Qin",
+        "Xi Wang",
+        "Jiakang Liu",
+        "Wenxuan Song",
+        "Boyuan Chen",
+        "Yuhao Zhang",
+        "Huanran Wang",
+        "Huan Yang",
+        "Shaqi Luo",
+        "Guocai Yao",
+        "Pengwei Wang",
+        "Zhiwei Yu",
+        "Yance Jiao",
+        "Zhe Lin",
+        "Haoyu Zhu",
+        "Guozheng Li",
+        "Bingqing Wei",
+        "Yuanchen Su",
+        "Junyang Shu",
+        "Yuanzhi Liu",
+        "Shuo Zhang",
+        "Yuxuan Zhang",
+        "Ruining Chang",
+        "Tairan Peng",
+        "Jingbin Wang",
+        "Yufei Liao",
+        "Changwen Dong",
+        "Yongtao Wang",
+        "Kongming Liang",
+        "Zheqi He",
+        "Xuejing Li",
+        "Ying Liu",
+        "Jingshu Zheng",
+        "Haiyu Xu",
+        "Wenting Zhang",
+        "Borong Zhang",
+        "Tianlin Huo",
+        "Ziyuan He",
+        "Yuwan Liu",
+        "Zhaoxing Ren",
+        "Chenyang Zhao",
+        "Boning Zhao",
+        "Ruoxuan Feng",
+        "Di Hu",
+        "Wanyue Zhang",
+        "Shuo Ren",
+        "Han Dong",
+        "Zhi Lu",
+        "Yang Yang",
+        "Qiwei Ye",
+        "Chongxuan Li",
+        "Hongyang Li",
+        "Huazhe Xu",
+        "Bo An",
+        "Jun Wang",
+        "Yonghua Lin",
+        "Zhongyuan Wang",
+        "Tiejun Huang"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.46224v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46224v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 10.6,
+      "matched_topics": [
+        "持续学习",
+        "预训练",
+        "跨模态理解与生成"
+      ],
+      "matched_categories": [
+        "continual-learning",
+        "pretraining",
+        "multimodal-learning"
+      ],
+      "matched_terms": [
+        "continual learning",
+        "foundation model",
+        "vision-language"
+      ],
+      "score_breakdown": {
+        "持续学习": 3.0,
+        "预训练": 2.7,
+        "跨模态理解与生成": 2.7,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "continual-learning": 5.2,
+        "pretraining": 4.9,
+        "multimodal-learning": 4.9
+      },
+      "summary": {
+        "takeaway": "REAL 提出统一的 Physical AI 评测框架，将 55 项能力组织为 14 个维度和五个领域，并给出四个基准以诊断模型在真实部署中的短板。",
+        "methods": "构建 REAL 评测竞技场与排行榜，支持数字、仿真、物理复现和真实环境评测；推出 REAL-WM、REAL-ER、REAL-MS、REAL-MR 四个基准，评估 59 个模型（含 18 个世界模型）。",
+        "relevance": "涉及持续学习、预训练与跨模态理解与生成三个主题：框架包含自适应学习维度，并评测 VLA、WAM 及多模态基础模型等预训练与跨模态模型。",
+        "caveat": "摘要仅给出笼统的能力短板结论，未说明具体评测指标、任务难度设置与统计细节；其结论限于所测风险条件与模型集合。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48295v1",
+      "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+      "abstract": "LLMs can extract triples for knowledge graphs, but some relation types may be less reliable than others. We extracted six relation types from 200 arXiv computer-science abstracts. One annotator checked 360 triples from 155 abstracts against the source text. Precision ranged from .45 to .75 across relations (cluster-adjusted $p=.012$). IMPROVES_OVER reached .75, while ADDRESSES_TASK reached only .45. In 60% of the errors, both entities appeared in the text, but the relation between them was not supported. Two LLM judges accepted 86-90% of triples, compared with 65% for the human annotator. Using the same labeled sample, we found that checking the three least reliable relation types covered 62% of errors while checking half the triples. These results may help prioritize human review. They are limited to one corpus and one annotator.",
+      "authors": [
+        "Shandong He",
+        "Kenji Ono"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48295v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48295v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 9.55,
+      "matched_topics": [
+        "知识图谱"
+      ],
+      "matched_categories": [
+        "knowledge-graphs"
+      ],
+      "matched_terms": [
+        "knowledge graph",
+        "knowledge graphs"
+      ],
+      "score_breakdown": {
+        "知识图谱": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "knowledge-graphs": 9.55
+      },
+      "summary": {
+        "takeaway": "基于 LLM 的知识图谱三元组抽取在不同关系类型上可靠性差异明显，精确率在 .45 至 .75 之间，且 LLM 判别器比人工标注者更宽松。",
+        "methods": "从 200 篇 arXiv 计算机科学摘要中抽取六类关系，由一名标注者对来自 155 篇摘要的 360 个三元组对照原文核验，并与两名 LLM 判别器比较。",
+        "relevance": "直接对应主题“知识图谱”，为 LLM 抽取知识图谱的质量评估提供逐关系可靠性证据。",
+        "caveat": "仅覆盖单一语料、单一标注者，样本量有限，结果外推性受限；LLM 判别器接受率高于人工，提示自动校验可能存在宽松偏差。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48083v1",
+      "title": "S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning over Long Task Sequences",
+      "abstract": "Class-incremental continual learning over hundreds of tasks requires not only resistance to catastrophic forgetting, but also sufficient plasticity to learn new classes and efficient inference as the task sequence grows. Brain-inspired short- and long-term content-addressable memory allows knowledge from multiple tasks to co-exist in the same memory without severe interference. Separating rapid learning in short-term memory from long-term retention also provides a new perspective on controlling interference. In addition, the cost of memory retrieval during inference is independent of the number of learned tasks. In this paper, we therefore propose S2LMem, a pair of short-term and long-term content-addressable memory banks integrated into a pretrained vision transformer to facilitate continual learning. S2LMem is shared across tasks and transformer layers. Training for each task first updates the keys and values in the short-term memory through gradient backpropagation, then infuses the updated short-term memory into the long-term memory. However, such infusion could destroy historical knowledge stored in the long-term memory. We thus introduce stable long-term consolidation (SLC), which maintains and updates a protected set of frequently retrieved keys. Instead of overwriting the long-term memory, for keys in the protected set and values they address, corresponding entries in the short-term and long-term memory banks are effectively consolidated. On OmniBenchmark-1K after 301 tasks, S2LMem achieves 67.13% final accuracy versus 68.51% for CARE, with 94.4% fewer extra parameters and 19x the throughput. Across four benchmarks spanning 50 to 301 tasks, hybrid configurations combining S2LMem and task-specific adapters reduce extra parameters and increase throughput for both CARE and MiN. Final accuracy stays within 0.12 percentage points of CARE and improves on MiN by 2.19 to 4.92 points.",
+      "authors": [
+        "Yunxiang Fu",
+        "Meng Lou",
+        "Yizhou Yu"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48083v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48083v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 9.55,
+      "matched_topics": [
+        "持续学习"
+      ],
+      "matched_categories": [
+        "continual-learning"
+      ],
+      "matched_terms": [
+        "catastrophic forgetting",
+        "continual learning"
+      ],
+      "score_breakdown": {
+        "持续学习": 7.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "continual-learning": 9.55
+      },
+      "summary": {
+        "takeaway": "S2LMem 将仿脑的短期与长期内容可寻址记忆库集成到预训练视觉 Transformer 中，在长任务序列类增量学习中减少参数与推理开销。",
+        "methods": "在预训练 ViT 中加入跨任务、跨层共享的短期/长期记忆库；每任务先通过反向传播更新短期记忆键值再注入长期记忆，并用稳定长期巩固（SLC）保护高频检索键；与 CARE、MiN 在四个基准（50–301 个任务）比较。",
+        "relevance": "直接对应主题“持续学习”，聚焦数百任务序列上的灾难性遗忘、可塑性与推理效率。",
+        "caveat": "在 OmniBenchmark-1K 上最终准确率略低于 CARE（67.13% 对 68.51%）；主要面向视觉分类任务且依赖预训练 ViT，摘要未报告统计不确定性与非视觉场景的验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47477v1",
+      "title": "Don't Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation",
+      "abstract": "Continual learning aims to enable models to acquire new capabilities while retaining previously learned ones. Although continual learning has been extensively studied for autoregressive language models, it remains relatively underexplored for masked diffusion language models. Unlike autoregressive decoding, masked diffusion decoding involves both token prediction and position selection, yet the widely used masked denoising objective does not explicitly supervise the latter. We show theoretically that standard experience replay based on this objective cannot guarantee preservation of decoding behavior, as changes in position selection alone can lead to different responses. This result motivates us to investigate whether preserving position selection can complement existing approaches to mitigating forgetting. Our empirical analysis reveals that a substantial fraction of the performance lost during continual learning can be recovered by restoring historical selection while keeping the current predictor fixed. Building on these findings, we propose CoSi, a continual learning framework that preserves beneficial historical selection behavior through explicit confidence supervision along corrective decoding trajectories. Extensive experiments demonstrate that CoSi improves continual learning performance, highlighting the benefits of preserving position selection alongside token prediction.",
+      "authors": [
+        "Minh Le",
+        "Yong Liu",
+        "Yingyan Celine Lin"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.47477v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47477v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 9.2,
+      "matched_topics": [
+        "持续学习"
+      ],
+      "matched_categories": [
+        "continual-learning"
+      ],
+      "matched_terms": [
+        "continual learning"
+      ],
+      "score_breakdown": {
+        "持续学习": 7.0,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "continual-learning": 9.2
+      },
+      "summary": {
+        "takeaway": "论文指出掩码扩散语言模型的持续学习中位置选择未被显式监督是一类被忽视的遗忘来源，并提出 CoSi 框架以保留有益的历史位置选择行为。",
+        "methods": "理论分析表明基于标准掩码去噪目标的经验回放在位置选择改变时不能保证解码行为保持；实证显示固定当前预测器时恢复历史选择可挽回相当比例性能损失；CoSi 沿纠正解码轨迹施加显式置信度监督；进行多项实验验证。",
+        "relevance": "直接对应主题“持续学习”，拓展至此前研究较少的掩码扩散语言模型，强调选择与预测两类解码行为。",
+        "caveat": "摘要未提供具体数据集、对比基线与量化增益，无法评估效果幅度与方法适用范围。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.47348v1",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "abstract": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed. We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge $F_1$ from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on large graphs, where only one of 11 full-budget prompts fits its context window. To understand how GPT-6-Astra uses numerical evidence, we examine its predictions when labels are hidden or misleading. With anonymous labels, interventional samples help GPT-6-Astra distinguish cause from effect. When we change causal relationships but keep variable names fixed, GPT-6-Astra rejects most obsolete edges yet recovers only 52.13% of new edges. These findings motivate four open problems in building models that can reason over large datasets and recognize when numerical evidence warrants revising prior knowledge.",
+      "authors": [
+        "Yuen Chen",
+        "Hari Sundaram",
+        "Han Zhao"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "url": "http://arxiv.org/abs/2612.47348v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47348v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 7.45,
+      "matched_topics": [
+        "机制推理",
+        "大语言模型"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "causal mechanism",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "机制推理": 2.4,
+        "大语言模型": 2.85,
+        "新鲜度": 1.7
+      },
+      "category_scores": {
+        "bio-computing": 4.6,
+        "large-language-models": 5.05
+      },
+      "summary": {
+        "takeaway": "CausalMix 将混合因果发现形式化为从语义信息、数值证据或两者恢复图结构，并通过分离两类来源衡量 LLM 的先验知识与数据推断各自贡献。",
+        "methods": "构建可控制单一来源变化的仿真与评测套件，在 31 个因果图上评测 7 个 LLM；比较 GPT-6-Astra 与仅用数据的 GIES，并通过隐藏或误导标签、修改因果关系等干扰实验分析 LLM 使用数值证据的方式。",
+        "relevance": "对应主题“机制推理”与“大语言模型”，关注 LLM 语义先验与数值数据证据结合进行因果机制推断的能力。",
+        "caveat": "评测以仿真因果图为主，GP6-Astra 结果受上下文窗口限制（11 个全预算提示中仅 1 个可容纳），大规模图表现明显下降；且模型对新颖因果关系的恢复率偏低，提示依赖先验的风险。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.45560v1",
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "abstract": "Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they largely leave the decision of whether to estimate to the user. In this work, we introduce CAUSA, a multi-agent system that turns a natural-language question into a credibility-scored causal report and refuses to estimate when the data cannot support identification. CAUSA uses a credibility gate that aggregates continuous assumption diagnostics with a weakest-link safeguard, while deterministic code, rather than the LLM, makes every statistical decision and an independent reviewer checks the analysis. By conducting evaluations on 628 labeled datasets, we show that the gate decides correctly 94.3% of the time with a 1.0% false-proceed rate, and that the router and the gate each address a distinct failure mode (overall accuracy 52.5% to 90.5%). Compared with oci-agent, CAUSA covers more designs and makes more accurate proceed/refuse decisions (97.2% vs. 76.6%) at comparable estimation error, and it recovers all nine canonical published estimates within their confidence intervals. Hyperparameter perturbations change at most 6% of decisions, and decisions are identical across three LLM backbones.",
+      "authors": [
+        "Xuan Chen",
+        "Shuo Wang",
+        "Yi Zhang",
+        "Wendy Jung",
+        "Rui Song",
+        "Hengrui Cai",
+        "Wei Zhang",
+        "Di Zeng",
+        "Vincent Gao"
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "url": "http://arxiv.org/abs/2612.45560v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45560v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 7.1,
+      "matched_topics": [
+        "机制推理",
+        "大语言模型"
+      ],
+      "matched_categories": [
+        "bio-computing",
+        "large-language-models"
+      ],
+      "matched_terms": [
+        "causal inference",
+        "large language model"
+      ],
+      "score_breakdown": {
+        "机制推理": 2.4,
+        "大语言模型": 2.85,
+        "新鲜度": 1.35
+      },
+      "category_scores": {
+        "bio-computing": 4.25,
+        "large-language-models": 4.7
+      },
+      "summary": {
+        "takeaway": "CAUSA 是一个多智能体因果分析系统，通过可信度门控在数据不支持可识别性时拒绝估计，将自然语言问题转为带可信度评分的因果报告。",
+        "methods": "整合可信度门控（聚合连续假设诊断并加入最弱环节保护）、由确定性代码而非 LLM 执行统计决策、独立审阅者复核；在 628 个带标签数据集上评测，并与 oci-agent 比较。",
+        "relevance": "对应主题“机制推理”与“大语言模型”，探索 LLM 在多阶段因果推断中的自动化边界与可靠性控制。",
+        "caveat": "摘要未说明 628 个数据集的领域构成与标签生成方式，也未给出估计误差的具体数值；结论依赖所设门控阈值与审阅设计，外部适用性需进一步验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "pubmed:43253486",
+      "title": "TRIM28 Modulates FOXA1 SUMOylation and Metabolic Adaptation Associated with Enzalutamide Resistance in Castration-Resistant Prostate Cancer.",
+      "abstract": "The transition from hormone-sensitive prostate cancer to castration-resistant prostate cancer is frequently accompanied by enzalutamide (ENZ) resistance. Here, single-cell gene regulatory network analysis and functional studies identified TRIM28 as a regulator associated with CRPC progression and ENZ resistance. Mechanistically, TRIM28 promoted SUMO3 modification of FOXA1 at K6 and K288, increasing FOXA1 stability, reducing SKP2-mediated K48-linked polyubiquitination, and enhancing FOXA1-AR interaction. This TRIM28-FOXA1-AR axis was associated with metabolic remodeling toward increased mitochondrial oxidative activity, including enhanced SLC2A4 expression, glucose uptake, oxidative phosphorylation, and mitochondrial ATP production. In parallel, TRIM28-expressing myofibroblastic cancer-associated fibroblasts(CAFs) exhibited increased glycolytic activity, LDHA/MCT4 expression, and lactate secretion following ENZ treatment. CAFs-derived lactate was associated with mitochondrial remodeling and oxidative metabolic adaptation in tumor cells. Virtual screening further identified K204-0043 as a candidate compound that modulates the TRIM28-FOXA1 interaction, reduces FOXA1 SUMOylation-associated signals, alters mitochondrial phenotypes, and enhances ENZ sensitivity. Collectively, these findings identify a TRIM28-centered regulatory network linking FOXA1-AR signaling, metabolic adaptation, and stromal crosstalk, and suggest the TRIM28-FOXA1 axis as a potential therapeutic vulnerability in ENZ-resistant prostate cancer.",
+      "authors": [
+        "Xiangpeng Zhan",
+        "Hao Wan",
+        "Tao Chen",
+        "Weiting Xie",
+        "Yunqiang Xiong",
+        "Hongji Hu",
+        "Situ Xiong",
+        "Sheng Li",
+        "Xiaoqiang Liu",
+        "Ju Guo",
+        "Ru Chen",
+        "Songhui Xu",
+        "Bin Fu"
+      ],
+      "published": "2026-12-30",
+      "updated": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253486/",
+      "pdf_url": "",
+      "doi": "10.1002/advs.79401",
+      "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "source": "PubMed",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "PubMed"
+      ],
+      "score": 6.15,
+      "matched_topics": [
+        "GRN / Regulon"
+      ],
+      "matched_categories": [
+        "bio-computing"
+      ],
+      "matched_terms": [
+        "gene regulatory network"
+      ],
+      "score_breakdown": {
+        "GRN / Regulon": 2.4,
+        "领域上下文": 0.5,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "bio-computing": 6.15
+      },
+      "summary": {
+        "takeaway": "研究识别出 TRIM28 围绕 FOXA1 SUMO 化、AR 信号与代谢重塑的调控网络，该网络与去势抵抗性前列腺癌的恩杂鲁胺耐药相关，并虚拟筛选出候选化合物 K204-0043。",
+        "methods": "结合单细胞基因调控网络分析与功能研究，检测 FOXA1 在 K6/K288 的 SUMO3 修饰、SKP2 介导的 K48 泛素化及与 AR 相互作用；分析肿瘤细胞与肌成纤维样 CAFs 的代谢指标（SLC2A4、LDHA/MCT4、乳酸等）；通过虚拟筛选获得 K204-0043。",
+        "relevance": "匹配主题“GRN / Regulon”，其核心依托单细胞基因调控网络分析并鉴定以 TRIM28 为中心的调控网络。",
+        "caveat": "摘要未披露样本量、模型系统、单细胞数据来源与统计显著性；“associated with”提示部分代谢与基质关联性结论为相关性证据，K204-0043 仅为虚拟筛选候选化合物，尚未有摘要中显示的临床验证。"
+      },
+      "summary_mode": "openai"
+    },
+    {
+      "id": "arxiv:2612.48059v1",
+      "title": "The Precision Trap in Continual Low-Precision Adaptation",
+      "abstract": "Orthogonal continual learning protects prior tasks by keeping new weight updates orthogonal to a protected activation subspace. That guarantee holds before rounding, yet breaks on deployed hardware: on production bf16 and FP8 grids, typical continual updates are tens to hundreds of times smaller than one unit in the last place (ULP). Folding sub-ULP updates onto the base weight grid forces a two-sided precision trap: we prove this tradeoff for coarse rounding rules and confirm it across 858 linear layers from four open-weight language models and on AdamW LoRA updates. Nearest rounding zeroes updates with magnitude below half a grid step at a rate set by a parameter-free curve, whereas unbiased stochastic rounding (SR) preserves the expected update only by jumping to adjacent grid points and injecting variance into the protected subspace. Block-correlated rounding across independent full-rank blocks still leaks error into the protected subspace whenever the block width is at most the subspace rank. Evaluating with fp32 activations removes bf16 activation noise: over 100 synthetic steps, FP8 master exports inflate output Kullback-Leibler (KL) divergence to 9.7-12.4x the unfolded fp32 baseline under SR and up to 15.7x under error feedback or dithering. To escape base-grid folding, we freeze quantized base weights, keep updates in an unfolded fp32 bank of fixed rank, and consolidate tasks via low-rank QR singular value decomposition (QR-SVD). At rank 16, this bank holds protected-subspace leakage near $10^{-15}$, adds ~1.2% serving memory over adapted bf16 linear weights, and preserves continual plasticity (https://github.com/i-svoboda/precision-trap).",
+      "authors": [
+        "Igor Svoboda"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "http://arxiv.org/abs/2612.48059v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48059v1",
+      "doi": "",
+      "venue": "arXiv",
+      "source": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "also_seen_in": [
+        "arXiv"
+      ],
+      "score": 5.55,
+      "matched_topics": [
+        "持续学习"
+      ],
+      "matched_categories": [
+        "continual-learning"
+      ],
+      "matched_terms": [
+        "continual learning"
+      ],
+      "score_breakdown": {
+        "持续学习": 3.0,
+        "新鲜度": 2.05
+      },
+      "category_scores": {
+        "continual-learning": 5.55
+      },
+      "summary": {
+        "takeaway": "低精度量化会破坏正交持续学习在舍入前的保护保证：典型持续更新远小于一个 ULP，导致最近舍入抹除更新或随机舍入向受保护子空间注入方差。作者提出冻结量化基权重、把更新保存在展开的 fp32 低秩库中并用 QR-SVD 合并任务，在 rank 16 时将受保护子空间泄漏维持在约 10^-15 量级。",
+        "methods": "从粗粒度舍入规则出发证明最近舍入与无偏随机舍入之间的双侧精度权衡，并在四个开放权重语言模型的 858 个线性层及 AdamW LoRA 更新上进行验证；在 fp32 激活下用 100 步合成实验评估 FP8 主权重导出（随机舍入、误差反馈、抖动）的输出 KL 散度，再以冻结 bf16 基权重加展开 fp32 固定秩更新库和低秩 QR-SVD 任务合并进行评测。",
+        "relevance": "直接契合持续学习主题：它揭示低精度部署硬件上正交持续学习的保护机制失效，并给出一种不折叠到基网格、保持可塑性的低秩更新存储与任务合并方案。",
+        "caveat": "摘要中 858 个线性层与 AdamW LoRA 的验证属于特定模型和更新类型，合成 100 步 KL 实验也非完整训练评测；约 1.2% 服务内存的结论限于 rank 16 与所测 bf16 线性权重配置，摘要未给出端到端持续学习基准上的任务性能、秩更高时的泄漏与内存趋势，或随机舍入方差对最终任务准确率的实际影响。"
+      },
+      "summary_mode": "openai"
+    }
+  ],
+  "fetch_report": {
+    "window_start": "2026-12-27",
+    "window_end": "2026-12-31",
+    "sources": {
+      "arxiv": {
+        "status": "ok",
+        "count": 400
+      },
+      "biorxiv": {
+        "status": "ok",
+        "count": 300
+      },
+      "pubmed": {
+        "status": "ok",
+        "count": 4
+      },
+      "semantic_scholar": {
+        "status": "error",
+        "count": 0,
+        "error": "HTTPError: 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=single+cell+perturbation+prediction&limit=40&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2CpublicationDate%2Curl%2CopenAccessPdf%2CexternalIds%2Cvenue%2"
+      }
+    },
+    "total": 704
+  },
+  "summary_report": {
+    "requested": 49,
+    "provider": "deepseek",
+    "model": "deepseek-v4-flash",
+    "openai": 49,
+    "fallback": 0,
+    "errors": []
+  }
+}
